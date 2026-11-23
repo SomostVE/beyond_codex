@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-16T12:52:16.800Z",
-  "previousGeneratedAt": "2026-11-09T12:58:34.393Z",
+  "generatedAt": "2026-11-23T14:49:40.601Z",
+  "previousGeneratedAt": "2026-11-16T12:52:16.800Z",
   "baselineAvailable": true,
   "policy": "append-or-replace-never-delete",
   "counts": {
