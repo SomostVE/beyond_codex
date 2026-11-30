@@ -2551,7 +2551,7 @@
     "evolved": {
       "text": "Fanfare: If you've unlocked super-evolution, evolve this follower.\n\nRush\nFollower Strike: Do this 1 time: \"Deal 3 damage to the opposing follower.\" If this follower is evolved, do it 3 times instead.",
       "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: If you've unlocked super-evolution, evolve this follower.\n<hr><b><color=Keyword>Rush</color></b>\n<b><color=Keyword>Follower</color></b> <b><color=Keyword>Strike</color></b>: Do this 1 time: \"Deal 3 damage to the opposing follower.\" If this follower is evolved, do it 3 times instead.",
-      "flavourText": "Patrol complete. Nothing better than a town so peaceful it's boring. Seeing as there’s nothing else going on, I think I'll take a dango break. Time to test my new triple skewer technique!",
+      "flavourText": "Patrol complete. Nothing better than a town so peaceful it's boring. Seeing as there's nothing else going on, I think I'll take a dango break. Time to test my new triple skewer technique!",
       "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/cf5b940e4bc7423caa90da0312116f2d.png",
       "imageHash": "cf5b940e4bc7423caa90da0312116f2d",
       "bannerImageHash": "d3d2290221cd4295b1323c0d7e4b9efd"
@@ -2559,7 +2559,7 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 10922110,
@@ -2716,7 +2716,7 @@
     "keywords": [],
     "text": "",
     "rawSkillText": "",
-    "flavourText": "WANTED: NAHTNAUGHT’S THUGS\nBounty: 5,000 gold per head\nOffenses: Organizing crime, attacking saloons\nNotes: Have standard uniform, look mean as hell",
+    "flavourText": "WANTED: NAHTNAUGHT'S THUGS\nBounty: 5,000 gold per head\nOffenses: Organizing crime, attacking saloons\nNotes: Have standard uniforms, look mean as hell",
     "rotation": false,
     "token": true,
     "maxCopies": 3,

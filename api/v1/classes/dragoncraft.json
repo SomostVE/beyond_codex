@@ -1659,8 +1659,8 @@
       "Fanfare",
       "Majestic Megalorca"
     ],
-    "text": "Fanfare: Summon a Majestic Megalorca.\n\nEvolve: Select a card in your hand and discard it. Gain Crest: Yube, Crestpetal.",
-    "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Summon a <b><i><color=Keyword>Majestic Megalorca</color></i></b>.\n<hr><ev><b><color=Keyword>Evolve</color></b>: Select a card in your hand and discard it. Gain <b><i>Crest: Yube, Crestpetal</i></b>.</ev>",
+    "text": "Fanfare: Summon a Majestic Megalorca.\n\nEvolve: Select a card in your hand and discard it. Gain 1 max play point. Gain Crest: Yube, Crestpetal.",
+    "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Summon a <b><i><color=Keyword>Majestic Megalorca</color></i></b>.\n<hr><ev><b><color=Keyword>Evolve</color></b>: Select a card in your hand and discard it. Gain 1 max play point. Gain <b><i>Crest: Yube, Crestpetal</i></b>.</ev>",
     "flavourText": "<i>Yawn...</i> I'm Yube, Crestpetal of the Flower Kami. I can teach you a game that'll bring you sweet dreams, so let's play until we fall asleep.\n—<i>Games with Crestpetal</i>, No. 6",
     "rotation": true,
     "token": false,
@@ -1672,8 +1672,8 @@
     "imageHash": "039aa6b87c7047c880439427ca3e1d22",
     "bannerImageHash": "5c4c245de2b54500821e878cc7d412b2",
     "evolved": {
-      "text": "Fanfare: Summon a Majestic Megalorca.\n\nEvolve: Select a card in your hand and discard it. Gain Crest: Yube, Crestpetal.",
-      "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Summon a <b><i><color=Keyword>Majestic Megalorca</color></i></b>.\n<hr><ev><b><color=Keyword>Evolve</color></b>: Select a card in your hand and discard it. Gain <b><i>Crest: Yube, Crestpetal</i></b>.</ev>",
+      "text": "Fanfare: Summon a Majestic Megalorca.\n\nEvolve: Select a card in your hand and discard it. Gain 1 max play point. Gain Crest: Yube, Crestpetal.",
+      "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Summon a <b><i><color=Keyword>Majestic Megalorca</color></i></b>.\n<hr><ev><b><color=Keyword>Evolve</color></b>: Select a card in your hand and discard it. Gain 1 max play point. Gain <b><i>Crest: Yube, Crestpetal</i></b>.</ev>",
       "flavourText": "All I want is for everyone to have sweet dreams. And to do that, we have to keep on playing games. Mhm... Talking about dreams has gotten me all sleepy too...\n—<i>Games with Crestpetal</i>, No. 7",
       "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/b6a5be49d5df4eecaeedd4cf5afb427a.png",
       "imageHash": "b6a5be49d5df4eecaeedd4cf5afb427a",
@@ -1682,7 +1682,7 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 10641110,
@@ -2496,35 +2496,41 @@
     "type": "Follower",
     "rarity": "Gold",
     "cost": 4,
-    "attack": 3,
-    "defense": 3,
+    "attack": 4,
+    "defense": 4,
     "traits": [],
     "keywords": [
       "Evolve",
       "Fanfare"
     ],
-    "text": "Fanfare: If you have a Clue amulet in your hand, discard a random Clue amulet and gain 1 max play point.\n\nEvolve: Select an enemy follower on the field and deal it 3 damage.",
-    "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: If you have a Clue amulet in your hand, discard a random Clue amulet and gain 1 max play point.\n<hr><ev><b><color=Keyword>Evolve</color></b>: Select an enemy follower on the field and deal it 3 damage.</ev>",
+    "text": "Fanfare: If you have a Clue amulet in your hand, discard a random Clue amulet and gain 1 max play point.\n\nEvolve: Select an enemy follower on the field and deal it 4 damage.",
+    "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: If you have a Clue amulet in your hand, discard a random Clue amulet and gain 1 max play point.\n<hr><ev><b><color=Keyword>Evolve</color></b>: Select an enemy follower on the field and deal it 4 damage.</ev>",
     "flavourText": "After further testimony from the birds and flowers on the extent of Leizaut's abilities, Nosche knew how to avoid her gaze. She had to burrow herself into a tunnel underground, as Leizaut can only see what goes on aboveground.\n—Nosche's case files, page 4",
     "rotation": true,
     "token": false,
     "maxCopies": 3,
     "relatedCards": [],
-    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/dce72428c19f459aa4f2ca62a9a5e144.png",
-    "imageHash": "dce72428c19f459aa4f2ca62a9a5e144",
+    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/7b62f3e8895d4455b9c3f859992be5b2.png",
+    "imageHash": "7b62f3e8895d4455b9c3f859992be5b2",
     "bannerImageHash": "c6314e7416de40b0ac8a2cf50062f2a3",
     "evolved": {
-      "text": "Fanfare: If you have a Clue amulet in your hand, discard a random Clue amulet and gain 1 max play point.\n\nEvolve: Select an enemy follower on the field and deal it 3 damage.",
-      "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: If you have a Clue amulet in your hand, discard a random Clue amulet and gain 1 max play point.\n<hr><ev><b><color=Keyword>Evolve</color></b>: Select an enemy follower on the field and deal it 3 damage.</ev>",
+      "text": "Fanfare: If you have a Clue amulet in your hand, discard a random Clue amulet and gain 1 max play point.\n\nEvolve: Select an enemy follower on the field and deal it 4 damage.",
+      "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: If you have a Clue amulet in your hand, discard a random Clue amulet and gain 1 max play point.\n<hr><ev><b><color=Keyword>Evolve</color></b>: Select an enemy follower on the field and deal it 4 damage.</ev>",
       "flavourText": "WEATHER MODDING RAMPS UP AS NIGHT VANISHES\nAuthorities say production has begun on artificial twilight. It follows other recreations of lightning, rain, rainbows, and starlight. At this rate, our skies will soon be more machine than nature...\n―<i>The Nacreheim Times</i>, front page",
-      "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/a23384ee18c44068b500ee12f7816c17.png",
-      "imageHash": "a23384ee18c44068b500ee12f7816c17",
+      "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/a61a3a14944043f6a86aaeba596bec15.png",
+      "imageHash": "a61a3a14944043f6a86aaeba596bec15",
       "bannerImageHash": "5f77232ebe314ff4b8b5d4dc560ed307"
     },
-    "styles": [],
+    "styles": [
+      {
+        "name": "",
+        "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/72c29997defc4d4ebda3dcfce37bec3d.png",
+        "evolvedImage": "https://shadowverse-wb.com/uploads/card_image/eng/card/37184ee5d56146d78f8bf00a0cc07f65.png"
+      }
+    ],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 90044110,

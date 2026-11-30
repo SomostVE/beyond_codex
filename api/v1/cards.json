@@ -290,7 +290,13 @@
     "imageHash": "4925ace73b51480cbbb181ce1d9248bb",
     "bannerImageHash": "4a647142567f474dbf7b2a8a58906f93",
     "evolved": null,
-    "styles": [],
+    "styles": [
+      {
+        "name": "",
+        "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/eb7e4449273f46a0a691bce55a775e58.png",
+        "evolvedImage": null
+      }
+    ],
     "questions": [
       {
         "question": "If I have Nacreheim, Utopian World on the field when I play a Divine Evidence, will its \"When this card is banished from the field\" ability activate?",
@@ -302,7 +308,7 @@
       }
     ],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 90001210,
@@ -4578,10 +4584,11 @@
     "keywords": [
       "Combo",
       "Evolve",
-      "Fanfare"
+      "Fanfare",
+      "Super-Evolve"
     ],
-    "text": "Fanfare: Give this follower +X/+X. X is your Combo.\n\nEvolve: Discard your hand. Add an exact copy each of 5 random cards in your opponent's deck to your hand without revealing them.",
-    "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Give this follower +X/+X. X is your <b><color=Keyword>Combo</color></b>.\n<hr><ev><b><color=Keyword>Evolve</color></b>: Discard your hand. Add an exact copy each of 5 random cards in your opponent's deck to your hand without revealing them.</ev>",
+    "text": "Fanfare: Give this follower +X/+X. X is your Combo.\n\nEvolve: Discard your hand. Add an exact copy each of 6 random cards in your opponent's deck to your hand without revealing them.\nSuper-Evolve: Reduce their costs by 1.",
+    "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Give this follower +X/+X. X is your <b><color=Keyword>Combo</color></b>.\n<hr><ev><b><color=Keyword>Evolve</color></b>: Discard your hand. Add an exact copy each of 6 random cards in your opponent's deck to your hand without revealing them.</ev>\n<sev><b><color=Keyword>Super-Evolve</color></b>: Reduce their costs by 1.</sev>",
     "flavourText": "The noble thing to do is concede victory. Draw the Old Maid and end the game! But would you believe wisdom from the mouth of a jester? Maybe there <i>is</i> a way to come out on top, with no one on the bottom. After all, the world's topsy-turvy and straight is curvy!",
     "rotation": true,
     "token": false,
@@ -4591,8 +4598,8 @@
     "imageHash": "f0e63f625d44425c894c577dffd6a790",
     "bannerImageHash": "845fd693cc494b958df1ba0895010a9f",
     "evolved": {
-      "text": "Fanfare: Give this follower +X/+X. X is your Combo.\n\nEvolve: Discard your hand. Add an exact copy each of 5 random cards in your opponent's deck to your hand without revealing them.",
-      "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Give this follower +X/+X. X is your <b><color=Keyword>Combo</color></b>.\n<hr><ev><b><color=Keyword>Evolve</color></b>: Discard your hand. Add an exact copy each of 5 random cards in your opponent's deck to your hand without revealing them.</ev>",
+      "text": "Fanfare: Give this follower +X/+X. X is your Combo.\n\nEvolve: Discard your hand. Add an exact copy each of 6 random cards in your opponent's deck to your hand without revealing them.\nSuper-Evolve: Reduce their costs by 1.",
+      "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Give this follower +X/+X. X is your <b><color=Keyword>Combo</color></b>.\n<hr><ev><b><color=Keyword>Evolve</color></b>: Discard your hand. Add an exact copy each of 6 random cards in your opponent's deck to your hand without revealing them.</ev>\n<sev><b><color=Keyword>Super-Evolve</color></b>: Reduce their costs by 1.</sev>",
       "flavourText": "Topsy-turvy, straight is curvy! Lose, and be celebrated as a martyr; win, and be reviled as a tyrant! There's your paradox from the mouth of a sage. The cunning thing to do is seize defeat.",
       "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/d1988a93583d4abca72bb8747ac0ca0e.png",
       "imageHash": "d1988a93583d4abca72bb8747ac0ca0e",
@@ -4601,7 +4608,7 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 10612110,
@@ -5811,7 +5818,7 @@
     "evolved": {
       "text": "Storm\nWard",
       "rawSkillText": "<b><color=Keyword>Storm</color></b>\n<b><color=Keyword>Ward</color></b>",
-      "flavourText": "Only the malcontents notice that the Crystal Palace has no rear gate. When they do, they also notice the presence of a gatekeeper who should not exist. But it is already too late.\n“Those who cannot enter from the front have no right to enter the Crystal Palace.”",
+      "flavourText": "Only the malcontents notice that the Crystal Palace has no rear gate. When they do, they also notice the presence of a gatekeeper who should not exist. But it is already too late.\n\"Those who cannot enter from the front have no right to enter the Crystal Palace.\"",
       "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/dc72e06e68254dd18c4b47caaf08a6e6.png",
       "imageHash": "dc72e06e68254dd18c4b47caaf08a6e6",
       "bannerImageHash": "9bcc26a1e20348a29c85934bdccfdc7c"
@@ -5819,7 +5826,7 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 10112310,
@@ -6586,7 +6593,7 @@
     ],
     "text": "Fanfare: Summon a Michelle, Kind Mindreader.\n\nRush\nBane",
     "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Summon a <b><i><color=Keyword>Michelle, Kind Mindreader</color></i></b>.\n<hr><b><color=Keyword>Rush</color></b>\n<b><color=Keyword>Bane</color></b>",
-    "flavourText": "Touch me. Become one with me. That's what I'd want, if I were poisonous no more. Break her bonds. Save her from the torment of reading minds. Someday, I want to hold someone, and be held in return. I want the same for you, Michelle. Someday, we’ll surely both be free.",
+    "flavourText": "Touch me. Become one with me. That's what I'd want, if I were poisonous no more. Break her bonds. Save her from the torment of reading minds. Someday, I want to hold someone, and be held in return. I want the same for you, Michelle. Someday, we'll surely both be free.",
     "rotation": true,
     "token": false,
     "maxCopies": 3,
@@ -10866,7 +10873,7 @@
     "evolved": {
       "text": "Fanfare: If you've unlocked super-evolution, evolve this follower.\n\nRush\nFollower Strike: Do this 1 time: \"Deal 3 damage to the opposing follower.\" If this follower is evolved, do it 3 times instead.",
       "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: If you've unlocked super-evolution, evolve this follower.\n<hr><b><color=Keyword>Rush</color></b>\n<b><color=Keyword>Follower</color></b> <b><color=Keyword>Strike</color></b>: Do this 1 time: \"Deal 3 damage to the opposing follower.\" If this follower is evolved, do it 3 times instead.",
-      "flavourText": "Patrol complete. Nothing better than a town so peaceful it's boring. Seeing as there’s nothing else going on, I think I'll take a dango break. Time to test my new triple skewer technique!",
+      "flavourText": "Patrol complete. Nothing better than a town so peaceful it's boring. Seeing as there's nothing else going on, I think I'll take a dango break. Time to test my new triple skewer technique!",
       "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/cf5b940e4bc7423caa90da0312116f2d.png",
       "imageHash": "cf5b940e4bc7423caa90da0312116f2d",
       "bannerImageHash": "d3d2290221cd4295b1323c0d7e4b9efd"
@@ -10874,7 +10881,7 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 10922110,
@@ -11031,7 +11038,7 @@
     "keywords": [],
     "text": "",
     "rawSkillText": "",
-    "flavourText": "WANTED: NAHTNAUGHT’S THUGS\nBounty: 5,000 gold per head\nOffenses: Organizing crime, attacking saloons\nNotes: Have standard uniform, look mean as hell",
+    "flavourText": "WANTED: NAHTNAUGHT'S THUGS\nBounty: 5,000 gold per head\nOffenses: Organizing crime, attacking saloons\nNotes: Have standard uniforms, look mean as hell",
     "rotation": false,
     "token": true,
     "maxCopies": 3,
@@ -18099,6 +18106,63 @@
     "modifiedInLatestUpdate": false
   },
   {
+    "id": 10734110,
+    "baseCardId": 10734110,
+    "name": "Lilanthim, Anathema of Predation",
+    "class": "Runecraft",
+    "setId": 10007,
+    "set": "Anathema's Gambit",
+    "type": "Follower",
+    "rarity": "Legendary",
+    "cost": 6,
+    "attack": 4,
+    "defense": 4,
+    "traits": [
+      "Anathema"
+    ],
+    "keywords": [
+      "Aura",
+      "Earth Rite",
+      "Evolve",
+      "Fanfare"
+    ],
+    "text": "Fanfare: Earth Rite (1) - Gain Crest: Lilanthim, Anathema of Predation.\n\nAura\n\nEvolve: Earth Rite (1) - Select an enemy follower on the field and destroy it.",
+    "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: <b><color=Keyword>Earth Rite</color> (1)</b> - Gain <b><i>Crest: Lilanthim, Anathema of Predation</i></b>.\n<hr><b><color=Keyword>Aura</color></b>\n<hr><ev><b><color=Keyword>Evolve</color></b>: <b><color=Keyword>Earth Rite</color> (1)</b> - Select an enemy follower on the field and destroy it.</ev>",
+    "flavourText": "Why'd I become an Anathema? Hm... I'll tell you if you treat me to dinner! I'm a bit picky, but I'll still finish anything that's put in front of me. I was raised well, after all, and nothing beats a clean plate!",
+    "rotation": true,
+    "token": false,
+    "maxCopies": 3,
+    "relatedCards": [
+      10734110
+    ],
+    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/679a89024b0f42c4bfcb584a4cb15531.png",
+    "imageHash": "679a89024b0f42c4bfcb584a4cb15531",
+    "bannerImageHash": "7c66dc6f04c64857a132c3eee4d8af0b",
+    "evolved": {
+      "text": "Fanfare: Earth Rite (1) - Gain Crest: Lilanthim, Anathema of Predation.\n\nAura\n\nEvolve: Earth Rite (1) - Select an enemy follower on the field and destroy it.",
+      "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: <b><color=Keyword>Earth Rite</color> (1)</b> - Gain <b><i>Crest: Lilanthim, Anathema of Predation</i></b>.\n<hr><b><color=Keyword>Aura</color></b>\n<hr><ev><b><color=Keyword>Evolve</color></b>: <b><color=Keyword>Earth Rite</color> (1)</b> - Select an enemy follower on the field and destroy it.</ev>",
+      "flavourText": "I can't wait to go home. Once I do, I'm gonna give my sister dearest a biiig hug. Then we'll eat a big meal and drift off in the same bed, just like we used to! Hehe, yep! Soon we'll be together again! So gimme more assignments—I can't travel on an empty stomach!",
+      "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/0110048e7e3a4ad490af6df985a0b7a2.png",
+      "imageHash": "0110048e7e3a4ad490af6df985a0b7a2",
+      "bannerImageHash": "4d153cd1703348c6ac9205f81cb68c60"
+    },
+    "styles": [
+      {
+        "name": "Lilanthim, Neon Nights",
+        "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/d82a2a6f9b9e42a3997ce4f0d83274ee.png",
+        "evolvedImage": "https://shadowverse-wb.com/uploads/card_image/eng/card/500a702ce8cb41f8bc0e6bc08492825d.png"
+      },
+      {
+        "name": "Lilanthim, Neon Nights",
+        "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/9c4074f68f16474f9640de42f67b973d.png",
+        "evolvedImage": "https://shadowverse-wb.com/uploads/card_image/eng/card/f8d7279bbc064e8f808aa9886ebd69b3.png"
+      }
+    ],
+    "questions": [],
+    "newlyAdded": false,
+    "modifiedInLatestUpdate": true
+  },
+  {
     "id": 10834110,
     "baseCardId": 10834110,
     "name": "Tetra & Ladica, Forest BFFs",
@@ -18296,10 +18360,12 @@
     "keywords": [
       "Earth Rite",
       "Fanfare",
-      "Guardian Golem"
+      "Guardian Golem",
+      "Storm",
+      "Super-Evolve"
     ],
-    "text": "Fanfare: Summon 2 copies of Guardian Golem.\n\nWhenever an allied Golem follower enters the field, Earth Rite (1) - Evolve it.",
-    "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Summon 2 copies of <b><i><color=Keyword>Guardian Golem</color></i></b>.\n<hr>Whenever an allied Golem follower enters the field, <b><color=Keyword>Earth Rite</color> (1)</b> - Evolve it.",
+    "text": "Fanfare: Summon 2 copies of Guardian Golem.\n\nWhenever an allied Golem follower enters the field, Earth Rite (1) - Evolve it.\n\nSuper-Evolve: Select an allied Golem follower on the field and give it Storm.",
+    "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Summon 2 copies of <b><i><color=Keyword>Guardian Golem</color></i></b>.\n<hr>Whenever an allied Golem follower enters the field, <b><color=Keyword>Earth Rite</color> (1)</b> - Evolve it.\n<hr><sev><b><color=Keyword>Super-Evolve</color></b>: Select an allied Golem follower on the field and give it <b><color=Keyword>Storm</color></b>.</sev>",
     "flavourText": "Your indifference has doomed you. In time, humanity will use and abandon everything—then who will pull the green turf over your cold, dead body? You should be glad to shed your monstrous skin.\n—<i>Games with Dawnblossom</i>, No. 13",
     "rotation": true,
     "token": false,
@@ -18311,8 +18377,8 @@
     "imageHash": "fd68ba4380d445619267ac81cefe9424",
     "bannerImageHash": "75856dfeffbb4047bc3a023dfd769901",
     "evolved": {
-      "text": "Fanfare: Summon 2 copies of Guardian Golem.\n\nWhenever an allied Golem follower enters the field, Earth Rite (1) - Evolve it.",
-      "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Summon 2 copies of <b><i><color=Keyword>Guardian Golem</color></i></b>.\n<hr>Whenever an allied Golem follower enters the field, <b><color=Keyword>Earth Rite</color> (1)</b> - Evolve it.",
+      "text": "Fanfare: Summon 2 copies of Guardian Golem.\n\nWhenever an allied Golem follower enters the field, Earth Rite (1) - Evolve it.\n\nSuper-Evolve: Select an allied Golem follower on the field and give it Storm.",
+      "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Summon 2 copies of <b><i><color=Keyword>Guardian Golem</color></i></b>.\n<hr>Whenever an allied Golem follower enters the field, <b><color=Keyword>Earth Rite</color> (1)</b> - Evolve it.\n<hr><sev><b><color=Keyword>Super-Evolve</color></b>: Select an allied Golem follower on the field and give it <b><color=Keyword>Storm</color></b>.</sev>",
       "flavourText": "None can know your future. When we reach that distant shore beyond the seven seas, we will be ■■■. Let the journey commence, pactbearer.\n—<i>Games with Dawnblossom</i>, No. 14: Lessons from the Fool",
       "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/245a21b0e41e4db38335d6f041650459.png",
       "imageHash": "245a21b0e41e4db38335d6f041650459",
@@ -18321,64 +18387,7 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
-  },
-  {
-    "id": 10734110,
-    "baseCardId": 10734110,
-    "name": "Lilanthim, Anathema of Predation",
-    "class": "Runecraft",
-    "setId": 10007,
-    "set": "Anathema's Gambit",
-    "type": "Follower",
-    "rarity": "Legendary",
-    "cost": 7,
-    "attack": 4,
-    "defense": 4,
-    "traits": [
-      "Anathema"
-    ],
-    "keywords": [
-      "Aura",
-      "Earth Rite",
-      "Evolve",
-      "Fanfare"
-    ],
-    "text": "Fanfare: Earth Rite (1) - Gain Crest: Lilanthim, Anathema of Predation.\n\nAura\n\nEvolve: Earth Rite (1) - Select an enemy follower on the field and destroy it.",
-    "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: <b><color=Keyword>Earth Rite</color> (1)</b> - Gain <b><i>Crest: Lilanthim, Anathema of Predation</i></b>.\n<hr><b><color=Keyword>Aura</color></b>\n<hr><ev><b><color=Keyword>Evolve</color></b>: <b><color=Keyword>Earth Rite</color> (1)</b> - Select an enemy follower on the field and destroy it.</ev>",
-    "flavourText": "Why'd I become an Anathema? Hm... I'll tell you if you treat me to dinner! I'm a bit picky, but I'll still finish anything that's put in front of me. I was raised well, after all, and nothing beats a clean plate!",
-    "rotation": true,
-    "token": false,
-    "maxCopies": 3,
-    "relatedCards": [
-      10734110
-    ],
-    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/2ccd2d0506204d1f8684827a658f5182.png",
-    "imageHash": "2ccd2d0506204d1f8684827a658f5182",
-    "bannerImageHash": "7c66dc6f04c64857a132c3eee4d8af0b",
-    "evolved": {
-      "text": "Fanfare: Earth Rite (1) - Gain Crest: Lilanthim, Anathema of Predation.\n\nAura\n\nEvolve: Earth Rite (1) - Select an enemy follower on the field and destroy it.",
-      "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: <b><color=Keyword>Earth Rite</color> (1)</b> - Gain <b><i>Crest: Lilanthim, Anathema of Predation</i></b>.\n<hr><b><color=Keyword>Aura</color></b>\n<hr><ev><b><color=Keyword>Evolve</color></b>: <b><color=Keyword>Earth Rite</color> (1)</b> - Select an enemy follower on the field and destroy it.</ev>",
-      "flavourText": "I can't wait to go home. Once I do, I'm gonna give my sister dearest a biiig hug. Then we'll eat a big meal and drift off in the same bed, just like we used to! Hehe, yep! Soon we'll be together again! So gimme more assignments—I can't travel on an empty stomach!",
-      "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/55246d721e1d40f0ae50624156358b30.png",
-      "imageHash": "55246d721e1d40f0ae50624156358b30",
-      "bannerImageHash": "4d153cd1703348c6ac9205f81cb68c60"
-    },
-    "styles": [
-      {
-        "name": "Lilanthim, Neon Nights",
-        "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/42d28ce559f5475eb6aa5e32f1a6d183.png",
-        "evolvedImage": "https://shadowverse-wb.com/uploads/card_image/eng/card/d0a38688a6a14c749cd3a6be1146126a.png"
-      },
-      {
-        "name": "Lilanthim, Neon Nights",
-        "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/1fabe0e0807a4873a989b3975a6d56b5.png",
-        "evolvedImage": "https://shadowverse-wb.com/uploads/card_image/eng/card/4ca3c0ea7b3b440aa79ce32e8c120cd5.png"
-      }
-    ],
-    "questions": [],
-    "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 10834120,
@@ -20784,8 +20793,8 @@
       "Fanfare",
       "Majestic Megalorca"
     ],
-    "text": "Fanfare: Summon a Majestic Megalorca.\n\nEvolve: Select a card in your hand and discard it. Gain Crest: Yube, Crestpetal.",
-    "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Summon a <b><i><color=Keyword>Majestic Megalorca</color></i></b>.\n<hr><ev><b><color=Keyword>Evolve</color></b>: Select a card in your hand and discard it. Gain <b><i>Crest: Yube, Crestpetal</i></b>.</ev>",
+    "text": "Fanfare: Summon a Majestic Megalorca.\n\nEvolve: Select a card in your hand and discard it. Gain 1 max play point. Gain Crest: Yube, Crestpetal.",
+    "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Summon a <b><i><color=Keyword>Majestic Megalorca</color></i></b>.\n<hr><ev><b><color=Keyword>Evolve</color></b>: Select a card in your hand and discard it. Gain 1 max play point. Gain <b><i>Crest: Yube, Crestpetal</i></b>.</ev>",
     "flavourText": "<i>Yawn...</i> I'm Yube, Crestpetal of the Flower Kami. I can teach you a game that'll bring you sweet dreams, so let's play until we fall asleep.\n—<i>Games with Crestpetal</i>, No. 6",
     "rotation": true,
     "token": false,
@@ -20797,8 +20806,8 @@
     "imageHash": "039aa6b87c7047c880439427ca3e1d22",
     "bannerImageHash": "5c4c245de2b54500821e878cc7d412b2",
     "evolved": {
-      "text": "Fanfare: Summon a Majestic Megalorca.\n\nEvolve: Select a card in your hand and discard it. Gain Crest: Yube, Crestpetal.",
-      "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Summon a <b><i><color=Keyword>Majestic Megalorca</color></i></b>.\n<hr><ev><b><color=Keyword>Evolve</color></b>: Select a card in your hand and discard it. Gain <b><i>Crest: Yube, Crestpetal</i></b>.</ev>",
+      "text": "Fanfare: Summon a Majestic Megalorca.\n\nEvolve: Select a card in your hand and discard it. Gain 1 max play point. Gain Crest: Yube, Crestpetal.",
+      "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Summon a <b><i><color=Keyword>Majestic Megalorca</color></i></b>.\n<hr><ev><b><color=Keyword>Evolve</color></b>: Select a card in your hand and discard it. Gain 1 max play point. Gain <b><i>Crest: Yube, Crestpetal</i></b>.</ev>",
       "flavourText": "All I want is for everyone to have sweet dreams. And to do that, we have to keep on playing games. Mhm... Talking about dreams has gotten me all sleepy too...\n—<i>Games with Crestpetal</i>, No. 7",
       "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/b6a5be49d5df4eecaeedd4cf5afb427a.png",
       "imageHash": "b6a5be49d5df4eecaeedd4cf5afb427a",
@@ -20807,7 +20816,7 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 10641110,
@@ -21621,35 +21630,41 @@
     "type": "Follower",
     "rarity": "Gold",
     "cost": 4,
-    "attack": 3,
-    "defense": 3,
+    "attack": 4,
+    "defense": 4,
     "traits": [],
     "keywords": [
       "Evolve",
       "Fanfare"
     ],
-    "text": "Fanfare: If you have a Clue amulet in your hand, discard a random Clue amulet and gain 1 max play point.\n\nEvolve: Select an enemy follower on the field and deal it 3 damage.",
-    "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: If you have a Clue amulet in your hand, discard a random Clue amulet and gain 1 max play point.\n<hr><ev><b><color=Keyword>Evolve</color></b>: Select an enemy follower on the field and deal it 3 damage.</ev>",
+    "text": "Fanfare: If you have a Clue amulet in your hand, discard a random Clue amulet and gain 1 max play point.\n\nEvolve: Select an enemy follower on the field and deal it 4 damage.",
+    "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: If you have a Clue amulet in your hand, discard a random Clue amulet and gain 1 max play point.\n<hr><ev><b><color=Keyword>Evolve</color></b>: Select an enemy follower on the field and deal it 4 damage.</ev>",
     "flavourText": "After further testimony from the birds and flowers on the extent of Leizaut's abilities, Nosche knew how to avoid her gaze. She had to burrow herself into a tunnel underground, as Leizaut can only see what goes on aboveground.\n—Nosche's case files, page 4",
     "rotation": true,
     "token": false,
     "maxCopies": 3,
     "relatedCards": [],
-    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/dce72428c19f459aa4f2ca62a9a5e144.png",
-    "imageHash": "dce72428c19f459aa4f2ca62a9a5e144",
+    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/7b62f3e8895d4455b9c3f859992be5b2.png",
+    "imageHash": "7b62f3e8895d4455b9c3f859992be5b2",
     "bannerImageHash": "c6314e7416de40b0ac8a2cf50062f2a3",
     "evolved": {
-      "text": "Fanfare: If you have a Clue amulet in your hand, discard a random Clue amulet and gain 1 max play point.\n\nEvolve: Select an enemy follower on the field and deal it 3 damage.",
-      "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: If you have a Clue amulet in your hand, discard a random Clue amulet and gain 1 max play point.\n<hr><ev><b><color=Keyword>Evolve</color></b>: Select an enemy follower on the field and deal it 3 damage.</ev>",
+      "text": "Fanfare: If you have a Clue amulet in your hand, discard a random Clue amulet and gain 1 max play point.\n\nEvolve: Select an enemy follower on the field and deal it 4 damage.",
+      "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: If you have a Clue amulet in your hand, discard a random Clue amulet and gain 1 max play point.\n<hr><ev><b><color=Keyword>Evolve</color></b>: Select an enemy follower on the field and deal it 4 damage.</ev>",
       "flavourText": "WEATHER MODDING RAMPS UP AS NIGHT VANISHES\nAuthorities say production has begun on artificial twilight. It follows other recreations of lightning, rain, rainbows, and starlight. At this rate, our skies will soon be more machine than nature...\n―<i>The Nacreheim Times</i>, front page",
-      "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/a23384ee18c44068b500ee12f7816c17.png",
-      "imageHash": "a23384ee18c44068b500ee12f7816c17",
+      "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/a61a3a14944043f6a86aaeba596bec15.png",
+      "imageHash": "a61a3a14944043f6a86aaeba596bec15",
       "bannerImageHash": "5f77232ebe314ff4b8b5d4dc560ed307"
     },
-    "styles": [],
+    "styles": [
+      {
+        "name": "",
+        "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/72c29997defc4d4ebda3dcfce37bec3d.png",
+        "evolvedImage": "https://shadowverse-wb.com/uploads/card_image/eng/card/37184ee5d56146d78f8bf00a0cc07f65.png"
+      }
+    ],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 90044110,
@@ -29261,6 +29276,46 @@
     "modifiedInLatestUpdate": false
   },
   {
+    "id": 10554120,
+    "baseCardId": 10554120,
+    "name": "Shakdoh, Nightblossom",
+    "class": "Abysscraft",
+    "setId": 10005,
+    "set": "Blossoming Fate",
+    "type": "Follower",
+    "rarity": "Legendary",
+    "cost": 9,
+    "attack": 4,
+    "defense": 4,
+    "traits": [],
+    "keywords": [
+      "Fanfare",
+      "Super-Evolve"
+    ],
+    "text": "Fanfare: Do this 2 times: \"Return your hand to deck. Draw X cards. X is the number of cards you returned. Then, if you have at least 4 cards with the same cost in your hand, deal 4 damage to all enemies.\"\n\nSuper-Evolve: Replicate the effects of this card's Fanfare ability.",
+    "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Do this 2 times: \"Return your hand to deck. Draw X cards. X is the number of cards you returned. Then, if you have at least 4 cards with the same cost in your hand, deal 4 damage to all enemies.\"\n<hr><sev><b><color=Keyword>Super-Evolve</color></b>: Replicate the effects of this card's <b><color=Keyword>Fanfare</color></b> ability.</sev>",
+    "flavourText": "Hail, player. I am Shakdoh, Nightblossom of the Flower Kami. If thou wouldst hone thy strength, challenge me to a game. Embrace adversity, for mighty is the flower that blooms in the dark.\n—<i>Games with Nightblossom</i>, No. 6",
+    "rotation": true,
+    "token": false,
+    "maxCopies": 3,
+    "relatedCards": [],
+    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/6e889277e2594bbf924796e47a44a511.png",
+    "imageHash": "6e889277e2594bbf924796e47a44a511",
+    "bannerImageHash": "2b808dac989044ba91fe59b616643219",
+    "evolved": {
+      "text": "Fanfare: Do this 2 times: \"Return your hand to deck. Draw X cards. X is the number of cards you returned. Then, if you have at least 4 cards with the same cost in your hand, deal 4 damage to all enemies.\"\n\nSuper-Evolve: Replicate the effects of this card's Fanfare ability.",
+      "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Do this 2 times: \"Return your hand to deck. Draw X cards. X is the number of cards you returned. Then, if you have at least 4 cards with the same cost in your hand, deal 4 damage to all enemies.\"\n<hr><sev><b><color=Keyword>Super-Evolve</color></b>: Replicate the effects of this card's <b><color=Keyword>Fanfare</color></b> ability.</sev>",
+      "flavourText": "I have already turned that previous misfortune into fuel for improvement. Improvement in games, though slow and steady, is what makes them worth playing. So, let us resume our match posthaste—on the highest difficulty, of course!\n—<i>Games with Nightblossom</i>, No. 7",
+      "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/6a59a4320535419facd0da239fa2a77b.png",
+      "imageHash": "6a59a4320535419facd0da239fa2a77b",
+      "bannerImageHash": "04302db6043b4583bfb5730adfa583d9"
+    },
+    "styles": [],
+    "questions": [],
+    "newlyAdded": false,
+    "modifiedInLatestUpdate": true
+  },
+  {
     "id": 10654110,
     "baseCardId": 10654110,
     "name": "Armes, Depletive Demon",
@@ -29278,8 +29333,8 @@
       "Clash",
       "Super-Evolve"
     ],
-    "text": "Aura\nCan't be destroyed by abilities.\n\nClash: Destroy the opposing follower.\n\nSuper-Evolve: Give this follower \"Can attack 3 times per turn.\"",
-    "rawSkillText": "<b><color=Keyword>Aura</color></b>\nCan't be destroyed by abilities.\n<hr><b><color=Keyword>Clash</color></b>: Destroy the opposing follower.\n<hr><sev><b><color=Keyword>Super-Evolve</color></b>: Give this follower \"Can attack 3 times per turn.\"</sev>",
+    "text": "Aura\nCan't be destroyed by abilities.\nClash: Destroy the opposing follower.\n\nSuper-Evolve: Give this follower \"Can attack 3 times per turn.\"",
+    "rawSkillText": "<b><color=Keyword>Aura</color></b>\nCan't be destroyed by abilities.\n<b><color=Keyword>Clash</color></b>: Destroy the opposing follower.\n<hr><sev><b><color=Keyword>Super-Evolve</color></b>: Give this follower \"Can attack 3 times per turn.\"</sev>",
     "flavourText": "Yeah, some people call me two-dimensional, and I'm not the smartest. But what can I say, dude—the universe loves me anyway 'cos I'm hot as hell! The encroachers wanted me for the same reason. I feel so blessed, man. I love you too, universe!",
     "rotation": true,
     "token": false,
@@ -29289,8 +29344,8 @@
     "imageHash": "eea588cbf57f4adeb022d6fee8e7dafe",
     "bannerImageHash": "1311ac1d334d40648e17f395b4d041d6",
     "evolved": {
-      "text": "Aura\nCan't be destroyed by abilities.\n\nClash: Destroy the opposing follower.\n\nSuper-Evolve: Give this follower \"Can attack 3 times per turn.\"",
-      "rawSkillText": "<b><color=Keyword>Aura</color></b>\nCan't be destroyed by abilities.\n<hr><b><color=Keyword>Clash</color></b>: Destroy the opposing follower.\n<hr><sev><b><color=Keyword>Super-Evolve</color></b>: Give this follower \"Can attack 3 times per turn.\"</sev>",
+      "text": "Aura\nCan't be destroyed by abilities.\nClash: Destroy the opposing follower.\n\nSuper-Evolve: Give this follower \"Can attack 3 times per turn.\"",
+      "rawSkillText": "<b><color=Keyword>Aura</color></b>\nCan't be destroyed by abilities.\n<b><color=Keyword>Clash</color></b>: Destroy the opposing follower.\n<hr><sev><b><color=Keyword>Super-Evolve</color></b>: Give this follower \"Can attack 3 times per turn.\"</sev>",
       "flavourText": "I don't vibe with the vision and these new eyes, kitty. What's the point of making something easy even easier? Eh, whatever. All I gotta do is destroy everything, right? No need to get hot under your fur. All I can do is win!",
       "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/4c86915a951c4d00ade369b5e9059d79.png",
       "imageHash": "4c86915a951c4d00ade369b5e9059d79",
@@ -29299,7 +29354,7 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 10754120,
@@ -29340,46 +29395,6 @@
       "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/bdd5b28f47374d45a06b19ddd5a42f62.png",
       "imageHash": "bdd5b28f47374d45a06b19ddd5a42f62",
       "bannerImageHash": "6a3c3532d70e49e990761cbb30d2246d"
-    },
-    "styles": [],
-    "questions": [],
-    "newlyAdded": false,
-    "modifiedInLatestUpdate": false
-  },
-  {
-    "id": 10554120,
-    "baseCardId": 10554120,
-    "name": "Shakdoh, Nightblossom",
-    "class": "Abysscraft",
-    "setId": 10005,
-    "set": "Blossoming Fate",
-    "type": "Follower",
-    "rarity": "Legendary",
-    "cost": 10,
-    "attack": 4,
-    "defense": 4,
-    "traits": [],
-    "keywords": [
-      "Fanfare",
-      "Super-Evolve"
-    ],
-    "text": "Fanfare: Do this 2 times: \"Return your hand to deck. Draw X cards. X is the number of cards you returned. Then, if you have at least 4 cards with the same cost in your hand, deal 4 damage to all enemies.\"\n\nSuper-Evolve: Replicate the effects of this card's Fanfare ability.",
-    "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Do this 2 times: \"Return your hand to deck. Draw X cards. X is the number of cards you returned. Then, if you have at least 4 cards with the same cost in your hand, deal 4 damage to all enemies.\"\n<hr><sev><b><color=Keyword>Super-Evolve</color></b>: Replicate the effects of this card's <b><color=Keyword>Fanfare</color></b> ability.</sev>",
-    "flavourText": "Hail, player. I am Shakdoh, Nightblossom of the Flower Kami. If thou wouldst hone thy strength, challenge me to a game. Embrace adversity, for mighty is the flower that blooms in the dark.\n—<i>Games with Nightblossom</i>, No. 6",
-    "rotation": true,
-    "token": false,
-    "maxCopies": 3,
-    "relatedCards": [],
-    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/ef029dbcaa664dcbb3bde3db25913e84.png",
-    "imageHash": "ef029dbcaa664dcbb3bde3db25913e84",
-    "bannerImageHash": "2b808dac989044ba91fe59b616643219",
-    "evolved": {
-      "text": "Fanfare: Do this 2 times: \"Return your hand to deck. Draw X cards. X is the number of cards you returned. Then, if you have at least 4 cards with the same cost in your hand, deal 4 damage to all enemies.\"\n\nSuper-Evolve: Replicate the effects of this card's Fanfare ability.",
-      "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Do this 2 times: \"Return your hand to deck. Draw X cards. X is the number of cards you returned. Then, if you have at least 4 cards with the same cost in your hand, deal 4 damage to all enemies.\"\n<hr><sev><b><color=Keyword>Super-Evolve</color></b>: Replicate the effects of this card's <b><color=Keyword>Fanfare</color></b> ability.</sev>",
-      "flavourText": "I have already turned that previous misfortune into fuel for improvement. Improvement in games, though slow and steady, is what makes them worth playing. So, let us resume our match posthaste—on the highest difficulty, of course!\n—<i>Games with Nightblossom</i>, No. 7",
-      "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/906939cf8e9242b3ba941436479a9430.png",
-      "imageHash": "906939cf8e9242b3ba941436479a9430",
-      "bannerImageHash": "04302db6043b4583bfb5730adfa583d9"
     },
     "styles": [],
     "questions": [],
@@ -34585,7 +34600,7 @@
     ],
     "text": "Fanfare: Add a copy of a random allied Artifact follower destroyed this match to your hand without revealing it.",
     "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Add a copy of a random allied Artifact follower destroyed this match to your hand without revealing it.",
-    "flavourText": "Unwanted due to his unusual blood, his early years were spent in solitude. Yet salvation appeared. “Mother” accepted him, and freed him from the shackles of loneliness with unconditional love.\n\"Get rid of anyone in our way, right? Leave it to me, Mother!\"",
+    "flavourText": "Unwanted due to his unusual blood, his early years were spent in solitude. Yet salvation appeared. \"Mother\" accepted him, and freed him from the shackles of loneliness with unconditional love.\n\"Get rid of anyone in our way, right? Leave it to me, Mother!\"",
     "rotation": true,
     "token": false,
     "maxCopies": 3,
@@ -34596,7 +34611,7 @@
     "evolved": {
       "text": "Fanfare: Add a copy of a random allied Artifact follower destroyed this match to your hand without revealing it.",
       "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Add a copy of a random allied Artifact follower destroyed this match to your hand without revealing it.",
-      "flavourText": "He doesn't know that only his blood held value to her. He cannot even imagine the truth of the origins that bind his fate. When her merciless blade flashes, will he finally realize the love he feels is nothing but a lie?\n“I've done a good job, haven't I, Mother? Mother?\"",
+      "flavourText": "He doesn't know that only his blood held value to her. He cannot even imagine the truth of the origins that bind his fate. When her merciless blade flashes, will he finally realize the love he feels is nothing but a lie?\n\"I've done a good job, haven't I, Mother? Mother?\"",
       "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/d00a76afa2b148fd8b0bfbf506208df7.png",
       "imageHash": "d00a76afa2b148fd8b0bfbf506208df7",
       "bannerImageHash": "f07c7039a8ef4af8b37f5728d6916538"
@@ -34604,7 +34619,7 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 10971110,
@@ -37823,7 +37838,7 @@
     "evolved": {
       "text": "Rush\nLast Words: Add an Ancient Artifact to your hand.",
       "rawSkillText": "<b><color=Keyword>Rush</color></b>\n<b><color=Keyword>Last Words</color></b>: Add an <b><i><color=Keyword>Ancient Artifact</color></i></b> to your hand.",
-      "flavourText": "Though she cherished life, she did not let the fear of death halt her steps, for her heavy heart taught her the weight of life.\n“The thought of wasting this life is far more terrifying than the thought of losing it.\"",
+      "flavourText": "Though she cherished life, she did not let the fear of death halt her steps, for her heavy heart taught her the weight of life.\n\"The thought of wasting this life is far more terrifying than the thought of losing it.\"",
       "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/f503463c23f84827a774da191fdad722.png",
       "imageHash": "f503463c23f84827a774da191fdad722",
       "bannerImageHash": "540153467e3742a58c7c67c2d661cb9f"
@@ -37831,7 +37846,7 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 10971120,

@@ -1245,10 +1245,11 @@
     "keywords": [
       "Combo",
       "Evolve",
-      "Fanfare"
+      "Fanfare",
+      "Super-Evolve"
     ],
-    "text": "Fanfare: Give this follower +X/+X. X is your Combo.\n\nEvolve: Discard your hand. Add an exact copy each of 5 random cards in your opponent's deck to your hand without revealing them.",
-    "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Give this follower +X/+X. X is your <b><color=Keyword>Combo</color></b>.\n<hr><ev><b><color=Keyword>Evolve</color></b>: Discard your hand. Add an exact copy each of 5 random cards in your opponent's deck to your hand without revealing them.</ev>",
+    "text": "Fanfare: Give this follower +X/+X. X is your Combo.\n\nEvolve: Discard your hand. Add an exact copy each of 6 random cards in your opponent's deck to your hand without revealing them.\nSuper-Evolve: Reduce their costs by 1.",
+    "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Give this follower +X/+X. X is your <b><color=Keyword>Combo</color></b>.\n<hr><ev><b><color=Keyword>Evolve</color></b>: Discard your hand. Add an exact copy each of 6 random cards in your opponent's deck to your hand without revealing them.</ev>\n<sev><b><color=Keyword>Super-Evolve</color></b>: Reduce their costs by 1.</sev>",
     "flavourText": "The noble thing to do is concede victory. Draw the Old Maid and end the game! But would you believe wisdom from the mouth of a jester? Maybe there <i>is</i> a way to come out on top, with no one on the bottom. After all, the world's topsy-turvy and straight is curvy!",
     "rotation": true,
     "token": false,
@@ -1258,8 +1259,8 @@
     "imageHash": "f0e63f625d44425c894c577dffd6a790",
     "bannerImageHash": "845fd693cc494b958df1ba0895010a9f",
     "evolved": {
-      "text": "Fanfare: Give this follower +X/+X. X is your Combo.\n\nEvolve: Discard your hand. Add an exact copy each of 5 random cards in your opponent's deck to your hand without revealing them.",
-      "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Give this follower +X/+X. X is your <b><color=Keyword>Combo</color></b>.\n<hr><ev><b><color=Keyword>Evolve</color></b>: Discard your hand. Add an exact copy each of 5 random cards in your opponent's deck to your hand without revealing them.</ev>",
+      "text": "Fanfare: Give this follower +X/+X. X is your Combo.\n\nEvolve: Discard your hand. Add an exact copy each of 6 random cards in your opponent's deck to your hand without revealing them.\nSuper-Evolve: Reduce their costs by 1.",
+      "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Give this follower +X/+X. X is your <b><color=Keyword>Combo</color></b>.\n<hr><ev><b><color=Keyword>Evolve</color></b>: Discard your hand. Add an exact copy each of 6 random cards in your opponent's deck to your hand without revealing them.</ev>\n<sev><b><color=Keyword>Super-Evolve</color></b>: Reduce their costs by 1.</sev>",
       "flavourText": "Topsy-turvy, straight is curvy! Lose, and be celebrated as a martyr; win, and be reviled as a tyrant! There's your paradox from the mouth of a sage. The cunning thing to do is seize defeat.",
       "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/d1988a93583d4abca72bb8747ac0ca0e.png",
       "imageHash": "d1988a93583d4abca72bb8747ac0ca0e",
@@ -1268,7 +1269,7 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 10612110,
@@ -2478,7 +2479,7 @@
     "evolved": {
       "text": "Storm\nWard",
       "rawSkillText": "<b><color=Keyword>Storm</color></b>\n<b><color=Keyword>Ward</color></b>",
-      "flavourText": "Only the malcontents notice that the Crystal Palace has no rear gate. When they do, they also notice the presence of a gatekeeper who should not exist. But it is already too late.\n“Those who cannot enter from the front have no right to enter the Crystal Palace.”",
+      "flavourText": "Only the malcontents notice that the Crystal Palace has no rear gate. When they do, they also notice the presence of a gatekeeper who should not exist. But it is already too late.\n\"Those who cannot enter from the front have no right to enter the Crystal Palace.\"",
       "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/dc72e06e68254dd18c4b47caaf08a6e6.png",
       "imageHash": "dc72e06e68254dd18c4b47caaf08a6e6",
       "bannerImageHash": "9bcc26a1e20348a29c85934bdccfdc7c"
@@ -2486,7 +2487,7 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 10112310,
@@ -3253,7 +3254,7 @@
     ],
     "text": "Fanfare: Summon a Michelle, Kind Mindreader.\n\nRush\nBane",
     "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Summon a <b><i><color=Keyword>Michelle, Kind Mindreader</color></i></b>.\n<hr><b><color=Keyword>Rush</color></b>\n<b><color=Keyword>Bane</color></b>",
-    "flavourText": "Touch me. Become one with me. That's what I'd want, if I were poisonous no more. Break her bonds. Save her from the torment of reading minds. Someday, I want to hold someone, and be held in return. I want the same for you, Michelle. Someday, we’ll surely both be free.",
+    "flavourText": "Touch me. Become one with me. That's what I'd want, if I were poisonous no more. Break her bonds. Save her from the torment of reading minds. Someday, I want to hold someone, and be held in return. I want the same for you, Michelle. Someday, we'll surely both be free.",
     "rotation": true,
     "token": false,
     "maxCopies": 3,

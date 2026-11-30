@@ -290,7 +290,13 @@
     "imageHash": "4925ace73b51480cbbb181ce1d9248bb",
     "bannerImageHash": "4a647142567f474dbf7b2a8a58906f93",
     "evolved": null,
-    "styles": [],
+    "styles": [
+      {
+        "name": "",
+        "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/eb7e4449273f46a0a691bce55a775e58.png",
+        "evolvedImage": null
+      }
+    ],
     "questions": [
       {
         "question": "If I have Nacreheim, Utopian World on the field when I play a Divine Evidence, will its \"When this card is banished from the field\" ability activate?",
@@ -302,7 +308,7 @@
       }
     ],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 90001210,

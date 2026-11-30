@@ -186,7 +186,7 @@
     ],
     "text": "Fanfare: Add a copy of a random allied Artifact follower destroyed this match to your hand without revealing it.",
     "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Add a copy of a random allied Artifact follower destroyed this match to your hand without revealing it.",
-    "flavourText": "Unwanted due to his unusual blood, his early years were spent in solitude. Yet salvation appeared. “Mother” accepted him, and freed him from the shackles of loneliness with unconditional love.\n\"Get rid of anyone in our way, right? Leave it to me, Mother!\"",
+    "flavourText": "Unwanted due to his unusual blood, his early years were spent in solitude. Yet salvation appeared. \"Mother\" accepted him, and freed him from the shackles of loneliness with unconditional love.\n\"Get rid of anyone in our way, right? Leave it to me, Mother!\"",
     "rotation": true,
     "token": false,
     "maxCopies": 3,
@@ -197,7 +197,7 @@
     "evolved": {
       "text": "Fanfare: Add a copy of a random allied Artifact follower destroyed this match to your hand without revealing it.",
       "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Add a copy of a random allied Artifact follower destroyed this match to your hand without revealing it.",
-      "flavourText": "He doesn't know that only his blood held value to her. He cannot even imagine the truth of the origins that bind his fate. When her merciless blade flashes, will he finally realize the love he feels is nothing but a lie?\n“I've done a good job, haven't I, Mother? Mother?\"",
+      "flavourText": "He doesn't know that only his blood held value to her. He cannot even imagine the truth of the origins that bind his fate. When her merciless blade flashes, will he finally realize the love he feels is nothing but a lie?\n\"I've done a good job, haven't I, Mother? Mother?\"",
       "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/d00a76afa2b148fd8b0bfbf506208df7.png",
       "imageHash": "d00a76afa2b148fd8b0bfbf506208df7",
       "bannerImageHash": "f07c7039a8ef4af8b37f5728d6916538"
@@ -205,7 +205,7 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 10971110,
@@ -3424,7 +3424,7 @@
     "evolved": {
       "text": "Rush\nLast Words: Add an Ancient Artifact to your hand.",
       "rawSkillText": "<b><color=Keyword>Rush</color></b>\n<b><color=Keyword>Last Words</color></b>: Add an <b><i><color=Keyword>Ancient Artifact</color></i></b> to your hand.",
-      "flavourText": "Though she cherished life, she did not let the fear of death halt her steps, for her heavy heart taught her the weight of life.\n“The thought of wasting this life is far more terrifying than the thought of losing it.\"",
+      "flavourText": "Though she cherished life, she did not let the fear of death halt her steps, for her heavy heart taught her the weight of life.\n\"The thought of wasting this life is far more terrifying than the thought of losing it.\"",
       "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/f503463c23f84827a774da191fdad722.png",
       "imageHash": "f503463c23f84827a774da191fdad722",
       "bannerImageHash": "540153467e3742a58c7c67c2d661cb9f"
@@ -3432,7 +3432,7 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 10971120,

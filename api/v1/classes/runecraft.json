@@ -4374,6 +4374,63 @@
     "modifiedInLatestUpdate": false
   },
   {
+    "id": 10734110,
+    "baseCardId": 10734110,
+    "name": "Lilanthim, Anathema of Predation",
+    "class": "Runecraft",
+    "setId": 10007,
+    "set": "Anathema's Gambit",
+    "type": "Follower",
+    "rarity": "Legendary",
+    "cost": 6,
+    "attack": 4,
+    "defense": 4,
+    "traits": [
+      "Anathema"
+    ],
+    "keywords": [
+      "Aura",
+      "Earth Rite",
+      "Evolve",
+      "Fanfare"
+    ],
+    "text": "Fanfare: Earth Rite (1) - Gain Crest: Lilanthim, Anathema of Predation.\n\nAura\n\nEvolve: Earth Rite (1) - Select an enemy follower on the field and destroy it.",
+    "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: <b><color=Keyword>Earth Rite</color> (1)</b> - Gain <b><i>Crest: Lilanthim, Anathema of Predation</i></b>.\n<hr><b><color=Keyword>Aura</color></b>\n<hr><ev><b><color=Keyword>Evolve</color></b>: <b><color=Keyword>Earth Rite</color> (1)</b> - Select an enemy follower on the field and destroy it.</ev>",
+    "flavourText": "Why'd I become an Anathema? Hm... I'll tell you if you treat me to dinner! I'm a bit picky, but I'll still finish anything that's put in front of me. I was raised well, after all, and nothing beats a clean plate!",
+    "rotation": true,
+    "token": false,
+    "maxCopies": 3,
+    "relatedCards": [
+      10734110
+    ],
+    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/679a89024b0f42c4bfcb584a4cb15531.png",
+    "imageHash": "679a89024b0f42c4bfcb584a4cb15531",
+    "bannerImageHash": "7c66dc6f04c64857a132c3eee4d8af0b",
+    "evolved": {
+      "text": "Fanfare: Earth Rite (1) - Gain Crest: Lilanthim, Anathema of Predation.\n\nAura\n\nEvolve: Earth Rite (1) - Select an enemy follower on the field and destroy it.",
+      "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: <b><color=Keyword>Earth Rite</color> (1)</b> - Gain <b><i>Crest: Lilanthim, Anathema of Predation</i></b>.\n<hr><b><color=Keyword>Aura</color></b>\n<hr><ev><b><color=Keyword>Evolve</color></b>: <b><color=Keyword>Earth Rite</color> (1)</b> - Select an enemy follower on the field and destroy it.</ev>",
+      "flavourText": "I can't wait to go home. Once I do, I'm gonna give my sister dearest a biiig hug. Then we'll eat a big meal and drift off in the same bed, just like we used to! Hehe, yep! Soon we'll be together again! So gimme more assignments—I can't travel on an empty stomach!",
+      "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/0110048e7e3a4ad490af6df985a0b7a2.png",
+      "imageHash": "0110048e7e3a4ad490af6df985a0b7a2",
+      "bannerImageHash": "4d153cd1703348c6ac9205f81cb68c60"
+    },
+    "styles": [
+      {
+        "name": "Lilanthim, Neon Nights",
+        "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/d82a2a6f9b9e42a3997ce4f0d83274ee.png",
+        "evolvedImage": "https://shadowverse-wb.com/uploads/card_image/eng/card/500a702ce8cb41f8bc0e6bc08492825d.png"
+      },
+      {
+        "name": "Lilanthim, Neon Nights",
+        "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/9c4074f68f16474f9640de42f67b973d.png",
+        "evolvedImage": "https://shadowverse-wb.com/uploads/card_image/eng/card/f8d7279bbc064e8f808aa9886ebd69b3.png"
+      }
+    ],
+    "questions": [],
+    "newlyAdded": false,
+    "modifiedInLatestUpdate": true
+  },
+  {
     "id": 10834110,
     "baseCardId": 10834110,
     "name": "Tetra & Ladica, Forest BFFs",
@@ -4571,10 +4628,12 @@
     "keywords": [
       "Earth Rite",
       "Fanfare",
-      "Guardian Golem"
+      "Guardian Golem",
+      "Storm",
+      "Super-Evolve"
     ],
-    "text": "Fanfare: Summon 2 copies of Guardian Golem.\n\nWhenever an allied Golem follower enters the field, Earth Rite (1) - Evolve it.",
-    "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Summon 2 copies of <b><i><color=Keyword>Guardian Golem</color></i></b>.\n<hr>Whenever an allied Golem follower enters the field, <b><color=Keyword>Earth Rite</color> (1)</b> - Evolve it.",
+    "text": "Fanfare: Summon 2 copies of Guardian Golem.\n\nWhenever an allied Golem follower enters the field, Earth Rite (1) - Evolve it.\n\nSuper-Evolve: Select an allied Golem follower on the field and give it Storm.",
+    "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Summon 2 copies of <b><i><color=Keyword>Guardian Golem</color></i></b>.\n<hr>Whenever an allied Golem follower enters the field, <b><color=Keyword>Earth Rite</color> (1)</b> - Evolve it.\n<hr><sev><b><color=Keyword>Super-Evolve</color></b>: Select an allied Golem follower on the field and give it <b><color=Keyword>Storm</color></b>.</sev>",
     "flavourText": "Your indifference has doomed you. In time, humanity will use and abandon everything—then who will pull the green turf over your cold, dead body? You should be glad to shed your monstrous skin.\n—<i>Games with Dawnblossom</i>, No. 13",
     "rotation": true,
     "token": false,
@@ -4586,8 +4645,8 @@
     "imageHash": "fd68ba4380d445619267ac81cefe9424",
     "bannerImageHash": "75856dfeffbb4047bc3a023dfd769901",
     "evolved": {
-      "text": "Fanfare: Summon 2 copies of Guardian Golem.\n\nWhenever an allied Golem follower enters the field, Earth Rite (1) - Evolve it.",
-      "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Summon 2 copies of <b><i><color=Keyword>Guardian Golem</color></i></b>.\n<hr>Whenever an allied Golem follower enters the field, <b><color=Keyword>Earth Rite</color> (1)</b> - Evolve it.",
+      "text": "Fanfare: Summon 2 copies of Guardian Golem.\n\nWhenever an allied Golem follower enters the field, Earth Rite (1) - Evolve it.\n\nSuper-Evolve: Select an allied Golem follower on the field and give it Storm.",
+      "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Summon 2 copies of <b><i><color=Keyword>Guardian Golem</color></i></b>.\n<hr>Whenever an allied Golem follower enters the field, <b><color=Keyword>Earth Rite</color> (1)</b> - Evolve it.\n<hr><sev><b><color=Keyword>Super-Evolve</color></b>: Select an allied Golem follower on the field and give it <b><color=Keyword>Storm</color></b>.</sev>",
       "flavourText": "None can know your future. When we reach that distant shore beyond the seven seas, we will be ■■■. Let the journey commence, pactbearer.\n—<i>Games with Dawnblossom</i>, No. 14: Lessons from the Fool",
       "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/245a21b0e41e4db38335d6f041650459.png",
       "imageHash": "245a21b0e41e4db38335d6f041650459",
@@ -4596,64 +4655,7 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
-  },
-  {
-    "id": 10734110,
-    "baseCardId": 10734110,
-    "name": "Lilanthim, Anathema of Predation",
-    "class": "Runecraft",
-    "setId": 10007,
-    "set": "Anathema's Gambit",
-    "type": "Follower",
-    "rarity": "Legendary",
-    "cost": 7,
-    "attack": 4,
-    "defense": 4,
-    "traits": [
-      "Anathema"
-    ],
-    "keywords": [
-      "Aura",
-      "Earth Rite",
-      "Evolve",
-      "Fanfare"
-    ],
-    "text": "Fanfare: Earth Rite (1) - Gain Crest: Lilanthim, Anathema of Predation.\n\nAura\n\nEvolve: Earth Rite (1) - Select an enemy follower on the field and destroy it.",
-    "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: <b><color=Keyword>Earth Rite</color> (1)</b> - Gain <b><i>Crest: Lilanthim, Anathema of Predation</i></b>.\n<hr><b><color=Keyword>Aura</color></b>\n<hr><ev><b><color=Keyword>Evolve</color></b>: <b><color=Keyword>Earth Rite</color> (1)</b> - Select an enemy follower on the field and destroy it.</ev>",
-    "flavourText": "Why'd I become an Anathema? Hm... I'll tell you if you treat me to dinner! I'm a bit picky, but I'll still finish anything that's put in front of me. I was raised well, after all, and nothing beats a clean plate!",
-    "rotation": true,
-    "token": false,
-    "maxCopies": 3,
-    "relatedCards": [
-      10734110
-    ],
-    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/2ccd2d0506204d1f8684827a658f5182.png",
-    "imageHash": "2ccd2d0506204d1f8684827a658f5182",
-    "bannerImageHash": "7c66dc6f04c64857a132c3eee4d8af0b",
-    "evolved": {
-      "text": "Fanfare: Earth Rite (1) - Gain Crest: Lilanthim, Anathema of Predation.\n\nAura\n\nEvolve: Earth Rite (1) - Select an enemy follower on the field and destroy it.",
-      "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: <b><color=Keyword>Earth Rite</color> (1)</b> - Gain <b><i>Crest: Lilanthim, Anathema of Predation</i></b>.\n<hr><b><color=Keyword>Aura</color></b>\n<hr><ev><b><color=Keyword>Evolve</color></b>: <b><color=Keyword>Earth Rite</color> (1)</b> - Select an enemy follower on the field and destroy it.</ev>",
-      "flavourText": "I can't wait to go home. Once I do, I'm gonna give my sister dearest a biiig hug. Then we'll eat a big meal and drift off in the same bed, just like we used to! Hehe, yep! Soon we'll be together again! So gimme more assignments—I can't travel on an empty stomach!",
-      "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/55246d721e1d40f0ae50624156358b30.png",
-      "imageHash": "55246d721e1d40f0ae50624156358b30",
-      "bannerImageHash": "4d153cd1703348c6ac9205f81cb68c60"
-    },
-    "styles": [
-      {
-        "name": "Lilanthim, Neon Nights",
-        "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/42d28ce559f5475eb6aa5e32f1a6d183.png",
-        "evolvedImage": "https://shadowverse-wb.com/uploads/card_image/eng/card/d0a38688a6a14c749cd3a6be1146126a.png"
-      },
-      {
-        "name": "Lilanthim, Neon Nights",
-        "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/1fabe0e0807a4873a989b3975a6d56b5.png",
-        "evolvedImage": "https://shadowverse-wb.com/uploads/card_image/eng/card/4ca3c0ea7b3b440aa79ce32e8c120cd5.png"
-      }
-    ],
-    "questions": [],
-    "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 10834120,

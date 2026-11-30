@@ -5065,6 +5065,46 @@
     "modifiedInLatestUpdate": false
   },
   {
+    "id": 10554120,
+    "baseCardId": 10554120,
+    "name": "Shakdoh, Nightblossom",
+    "class": "Abysscraft",
+    "setId": 10005,
+    "set": "Blossoming Fate",
+    "type": "Follower",
+    "rarity": "Legendary",
+    "cost": 9,
+    "attack": 4,
+    "defense": 4,
+    "traits": [],
+    "keywords": [
+      "Fanfare",
+      "Super-Evolve"
+    ],
+    "text": "Fanfare: Do this 2 times: \"Return your hand to deck. Draw X cards. X is the number of cards you returned. Then, if you have at least 4 cards with the same cost in your hand, deal 4 damage to all enemies.\"\n\nSuper-Evolve: Replicate the effects of this card's Fanfare ability.",
+    "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Do this 2 times: \"Return your hand to deck. Draw X cards. X is the number of cards you returned. Then, if you have at least 4 cards with the same cost in your hand, deal 4 damage to all enemies.\"\n<hr><sev><b><color=Keyword>Super-Evolve</color></b>: Replicate the effects of this card's <b><color=Keyword>Fanfare</color></b> ability.</sev>",
+    "flavourText": "Hail, player. I am Shakdoh, Nightblossom of the Flower Kami. If thou wouldst hone thy strength, challenge me to a game. Embrace adversity, for mighty is the flower that blooms in the dark.\n—<i>Games with Nightblossom</i>, No. 6",
+    "rotation": true,
+    "token": false,
+    "maxCopies": 3,
+    "relatedCards": [],
+    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/6e889277e2594bbf924796e47a44a511.png",
+    "imageHash": "6e889277e2594bbf924796e47a44a511",
+    "bannerImageHash": "2b808dac989044ba91fe59b616643219",
+    "evolved": {
+      "text": "Fanfare: Do this 2 times: \"Return your hand to deck. Draw X cards. X is the number of cards you returned. Then, if you have at least 4 cards with the same cost in your hand, deal 4 damage to all enemies.\"\n\nSuper-Evolve: Replicate the effects of this card's Fanfare ability.",
+      "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Do this 2 times: \"Return your hand to deck. Draw X cards. X is the number of cards you returned. Then, if you have at least 4 cards with the same cost in your hand, deal 4 damage to all enemies.\"\n<hr><sev><b><color=Keyword>Super-Evolve</color></b>: Replicate the effects of this card's <b><color=Keyword>Fanfare</color></b> ability.</sev>",
+      "flavourText": "I have already turned that previous misfortune into fuel for improvement. Improvement in games, though slow and steady, is what makes them worth playing. So, let us resume our match posthaste—on the highest difficulty, of course!\n—<i>Games with Nightblossom</i>, No. 7",
+      "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/6a59a4320535419facd0da239fa2a77b.png",
+      "imageHash": "6a59a4320535419facd0da239fa2a77b",
+      "bannerImageHash": "04302db6043b4583bfb5730adfa583d9"
+    },
+    "styles": [],
+    "questions": [],
+    "newlyAdded": false,
+    "modifiedInLatestUpdate": true
+  },
+  {
     "id": 10654110,
     "baseCardId": 10654110,
     "name": "Armes, Depletive Demon",
@@ -5082,8 +5122,8 @@
       "Clash",
       "Super-Evolve"
     ],
-    "text": "Aura\nCan't be destroyed by abilities.\n\nClash: Destroy the opposing follower.\n\nSuper-Evolve: Give this follower \"Can attack 3 times per turn.\"",
-    "rawSkillText": "<b><color=Keyword>Aura</color></b>\nCan't be destroyed by abilities.\n<hr><b><color=Keyword>Clash</color></b>: Destroy the opposing follower.\n<hr><sev><b><color=Keyword>Super-Evolve</color></b>: Give this follower \"Can attack 3 times per turn.\"</sev>",
+    "text": "Aura\nCan't be destroyed by abilities.\nClash: Destroy the opposing follower.\n\nSuper-Evolve: Give this follower \"Can attack 3 times per turn.\"",
+    "rawSkillText": "<b><color=Keyword>Aura</color></b>\nCan't be destroyed by abilities.\n<b><color=Keyword>Clash</color></b>: Destroy the opposing follower.\n<hr><sev><b><color=Keyword>Super-Evolve</color></b>: Give this follower \"Can attack 3 times per turn.\"</sev>",
     "flavourText": "Yeah, some people call me two-dimensional, and I'm not the smartest. But what can I say, dude—the universe loves me anyway 'cos I'm hot as hell! The encroachers wanted me for the same reason. I feel so blessed, man. I love you too, universe!",
     "rotation": true,
     "token": false,
@@ -5093,8 +5133,8 @@
     "imageHash": "eea588cbf57f4adeb022d6fee8e7dafe",
     "bannerImageHash": "1311ac1d334d40648e17f395b4d041d6",
     "evolved": {
-      "text": "Aura\nCan't be destroyed by abilities.\n\nClash: Destroy the opposing follower.\n\nSuper-Evolve: Give this follower \"Can attack 3 times per turn.\"",
-      "rawSkillText": "<b><color=Keyword>Aura</color></b>\nCan't be destroyed by abilities.\n<hr><b><color=Keyword>Clash</color></b>: Destroy the opposing follower.\n<hr><sev><b><color=Keyword>Super-Evolve</color></b>: Give this follower \"Can attack 3 times per turn.\"</sev>",
+      "text": "Aura\nCan't be destroyed by abilities.\nClash: Destroy the opposing follower.\n\nSuper-Evolve: Give this follower \"Can attack 3 times per turn.\"",
+      "rawSkillText": "<b><color=Keyword>Aura</color></b>\nCan't be destroyed by abilities.\n<b><color=Keyword>Clash</color></b>: Destroy the opposing follower.\n<hr><sev><b><color=Keyword>Super-Evolve</color></b>: Give this follower \"Can attack 3 times per turn.\"</sev>",
       "flavourText": "I don't vibe with the vision and these new eyes, kitty. What's the point of making something easy even easier? Eh, whatever. All I gotta do is destroy everything, right? No need to get hot under your fur. All I can do is win!",
       "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/4c86915a951c4d00ade369b5e9059d79.png",
       "imageHash": "4c86915a951c4d00ade369b5e9059d79",
@@ -5103,7 +5143,7 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 10754120,
@@ -5144,46 +5184,6 @@
       "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/bdd5b28f47374d45a06b19ddd5a42f62.png",
       "imageHash": "bdd5b28f47374d45a06b19ddd5a42f62",
       "bannerImageHash": "6a3c3532d70e49e990761cbb30d2246d"
-    },
-    "styles": [],
-    "questions": [],
-    "newlyAdded": false,
-    "modifiedInLatestUpdate": false
-  },
-  {
-    "id": 10554120,
-    "baseCardId": 10554120,
-    "name": "Shakdoh, Nightblossom",
-    "class": "Abysscraft",
-    "setId": 10005,
-    "set": "Blossoming Fate",
-    "type": "Follower",
-    "rarity": "Legendary",
-    "cost": 10,
-    "attack": 4,
-    "defense": 4,
-    "traits": [],
-    "keywords": [
-      "Fanfare",
-      "Super-Evolve"
-    ],
-    "text": "Fanfare: Do this 2 times: \"Return your hand to deck. Draw X cards. X is the number of cards you returned. Then, if you have at least 4 cards with the same cost in your hand, deal 4 damage to all enemies.\"\n\nSuper-Evolve: Replicate the effects of this card's Fanfare ability.",
-    "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Do this 2 times: \"Return your hand to deck. Draw X cards. X is the number of cards you returned. Then, if you have at least 4 cards with the same cost in your hand, deal 4 damage to all enemies.\"\n<hr><sev><b><color=Keyword>Super-Evolve</color></b>: Replicate the effects of this card's <b><color=Keyword>Fanfare</color></b> ability.</sev>",
-    "flavourText": "Hail, player. I am Shakdoh, Nightblossom of the Flower Kami. If thou wouldst hone thy strength, challenge me to a game. Embrace adversity, for mighty is the flower that blooms in the dark.\n—<i>Games with Nightblossom</i>, No. 6",
-    "rotation": true,
-    "token": false,
-    "maxCopies": 3,
-    "relatedCards": [],
-    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/ef029dbcaa664dcbb3bde3db25913e84.png",
-    "imageHash": "ef029dbcaa664dcbb3bde3db25913e84",
-    "bannerImageHash": "2b808dac989044ba91fe59b616643219",
-    "evolved": {
-      "text": "Fanfare: Do this 2 times: \"Return your hand to deck. Draw X cards. X is the number of cards you returned. Then, if you have at least 4 cards with the same cost in your hand, deal 4 damage to all enemies.\"\n\nSuper-Evolve: Replicate the effects of this card's Fanfare ability.",
-      "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Do this 2 times: \"Return your hand to deck. Draw X cards. X is the number of cards you returned. Then, if you have at least 4 cards with the same cost in your hand, deal 4 damage to all enemies.\"\n<hr><sev><b><color=Keyword>Super-Evolve</color></b>: Replicate the effects of this card's <b><color=Keyword>Fanfare</color></b> ability.</sev>",
-      "flavourText": "I have already turned that previous misfortune into fuel for improvement. Improvement in games, though slow and steady, is what makes them worth playing. So, let us resume our match posthaste—on the highest difficulty, of course!\n—<i>Games with Nightblossom</i>, No. 7",
-      "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/906939cf8e9242b3ba941436479a9430.png",
-      "imageHash": "906939cf8e9242b3ba941436479a9430",
-      "bannerImageHash": "04302db6043b4583bfb5730adfa583d9"
     },
     "styles": [],
     "questions": [],
