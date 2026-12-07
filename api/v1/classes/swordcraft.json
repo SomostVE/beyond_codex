@@ -38,11 +38,16 @@
         "name": "",
         "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/8d8081896c9b4454a837a94621a5bc29.png",
         "evolvedImage": "https://shadowverse-wb.com/uploads/card_image/eng/card/1618588094044087a72379d732ec2615.png"
+      },
+      {
+        "name": "",
+        "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/cc3d6cd75f0043a7a9c920562bfdc443.png",
+        "evolvedImage": "https://shadowverse-wb.com/uploads/card_image/eng/card/ba0001e8f64a4d7b89db21a79b5c9602.png"
       }
     ],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 90021350,
@@ -2559,7 +2564,7 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": true
+    "modifiedInLatestUpdate": false
   },
   {
     "id": 10922110,

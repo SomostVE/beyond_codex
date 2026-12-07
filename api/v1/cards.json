@@ -308,7 +308,7 @@
       }
     ],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": true
+    "modifiedInLatestUpdate": false
   },
   {
     "id": 90001210,
@@ -3709,11 +3709,16 @@
         "name": "",
         "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/fa9ee787b3a548b3aac986969ae967cf.png",
         "evolvedImage": "https://shadowverse-wb.com/uploads/card_image/eng/card/437b176739c14c1b9baa2e35ac3ff8f8.png"
+      },
+      {
+        "name": "",
+        "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/4cf3327a1ea44c08908627163a1c0de8.png",
+        "evolvedImage": "https://shadowverse-wb.com/uploads/card_image/eng/card/380d76057c4646a2b6aa53e054723eab.png"
       }
     ],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 10012310,
@@ -4608,7 +4613,7 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": true
+    "modifiedInLatestUpdate": false
   },
   {
     "id": 10612110,
@@ -5826,7 +5831,7 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": true
+    "modifiedInLatestUpdate": false
   },
   {
     "id": 10112310,
@@ -8360,11 +8365,16 @@
         "name": "",
         "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/8d8081896c9b4454a837a94621a5bc29.png",
         "evolvedImage": "https://shadowverse-wb.com/uploads/card_image/eng/card/1618588094044087a72379d732ec2615.png"
+      },
+      {
+        "name": "",
+        "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/cc3d6cd75f0043a7a9c920562bfdc443.png",
+        "evolvedImage": "https://shadowverse-wb.com/uploads/card_image/eng/card/ba0001e8f64a4d7b89db21a79b5c9602.png"
       }
     ],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 90021350,
@@ -10881,7 +10891,7 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": true
+    "modifiedInLatestUpdate": false
   },
   {
     "id": 10922110,
@@ -16037,10 +16047,16 @@
       "imageHash": "dc5dbf562e824624946f6fda987bff40",
       "bannerImageHash": "f1343ae491a7409ab1c6404ba5ffcdf5"
     },
-    "styles": [],
+    "styles": [
+      {
+        "name": "",
+        "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/d9cfd17a331b4fee90b5b15e5342c143.png",
+        "evolvedImage": "https://shadowverse-wb.com/uploads/card_image/eng/card/07830a34edbe40fd8c31e7cd42c66569.png"
+      }
+    ],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 90031140,
@@ -18160,7 +18176,7 @@
     ],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": true
+    "modifiedInLatestUpdate": false
   },
   {
     "id": 10834110,
@@ -18387,7 +18403,7 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": true
+    "modifiedInLatestUpdate": false
   },
   {
     "id": 10834120,
@@ -20816,7 +20832,7 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": true
+    "modifiedInLatestUpdate": false
   },
   {
     "id": 10641110,
@@ -21664,7 +21680,7 @@
     ],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": true
+    "modifiedInLatestUpdate": false
   },
   {
     "id": 90044110,
@@ -29313,7 +29329,7 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": true
+    "modifiedInLatestUpdate": false
   },
   {
     "id": 10654110,
@@ -29354,7 +29370,7 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": true
+    "modifiedInLatestUpdate": false
   },
   {
     "id": 10754120,
@@ -34619,7 +34635,7 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": true
+    "modifiedInLatestUpdate": false
   },
   {
     "id": 10971110,
@@ -37846,7 +37862,7 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": true
+    "modifiedInLatestUpdate": false
   },
   {
     "id": 10971120,
