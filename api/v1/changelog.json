@@ -1,100 +1,17 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-07T15:36:02.858Z",
-  "previousGeneratedAt": "2026-11-30T15:38:24.180Z",
+  "generatedAt": "2026-12-14T21:03:32.830Z",
+  "previousGeneratedAt": "2026-12-07T15:36:02.858Z",
   "baselineAvailable": true,
   "policy": "append-or-replace-never-delete",
   "counts": {
     "added": 0,
-    "modified": 3,
+    "modified": 0,
     "removed": 0,
     "retainedMissingFromSource": 0
   },
   "added": [],
-  "modified": [
-    {
-      "id": 90011110,
-      "name": "Fairy",
-      "class": "Forestcraft",
-      "set": "90000",
-      "rarity": "Bronze",
-      "changes": [
-        {
-          "field": "styles",
-          "before": [
-            {
-              "name": "",
-              "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/fa9ee787b3a548b3aac986969ae967cf.png",
-              "evolvedImage": "https://shadowverse-wb.com/uploads/card_image/eng/card/437b176739c14c1b9baa2e35ac3ff8f8.png"
-            }
-          ],
-          "after": [
-            {
-              "name": "",
-              "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/fa9ee787b3a548b3aac986969ae967cf.png",
-              "evolvedImage": "https://shadowverse-wb.com/uploads/card_image/eng/card/437b176739c14c1b9baa2e35ac3ff8f8.png"
-            },
-            {
-              "name": "",
-              "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/4cf3327a1ea44c08908627163a1c0de8.png",
-              "evolvedImage": "https://shadowverse-wb.com/uploads/card_image/eng/card/380d76057c4646a2b6aa53e054723eab.png"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 90021110,
-      "name": "Knight",
-      "class": "Swordcraft",
-      "set": "90000",
-      "rarity": "Bronze",
-      "changes": [
-        {
-          "field": "styles",
-          "before": [
-            {
-              "name": "",
-              "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/8d8081896c9b4454a837a94621a5bc29.png",
-              "evolvedImage": "https://shadowverse-wb.com/uploads/card_image/eng/card/1618588094044087a72379d732ec2615.png"
-            }
-          ],
-          "after": [
-            {
-              "name": "",
-              "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/8d8081896c9b4454a837a94621a5bc29.png",
-              "evolvedImage": "https://shadowverse-wb.com/uploads/card_image/eng/card/1618588094044087a72379d732ec2615.png"
-            },
-            {
-              "name": "",
-              "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/cc3d6cd75f0043a7a9c920562bfdc443.png",
-              "evolvedImage": "https://shadowverse-wb.com/uploads/card_image/eng/card/ba0001e8f64a4d7b89db21a79b5c9602.png"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": 90031120,
-      "name": "Guardian Golem",
-      "class": "Runecraft",
-      "set": "90000",
-      "rarity": "Bronze",
-      "changes": [
-        {
-          "field": "styles",
-          "before": [],
-          "after": [
-            {
-              "name": "",
-              "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/d9cfd17a331b4fee90b5b15e5342c143.png",
-              "evolvedImage": "https://shadowverse-wb.com/uploads/card_image/eng/card/07830a34edbe40fd8c31e7cd42c66569.png"
-            }
-          ]
-        }
-      ]
-    }
-  ],
+  "modified": [],
   "removed": [],
   "retainedMissingFromSource": []
 }
