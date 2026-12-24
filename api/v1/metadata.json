@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T11:56:46.866Z",
+  "generatedAt": "2026-12-24T06:23:04.052Z",
   "source": "https://shadowverse-wb.com/web/CardList/cardList",
   "imageBase": "https://shadowverse-wb.com/uploads/card_image/eng/card/",
-  "count": 982,
-  "sourceCount": 982,
-  "deckSelectableCount": 887,
+  "count": 1070,
+  "sourceCount": 1070,
+  "deckSelectableCount": 965,
   "classes": [
     "Neutral",
     "Forestcraft",
@@ -27,7 +27,8 @@
     "10007": "Anathema's Gambit",
     "10008": "Chronicle of Destiny",
     "10009": "Revenants of Azvaldt",
-    "10010": "Deicide in Nacreheim"
+    "10010": "Deicide in Nacreheim",
+    "10011": "Winterfest Wonders"
   },
   "traits": {
     "0": "-",
@@ -46,7 +47,8 @@
     "18": "Loot",
     "19": "Encroacher",
     "20": "Anathema",
-    "21": "Clue"
+    "21": "Clue",
+    "22": "Snowman"
   },
   "keywords": {
     "0": "",
@@ -93,8 +95,8 @@
     "12": "Spellboost"
   },
   "update": {
-    "added": 0,
-    "modified": 0,
+    "added": 88,
+    "modified": 81,
     "removed": 0,
     "retainedMissingFromSource": 0
   }

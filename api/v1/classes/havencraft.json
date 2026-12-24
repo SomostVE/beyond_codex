@@ -95,7 +95,7 @@
     "text": "Enhance (4): Draw a card. Give this follower Bane.\n\nDuring your turn, whenever you draw a card, give this follower Rush.",
     "rawSkillText": "<b><color=Keyword>Enhance</color> (4)</b>: Draw a card. Give this follower <b><color=Keyword>Bane</color></b>.\n<hr>During your turn, whenever you draw a card, give this follower <b><color=Keyword>Rush</color></b>.",
     "flavourText": "Once upon a time, your kind would have died for sport. They would have bled with a smile. But now? You fear risk. You fear wasting even a moment of your precious time. And yet <i>we</i> wasted our entire lives on you!\n—<i>Games with Mistbloom</i>, No. 2",
-    "rotation": true,
+    "rotation": false,
     "token": false,
     "maxCopies": 3,
     "relatedCards": [],
@@ -113,7 +113,7 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 90064110,
@@ -216,6 +216,38 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
+    "modifiedInLatestUpdate": false
+  },
+  {
+    "id": 11161310,
+    "baseCardId": 11161310,
+    "name": "Blessing of the Fount",
+    "class": "Havencraft",
+    "setId": 10011,
+    "set": "Winterfest Wonders",
+    "type": "Spell",
+    "rarity": "Bronze",
+    "cost": 1,
+    "attack": 0,
+    "defense": 0,
+    "traits": [],
+    "keywords": [
+      "Enhance"
+    ],
+    "text": "Restore 1 defense to your leader.\nEnhance (3): Draw 2 cards.",
+    "rawSkillText": "Restore 1 defense to your leader.\n<b><color=Keyword>Enhance</color> (3)</b>: Draw 2 cards.",
+    "flavourText": "Only through generous acts does holy water spring forth.",
+    "rotation": true,
+    "token": false,
+    "maxCopies": 3,
+    "relatedCards": [],
+    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/8076f140d9544c46955a745316b5dcea.png",
+    "imageHash": "8076f140d9544c46955a745316b5dcea",
+    "bannerImageHash": "4dbe06946dbc4d388b62bd145358d2a5",
+    "evolved": null,
+    "styles": [],
+    "questions": [],
+    "newlyAdded": true,
     "modifiedInLatestUpdate": false
   },
   {
@@ -332,6 +364,78 @@
     "modifiedInLatestUpdate": false
   },
   {
+    "id": 10662112,
+    "baseCardId": 10662112,
+    "name": "Venerating Dyer",
+    "class": "Havencraft",
+    "setId": 10006,
+    "set": "Apocalypse Pact",
+    "type": "Amulet",
+    "rarity": "Silver",
+    "cost": 1,
+    "attack": 0,
+    "defense": 0,
+    "traits": [],
+    "keywords": [
+      "Countdown",
+      "Last Words",
+      "Venerating Dyer"
+    ],
+    "text": "Countdown (3)\nLast Words: Summon a Venerating Dyer.",
+    "rawSkillText": "<b><color=Keyword>Countdown</color> (3)</b>\n<b><color=Keyword>Last Words</color></b>: Summon a <b><i><color=Keyword>Venerating Dyer</color></i></b>.",
+    "flavourText": "Is this really my old town? Everything's changed.\nI was able to escape thanks to the liberation front.\nThe leader says they will tear it down and rebuild it the way it used to be.\nDear God, bring peace to our leader and our front.",
+    "rotation": true,
+    "token": true,
+    "maxCopies": 3,
+    "relatedCards": [
+      10662110
+    ],
+    "image": null,
+    "imageHash": "",
+    "bannerImageHash": "",
+    "evolved": null,
+    "styles": [],
+    "questions": [],
+    "newlyAdded": true,
+    "modifiedInLatestUpdate": false
+  },
+  {
+    "id": 10663112,
+    "baseCardId": 10663112,
+    "name": "Worshipful Crusader",
+    "class": "Havencraft",
+    "setId": 10006,
+    "set": "Apocalypse Pact",
+    "type": "Amulet",
+    "rarity": "Gold",
+    "cost": 1,
+    "attack": 0,
+    "defense": 0,
+    "traits": [],
+    "keywords": [
+      "Countdown",
+      "Last Words",
+      "Worshipful Crusader"
+    ],
+    "text": "Countdown (3)\nLast Words: Summon a Worshipful Crusader.",
+    "rawSkillText": "<b><color=Keyword>Countdown</color> (3)</b>\n<b><color=Keyword>Last Words</color></b>: Summon a <b><i><color=Keyword>Worshipful Crusader</color></i></b>.",
+    "flavourText": "Because of my uncertainty, I was never able to find the mole. Intel concerning a major operation was leaked, and the liberation front was wiped out. Our leader took his own life, and now I roam the streets, purposeless.\nDear God, may you set me on the path to happiness.",
+    "rotation": true,
+    "token": true,
+    "maxCopies": 3,
+    "relatedCards": [
+      10663110
+    ],
+    "image": null,
+    "imageHash": "",
+    "bannerImageHash": "",
+    "evolved": null,
+    "styles": [],
+    "questions": [],
+    "newlyAdded": true,
+    "modifiedInLatestUpdate": false
+  },
+  {
     "id": 10761210,
     "baseCardId": 10761210,
     "name": "Earrings of Sunlight",
@@ -364,6 +468,43 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
+    "modifiedInLatestUpdate": false
+  },
+  {
+    "id": 10962122,
+    "baseCardId": 10962122,
+    "name": "Miraculous Al-mi'raj",
+    "class": "Havencraft",
+    "setId": 10009,
+    "set": "Revenants of Azvaldt",
+    "type": "Amulet",
+    "rarity": "Silver",
+    "cost": 1,
+    "attack": 0,
+    "defense": 0,
+    "traits": [],
+    "keywords": [
+      "Countdown",
+      "Engage",
+      "Last Words",
+      "Miraculous Al-mi'raj"
+    ],
+    "text": "Countdown (3)\nLast Words: Summon a Miraculous Al-mi'raj.\n\nEngage (1): Advance this amulet's count by 1.",
+    "rawSkillText": "<b><color=Keyword>Countdown</color> (3)</b>\n<b><color=Keyword>Last Words</color></b>: Summon a <b><i><color=Keyword>Miraculous Al-mi'raj</color></i></b>.\n<hr><b><color=Keyword>Engage</color> (1)</b>: Advance this amulet's count by 1.",
+    "flavourText": "",
+    "rotation": true,
+    "token": true,
+    "maxCopies": 3,
+    "relatedCards": [
+      10962120
+    ],
+    "image": null,
+    "imageHash": "",
+    "bannerImageHash": "",
+    "evolved": null,
+    "styles": [],
+    "questions": [],
+    "newlyAdded": true,
     "modifiedInLatestUpdate": false
   },
   {
@@ -590,8 +731,8 @@
     "keywords": [
       "Ward"
     ],
-    "text": "Ward\nWhenever this follower is given + attack or defense on the field, restore 1 defense to your leader.",
-    "rawSkillText": "<b><color=Keyword>Ward</color></b>\nWhenever this follower is given + attack or defense on the field, restore 1 defense to your leader.",
+    "text": "Ward\nOnce on each of your turns, when this follower is given + attack or defense on the field, restore 1 defense to your leader.",
+    "rawSkillText": "<b><color=Keyword>Ward</color></b>\nOnce on each of your turns, when this follower is given + attack or defense on the field, restore 1 defense to your leader.",
     "flavourText": "Dreams of repose give way to the despair of harsh reality. A barrage of spears mercilessly assaults the knight, who has withstood them once before. But another challenger emerges—she follows in the knight's footsteps, and vows to return to the frontlines.",
     "rotation": false,
     "token": false,
@@ -601,8 +742,8 @@
     "imageHash": "ce1a8589a8b8482aa2a11b5d6bccc8e4",
     "bannerImageHash": "76729abe2e654efa9917e36faa70257f",
     "evolved": {
-      "text": "Ward\nWhenever this follower is given + attack or defense on the field, restore 1 defense to your leader.",
-      "rawSkillText": "<b><color=Keyword>Ward</color></b>\nWhenever this follower is given + attack or defense on the field, restore 1 defense to your leader.",
+      "text": "Ward\nOnce on each of your turns, when this follower is given + attack or defense on the field, restore 1 defense to your leader.",
+      "rawSkillText": "<b><color=Keyword>Ward</color></b>\nOnce on each of your turns, when this follower is given + attack or defense on the field, restore 1 defense to your leader.",
       "flavourText": "The overturned trial is empowered anew. A dire threat looms ahead—the Heir to Repose, who stole the adoration of the people, making them forget their god. The repose is not yet over. The despair has yet to end.",
       "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/240ce9376a42469fa7efb2722166910d.png",
       "imageHash": "240ce9376a42469fa7efb2722166910d",
@@ -616,7 +757,7 @@
       }
     ],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 10461120,
@@ -823,6 +964,45 @@
     "modifiedInLatestUpdate": false
   },
   {
+    "id": 11163110,
+    "baseCardId": 11163110,
+    "name": "Unica, Festival Dancer",
+    "class": "Havencraft",
+    "setId": 10011,
+    "set": "Winterfest Wonders",
+    "type": "Follower",
+    "rarity": "Gold",
+    "cost": 2,
+    "attack": 2,
+    "defense": 2,
+    "traits": [],
+    "keywords": [
+      "Enhance"
+    ],
+    "text": "Enhance (6): Super-evolve this follower.\n\nAt the end of your turn, restore 1 defense to your leader. If this follower is evolved, restore 2 defense instead.",
+    "rawSkillText": "<b><color=Keyword>Enhance</color> (6)</b>: Super-evolve this follower.\n<hr>At the end of your turn, restore 1 defense to your leader. If this follower is evolved, restore 2 defense instead.",
+    "flavourText": "Mulling over the merchant's words, the goddess soon found herself in the town plaza. And there she came across a group of townspeople dancing to a lively tune.\n—<i>Aether's Festival Quest</i>, Part 5",
+    "rotation": true,
+    "token": false,
+    "maxCopies": 3,
+    "relatedCards": [],
+    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/d9d79fef17fa458b822534ea09a83d06.png",
+    "imageHash": "d9d79fef17fa458b822534ea09a83d06",
+    "bannerImageHash": "f4b8310ca1054df2ae0f7c7630fb5314",
+    "evolved": {
+      "text": "Enhance (6): Super-evolve this follower.\n\nAt the end of your turn, restore 1 defense to your leader. If this follower is evolved, restore 2 defense instead.",
+      "rawSkillText": "<b><color=Keyword>Enhance</color> (6)</b>: Super-evolve this follower.\n<hr>At the end of your turn, restore 1 defense to your leader. If this follower is evolved, restore 2 defense instead.",
+      "flavourText": "\"Hey, miss! The best thing to do when you're down in the dumps is dance!\"\n\"Haha. Thank you for the advice.\"\n\"Always happy to spread the joy of dancing! Lalala!\"\nAnd as a smile crept across the goddess's face, she finally came to a realization.",
+      "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/d86c827b67cb48808272b4e3fdc042b0.png",
+      "imageHash": "d86c827b67cb48808272b4e3fdc042b0",
+      "bannerImageHash": "614e4ccafd22422884b670d99f19d2d4"
+    },
+    "styles": [],
+    "questions": [],
+    "newlyAdded": true,
+    "modifiedInLatestUpdate": false
+  },
+  {
     "id": 90061140,
     "baseCardId": 90061140,
     "name": "Bunnies of Desolation",
@@ -897,6 +1077,36 @@
     ],
     "questions": [],
     "newlyAdded": false,
+    "modifiedInLatestUpdate": false
+  },
+  {
+    "id": 11162310,
+    "baseCardId": 11162310,
+    "name": "Punishment from Above",
+    "class": "Havencraft",
+    "setId": 10011,
+    "set": "Winterfest Wonders",
+    "type": "Spell",
+    "rarity": "Silver",
+    "cost": 2,
+    "attack": 0,
+    "defense": 0,
+    "traits": [],
+    "keywords": [],
+    "text": "Destroy a random follower with the highest attack.",
+    "rawSkillText": "Destroy a random follower with the highest attack.",
+    "flavourText": "Those who turn their faces away from heaven shall not see the punishment fall from on high.",
+    "rotation": true,
+    "token": false,
+    "maxCopies": 3,
+    "relatedCards": [],
+    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/35ef2f0322804ee9ab76f556ca32c83f.png",
+    "imageHash": "35ef2f0322804ee9ab76f556ca32c83f",
+    "bannerImageHash": "365a0d5a24a54872a144c765f5dc28c6",
+    "evolved": null,
+    "styles": [],
+    "questions": [],
+    "newlyAdded": true,
     "modifiedInLatestUpdate": false
   },
   {
@@ -1055,7 +1265,7 @@
     "text": "Engage: Destroy this card. Draw X cards. X is the number of allied followers on the field with Ward.",
     "rawSkillText": "<b><color=Keyword>Engage</color></b>: Destroy this card. Draw X cards. X is the number of allied followers on the field with <b><color=Keyword>Ward</color></b>.",
     "flavourText": "When the going gets tough, the tough get going! And toughness isn't about the size of your muscles, by the way. It's the size of your heart.\n—<i>Games with Mistbloom</i>, No. 12: Lessons from Strength",
-    "rotation": true,
+    "rotation": false,
     "token": false,
     "maxCopies": 3,
     "relatedCards": [],
@@ -1072,6 +1282,42 @@
     ],
     "questions": [],
     "newlyAdded": false,
+    "modifiedInLatestUpdate": true
+  },
+  {
+    "id": 10661112,
+    "baseCardId": 10661112,
+    "name": "Prostrating Coward",
+    "class": "Havencraft",
+    "setId": 10006,
+    "set": "Apocalypse Pact",
+    "type": "Amulet",
+    "rarity": "Bronze",
+    "cost": 2,
+    "attack": 0,
+    "defense": 0,
+    "traits": [],
+    "keywords": [
+      "Countdown",
+      "Last Words",
+      "Prostrating Coward"
+    ],
+    "text": "Countdown (3)\nLast Words: Summon a Prostrating Coward.",
+    "rawSkillText": "<b><color=Keyword>Countdown</color> (3)</b>\n<b><color=Keyword>Last Words</color></b>: Summon a <b><i><color=Keyword>Prostrating Coward</color></i></b>.",
+    "flavourText": "the bad smell has not gone away\nmother says that it will be okay if we pray\ni will do as mother says becos i am a good girl\ndear god, please bring back my father",
+    "rotation": true,
+    "token": true,
+    "maxCopies": 3,
+    "relatedCards": [
+      10661110
+    ],
+    "image": null,
+    "imageHash": "",
+    "bannerImageHash": "",
+    "evolved": null,
+    "styles": [],
+    "questions": [],
+    "newlyAdded": true,
     "modifiedInLatestUpdate": false
   },
   {
@@ -1576,7 +1822,7 @@
     "text": "Fanfare: Select an enemy follower on the field and deal it 2 damage.\n\nWard\n\nEvolve: Replicate the effects of this card's Fanfare ability.",
     "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Select an enemy follower on the field and deal it 2 damage.\n<hr><b><color=Keyword>Ward</color></b>\n<hr><ev><b><color=Keyword>Evolve</color></b>: Replicate the effects of this card's <b><color=Keyword>Fanfare</color></b> ability.</ev>",
     "flavourText": "I would risk everything I am for a game with you. It's only polite you do the same for me. Draw a card, and don't try to put off the inevitable—it will only stir my wrath.\n—<i>Games with Mistbloom</i>, No. 8",
-    "rotation": true,
+    "rotation": false,
     "token": false,
     "maxCopies": 3,
     "relatedCards": [],
@@ -1594,7 +1840,7 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 10863110,
@@ -1761,6 +2007,88 @@
     "modifiedInLatestUpdate": false
   },
   {
+    "id": 11161120,
+    "baseCardId": 11161120,
+    "name": "Lightfooted Reindeer",
+    "class": "Havencraft",
+    "setId": 10011,
+    "set": "Winterfest Wonders",
+    "type": "Follower",
+    "rarity": "Bronze",
+    "cost": 3,
+    "attack": 2,
+    "defense": 4,
+    "traits": [],
+    "keywords": [
+      "Enhance",
+      "Rush",
+      "Storm"
+    ],
+    "text": "Enhance (6): Give this follower +2/+2 and Storm.\n\nRush",
+    "rawSkillText": "<b><color=Keyword>Enhance</color> (6)</b>: Give this follower +2/+2 and <b><color=Keyword>Storm</color></b>.\n<hr><b><color=Keyword>Rush</color></b>",
+    "flavourText": "Nothing can escape the goddess Aether's ears—not even rumors of a winter festival in a faraway land that is in urgent need of helpers.\n\"I will lend them my aid to ensure that everyone can enjoy that festival.\"\n—<i>Aether's Festival Quest</i>, Part 1",
+    "rotation": true,
+    "token": false,
+    "maxCopies": 3,
+    "relatedCards": [],
+    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/845a1716518c49cfbb5e073eaefe14b6.png",
+    "imageHash": "845a1716518c49cfbb5e073eaefe14b6",
+    "bannerImageHash": "cb50ae7f65464e8094e0f2ef176d4a51",
+    "evolved": {
+      "text": "Enhance (6): Give this follower +2/+2 and Storm.\n\nRush",
+      "rawSkillText": "<b><color=Keyword>Enhance</color> (6)</b>: Give this follower +2/+2 and <b><color=Keyword>Storm</color></b>.\n<hr><b><color=Keyword>Rush</color></b>",
+      "flavourText": "First, the goddess sought out the winter beast for advice on the things that children liked nowadays, for it delivered presents to all the children in the world. In response, the beast showed her the many gifts it carried in its sleigh.\n\"It seems that mortals have quite a large range of interests...\"",
+      "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/5bf6ab49a81a494f894fbb5058652440.png",
+      "imageHash": "5bf6ab49a81a494f894fbb5058652440",
+      "bannerImageHash": "cbd472a8945b4e719abe85485662ae10"
+    },
+    "styles": [],
+    "questions": [],
+    "newlyAdded": true,
+    "modifiedInLatestUpdate": false
+  },
+  {
+    "id": 11164120,
+    "baseCardId": 11164120,
+    "name": "Aether, Wings of Snow White",
+    "class": "Havencraft",
+    "setId": 10011,
+    "set": "Winterfest Wonders",
+    "type": "Follower",
+    "rarity": "Legendary",
+    "cost": 3,
+    "attack": 2,
+    "defense": 3,
+    "traits": [],
+    "keywords": [
+      "Evolve",
+      "Fanfare",
+      "Ward"
+    ],
+    "text": "Fanfare: Draw a follower that costs 5 or more.\n\nWard\n\nEvolve: Select an enemy follower on the field and deal it 2 damage.",
+    "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Draw a follower that costs 5 or more.\n<hr><b><color=Keyword>Ward</color></b>\n<hr><ev><b><color=Keyword>Evolve</color></b>: Select an enemy follower on the field and deal it 2 damage.</ev>",
+    "flavourText": "In conducting her research, the goddess realized the joy that came with discovery. Mingling amongst the mortals to converse with and understand them was surprisingly fun, so she decided to share the present of knowledge at the festival. \n\"Aether's Thrilling Goddess Quiz begins now!\"",
+    "rotation": true,
+    "token": false,
+    "maxCopies": 3,
+    "relatedCards": [],
+    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/a9f30c1d5e474269a807b01b5917b38a.png",
+    "imageHash": "a9f30c1d5e474269a807b01b5917b38a",
+    "bannerImageHash": "e7a925f48a4843e8a859f216567b1ace",
+    "evolved": {
+      "text": "Fanfare: Draw a follower that costs 5 or more.\n\nWard\n\nEvolve: Select an enemy follower on the field and deal it 2 damage.",
+      "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Draw a follower that costs 5 or more.\n<hr><b><color=Keyword>Ward</color></b>\n<hr><ev><b><color=Keyword>Evolve</color></b>: Select an enemy follower on the field and deal it 2 damage.</ev>",
+      "flavourText": "With the festival, snowball fights, hot springs, and other activities, the Valerians truly enjoy winter to its fullest extent. In that case, allow me to indulge in this occasion as my true self and bring more joy upon this festival.",
+      "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/e17bc57e1c584416b643b4f6dfb874dc.png",
+      "imageHash": "e17bc57e1c584416b643b4f6dfb874dc",
+      "bannerImageHash": "2a8fca22e96f45fdb531a3587ef65b75"
+    },
+    "styles": [],
+    "questions": [],
+    "newlyAdded": true,
+    "modifiedInLatestUpdate": false
+  },
+  {
     "id": 90061110,
     "baseCardId": 90061110,
     "name": "Holy Falcon",
@@ -1827,7 +2155,7 @@
     "text": "Return a random card from your hand to deck. Draw 3 cards.",
     "rawSkillText": "Return a random card from your hand to deck. Draw 3 cards.",
     "flavourText": "My turn to draw. It's during quiet moments like these that I can hear my blood boiling with anger at you savages—who wouldn't even sacrifice a tear for us.\n—<i>Games with Mistbloom</i>, No. 1",
-    "rotation": true,
+    "rotation": false,
     "token": false,
     "maxCopies": 3,
     "relatedCards": [],
@@ -1838,7 +2166,7 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 10661310,
@@ -1938,6 +2266,36 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
+    "modifiedInLatestUpdate": false
+  },
+  {
+    "id": 11163310,
+    "baseCardId": 11163310,
+    "name": "Refined Baking",
+    "class": "Havencraft",
+    "setId": 10011,
+    "set": "Winterfest Wonders",
+    "type": "Spell",
+    "rarity": "Gold",
+    "cost": 3,
+    "attack": 0,
+    "defense": 0,
+    "traits": [],
+    "keywords": [],
+    "text": "Select a card in your hand and return it to deck. Gain Crest: Refined Baking.",
+    "rawSkillText": "Select a card in your hand and return it to deck. Gain <b><i>Crest: Refined Baking</i></b>.",
+    "flavourText": "The goddess's plan finally came to fruition, and with it came a flurry of rumors.\n\"Dearest sister, what do you think is the best way to celebrate the winter festival?\"\n\"Why, baking a cake with you, my beloved.\"\n—<i>Aether's Festival Quest</i>, Part 6",
+    "rotation": true,
+    "token": false,
+    "maxCopies": 3,
+    "relatedCards": [],
+    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/22a136659b994b6e98cdfec254714e6f.png",
+    "imageHash": "22a136659b994b6e98cdfec254714e6f",
+    "bannerImageHash": "4ca33aa2e22c46cd91710eaf2fd8594b",
+    "evolved": null,
+    "styles": [],
+    "questions": [],
+    "newlyAdded": true,
     "modifiedInLatestUpdate": false
   },
   {
@@ -2109,7 +2467,7 @@
     "text": "Fanfare: Select an enemy follower on the field and deal it 5 damage.\n\nEngage: Destroy this card. Return 2 random cards from your hand to deck. Draw 2 cards.",
     "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Select an enemy follower on the field and deal it 5 damage.\n<hr><b><color=Keyword>Engage</color></b>: Destroy this card. Return 2 random cards from your hand to deck. Draw 2 cards.",
     "flavourText": "We shall continue these wagers until one side has nothing left. Your very life shall belong to me—and this cage shall be your world. But rest assured... I will at least keep you alive.",
-    "rotation": true,
+    "rotation": false,
     "token": false,
     "maxCopies": 3,
     "relatedCards": [],
@@ -2120,7 +2478,7 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 10763210,
@@ -2468,7 +2826,7 @@
     "text": "Fanfare: Select a Mode to activate.\n1. Evolve this follower.\n2. Evolve another random unevolved allied follower with Ward and give it +1/+1.\n\nWard\nAt the end of your turn, if this follower is evolved, give all other followers on the field -1/-1.",
     "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Select a <b><color=Keyword>Mode</color></b> to activate.\n<ridx=0>1. Evolve this follower.</ridx>\n<ridx=1>2. Evolve another random unevolved allied follower with <b><color=Keyword>Ward</color></b> and give it +1/+1.</ridx>\n<hr><b><color=Keyword>Ward</color></b>\nAt the end of your turn, if this follower is evolved, give all other followers on the field -1/-1.",
     "flavourText": "I'm Strength, beast of vitality! Hear my roar—graaawr! Look, I get that trusting someone can be scary, but fear inspires courage—and courage inspires strength. So bet on me! You won't regret it!",
-    "rotation": true,
+    "rotation": false,
     "token": false,
     "maxCopies": 3,
     "relatedCards": [],
@@ -2486,7 +2844,7 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 10662110,
@@ -2667,6 +3025,45 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
+    "modifiedInLatestUpdate": false
+  },
+  {
+    "id": 11162110,
+    "baseCardId": 11162110,
+    "name": "Crafty Merchant",
+    "class": "Havencraft",
+    "setId": 10011,
+    "set": "Winterfest Wonders",
+    "type": "Follower",
+    "rarity": "Silver",
+    "cost": 4,
+    "attack": 3,
+    "defense": 3,
+    "traits": [],
+    "keywords": [
+      "Fanfare"
+    ],
+    "text": "Fanfare: Restore 1 defense to your leader.\n\nDuring your turn, whenever your leader's defense is restored, deal 3 damage to a random enemy follower.",
+    "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Restore 1 defense to your leader.\n<hr>During your turn, whenever your leader's defense is restored, deal 3 damage to a random enemy follower.",
+    "flavourText": "The goddess continued her search, but despite all her notes, she still could not decide on an approach. Information, while powerful, is useless without action, so to implement what she had learned, she visited a merchant who could apparently source anything her customers desire.\n—<i>Aether's Festival Quest</i>, Part 4",
+    "rotation": true,
+    "token": false,
+    "maxCopies": 3,
+    "relatedCards": [],
+    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/288a046fc4cc4f4785798f59d942a66d.png",
+    "imageHash": "288a046fc4cc4f4785798f59d942a66d",
+    "bannerImageHash": "6f916f61644642d2bc4f14700e9e3448",
+    "evolved": {
+      "text": "Fanfare: Restore 1 defense to your leader.\n\nDuring your turn, whenever your leader's defense is restored, deal 3 damage to a random enemy follower.",
+      "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Restore 1 defense to your leader.\n<hr>During your turn, whenever your leader's defense is restored, deal 3 damage to a random enemy follower.",
+      "flavourText": "\"Welcome! How can I help ya?\"\n\"You wouldn't happen to have a game that anyone can enjoy, would you?\"\n\"I mean, I do, but are you sure you want it? It seems to me that you've already got something else in mind.\"",
+      "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/93cd40e620fd4a9394a715e59c77c994.png",
+      "imageHash": "93cd40e620fd4a9394a715e59c77c994",
+      "bannerImageHash": "6c530aefb23b4a75937f4834c25b64d0"
+    },
+    "styles": [],
+    "questions": [],
+    "newlyAdded": true,
     "modifiedInLatestUpdate": false
   },
   {
@@ -3138,7 +3535,7 @@
     "text": "Fanfare: Draw a card.\n\nDuring your turn, whenever you draw a card, deal 1 damage to all enemy followers.\n\nEvolve: Replicate the effects of this card's Fanfare ability.",
     "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Draw a card.\n<hr>During your turn, whenever you draw a card, deal 1 damage to all enemy followers.\n<hr><ev><b><color=Keyword>Evolve</color></b>: Replicate the effects of this card's <b><color=Keyword>Fanfare</color></b> ability.</ev>",
     "flavourText": "The games of the Flower Kami test your resolve. You wish to draw a card? Then discard one first. There is no gain without loss; there is no victory without blood.\n—<i>Games with Mistbloom</i>, No. 4",
-    "rotation": true,
+    "rotation": false,
     "token": false,
     "maxCopies": 3,
     "relatedCards": [],
@@ -3161,7 +3558,7 @@
       }
     ],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 10563110,
@@ -3186,7 +3583,7 @@
     "text": "Fanfare: Restore 1 defense to your leader.\n\nWard\nDuring your turn, whenever your leader's defense is restored, summon a Fox of Purity.\n\nEvolve: Replicate the effects of this card's Fanfare ability.\nSuper-Evolve: Replicate the effects of this card's Fanfare ability.",
     "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Restore 1 defense to your leader.\n<hr><b><color=Keyword>Ward</color></b>\nDuring your turn, whenever your leader's defense is restored, summon a <b><i><color=Keyword>Fox of Purity</color></i></b>.\n<hr><ev><b><color=Keyword>Evolve</color></b>: Replicate the effects of this card's <b><color=Keyword>Fanfare</color></b> ability.</ev>\n<sev><b><color=Keyword>Super-Evolve</color></b>: Replicate the effects of this card's <b><color=Keyword>Fanfare</color></b> ability.</sev>",
     "flavourText": "I pour my soul into every match. I buy victory with blood. Player... can you say the same?\n—<i>Games with Mistbloom</i>, No. 13",
-    "rotation": true,
+    "rotation": false,
     "token": false,
     "maxCopies": 3,
     "relatedCards": [
@@ -3206,7 +3603,7 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 10661110,
@@ -3345,6 +3742,50 @@
     "modifiedInLatestUpdate": false
   },
   {
+    "id": 11164110,
+    "baseCardId": 11164110,
+    "name": "Elana, Winter Prayer",
+    "class": "Havencraft",
+    "setId": 10011,
+    "set": "Winterfest Wonders",
+    "type": "Follower",
+    "rarity": "Legendary",
+    "cost": 5,
+    "attack": 5,
+    "defense": 5,
+    "traits": [],
+    "keywords": [
+      "Elana's Prayer",
+      "Evolve",
+      "Super-Evolve",
+      "Ward"
+    ],
+    "text": "Ward\n\nEvolve: Summon an Elana's Prayer.\nSuper-Evolve: Restore 3 defense to your leader.",
+    "rawSkillText": "<b><color=Keyword>Ward</color></b>\n<hr><ev><b><color=Keyword>Evolve</color></b>: Summon an <b><i><color=Keyword>Elana's Prayer</color></i></b>.</ev>\n<sev><b><color=Keyword>Super-Evolve</color></b>: Restore 3 defense to your leader.</sev>",
+    "flavourText": "I pray that no one will suffer a harsh winter. Despite the freezing temperatures, the cold does not bother me. The thought that my prayers would be heard and a soul would be spared seems to incredulously warm both my body and heart.",
+    "rotation": true,
+    "token": false,
+    "maxCopies": 3,
+    "relatedCards": [
+      90064220
+    ],
+    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/9037ee474445418e902ae954bf38cbbf.png",
+    "imageHash": "9037ee474445418e902ae954bf38cbbf",
+    "bannerImageHash": "d553102082404cbeadeda8c001e643e9",
+    "evolved": {
+      "text": "Ward\n\nEvolve: Summon an Elana's Prayer.\nSuper-Evolve: Restore 3 defense to your leader.",
+      "rawSkillText": "<b><color=Keyword>Ward</color></b>\n<hr><ev><b><color=Keyword>Evolve</color></b>: Summon an <b><i><color=Keyword>Elana's Prayer</color></i></b>.</ev>\n<sev><b><color=Keyword>Super-Evolve</color></b>: Restore 3 defense to your leader.</sev>",
+      "flavourText": "\"Hey, Elana. Do you want to go to the festival together?\"\n\"I'm in the middle of my prayers, Kel. You can go ahead.\"\n\"Well, this festival is meant to be a spiritual event, so it's just like praying!\"\n\"Just like praying? I-in that case, give me a moment!\"",
+      "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/7282ffdf8ee74df1bbbf365195d423f3.png",
+      "imageHash": "7282ffdf8ee74df1bbbf365195d423f3",
+      "bannerImageHash": "efcb775b98cf4cdaa9df895a60298e0d"
+    },
+    "styles": [],
+    "questions": [],
+    "newlyAdded": true,
+    "modifiedInLatestUpdate": false
+  },
+  {
     "id": 11062310,
     "baseCardId": 11062310,
     "name": "Destructive Propagation",
@@ -3377,6 +3818,36 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
+    "modifiedInLatestUpdate": false
+  },
+  {
+    "id": 90064220,
+    "baseCardId": 90064220,
+    "name": "Elana's Prayer",
+    "class": "Havencraft",
+    "setId": 90000,
+    "set": "90000",
+    "type": "Amulet",
+    "rarity": "Legendary",
+    "cost": 5,
+    "attack": 0,
+    "defense": 0,
+    "traits": [],
+    "keywords": [],
+    "text": "During your turn, whenever your leader's defense is restored, give all allied followers on the field +1/+1.",
+    "rawSkillText": "During your turn, whenever your leader's defense is restored, give all allied followers on the field +1/+1.",
+    "flavourText": "M-may my prayers aid you!",
+    "rotation": false,
+    "token": true,
+    "maxCopies": 3,
+    "relatedCards": [],
+    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/0994391d29c94be2bde064ae5c9d7bf9.png",
+    "imageHash": "0994391d29c94be2bde064ae5c9d7bf9",
+    "bannerImageHash": "8b1a5020c1ad479c8c7f27eff11e73cb",
+    "evolved": null,
+    "styles": [],
+    "questions": [],
+    "newlyAdded": true,
     "modifiedInLatestUpdate": false
   },
   {
@@ -3992,6 +4463,45 @@
     "modifiedInLatestUpdate": false
   },
   {
+    "id": 11162120,
+    "baseCardId": 11162120,
+    "name": "Priest of the Holy Cudgel",
+    "class": "Havencraft",
+    "setId": 10011,
+    "set": "Winterfest Wonders",
+    "type": "Follower",
+    "rarity": "Silver",
+    "cost": 6,
+    "attack": 4,
+    "defense": 5,
+    "traits": [],
+    "keywords": [
+      "Fanfare"
+    ],
+    "text": "Fanfare: Banish all enemy followers with 3 defense or less from the field.",
+    "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Banish all enemy followers with 3 defense or less from the field.",
+    "flavourText": "Her next stop was a town deep within the mountains, which was bustling with activity despite its inaccessibility. Surely people gathered there because they believe there was something worth seeing.\n—<i>Aether's Festival Quest</i>, Part 3",
+    "rotation": true,
+    "token": false,
+    "maxCopies": 3,
+    "relatedCards": [],
+    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/94d483b7ad10463eb69ff5000e7a07bf.png",
+    "imageHash": "94d483b7ad10463eb69ff5000e7a07bf",
+    "bannerImageHash": "2f5bb0c554394d2989a53cb77383fe70",
+    "evolved": {
+      "text": "Fanfare: Banish all enemy followers with 3 defense or less from the field.",
+      "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Banish all enemy followers with 3 defense or less from the field.",
+      "flavourText": "\"Excuse me. Is there an event happening here?\"\n\"I wouldn't call it an event. I am merely giving a sermon.\"\n\"A sermon?\"\n\"Yes. We must ensure that evil doesn't spread!\"\nAnd so the goddess added \"evil begone\" to her notes.",
+      "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/f85fac2da1424d39a64a4f5c0f5a5d4e.png",
+      "imageHash": "f85fac2da1424d39a64a4f5c0f5a5d4e",
+      "bannerImageHash": "beb26583d0674114bcac0517efb576b2"
+    },
+    "styles": [],
+    "questions": [],
+    "newlyAdded": true,
+    "modifiedInLatestUpdate": false
+  },
+  {
     "id": 90061130,
     "baseCardId": 90061130,
     "name": "Regal Falcon",
@@ -4335,7 +4845,7 @@
     "text": "Fanfare: Gain Crest: Kukishiro, Mistbloom. Return 2 random cards from your hand to deck. Draw 2 cards.\n\nRush",
     "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Gain <b><i>Crest: Kukishiro, Mistbloom</i></b>. Return 2 random cards from your hand to deck. Draw 2 cards.\n<hr><b><color=Keyword>Rush</color></b>",
     "flavourText": "You are in the presence of Kukishiro, Mistbloom. Challenge me, so I may carve open your chest and weigh your cowardly heart. Come—wager your life on the game. Wager <i>everything!</i>\n—<i>Games with Mistbloom</i>, No. 6",
-    "rotation": true,
+    "rotation": false,
     "token": false,
     "maxCopies": 3,
     "relatedCards": [
@@ -4361,7 +4871,7 @@
       }
     ],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 10764120,
@@ -4736,7 +5246,7 @@
     "text": "Fanfare: Summon 3 copies of Immovable Paladin.\n\nWard",
     "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Summon 3 copies of <b><i><color=Keyword>Immovable Paladin</color></i></b>.\n<hr><b><color=Keyword>Ward</color></b>",
     "flavourText": "How can you think with others whispering into your ear? To know victory, you must first know loss.\n—<i>Games with Mistbloom</i>, No. 10",
-    "rotation": true,
+    "rotation": false,
     "token": false,
     "maxCopies": 3,
     "relatedCards": [
@@ -4756,7 +5266,7 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 10762120,
@@ -4929,6 +5439,49 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
+    "modifiedInLatestUpdate": false
+  },
+  {
+    "id": 11161110,
+    "baseCardId": 11161110,
+    "name": "Snowbound Sprinter",
+    "class": "Havencraft",
+    "setId": 10011,
+    "set": "Winterfest Wonders",
+    "type": "Follower",
+    "rarity": "Bronze",
+    "cost": 8,
+    "attack": 5,
+    "defense": 5,
+    "traits": [],
+    "keywords": [
+      "Fanfare",
+      "Snow Knight",
+      "Storm"
+    ],
+    "text": "Fanfare: Summon 2 copies of Snow Knight.\n\nStorm",
+    "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Summon 2 copies of <b><i><color=Keyword>Snow Knight</color></i></b>.\n<hr><b><color=Keyword>Storm</color></b>",
+    "flavourText": "Realizing it's no easy task to create an event that captures the heart of every participant, the goddess donned a disguise and descended upon the land to conduct some necessary research on mortal happiness.\n—<i>Aether's Festival Quest</i>, Part 2",
+    "rotation": true,
+    "token": false,
+    "maxCopies": 3,
+    "relatedCards": [
+      90001130
+    ],
+    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/e1db38c1f1d449289c2f14d622e4b1b2.png",
+    "imageHash": "e1db38c1f1d449289c2f14d622e4b1b2",
+    "bannerImageHash": "8d58f96172984bab8a31c4e41d1d9e46",
+    "evolved": {
+      "text": "Fanfare: Summon 2 copies of Snow Knight.\n\nStorm",
+      "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Summon 2 copies of <b><i><color=Keyword>Snow Knight</color></i></b>.\n<hr><b><color=Keyword>Storm</color></b>",
+      "flavourText": "\"Oh yeeeah! I'm the fastest creature alive!\"\n\"Excuse me. What sort of events do you like?\"\n\"Can't you tell? Speedy ones! SPEEEED!\"\nAnd as the goddess watched the shrinking back of the sprinter, she jotted down a single word: \"races.\"",
+      "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/c306e2ecedff4aada34c00525e55ac27.png",
+      "imageHash": "c306e2ecedff4aada34c00525e55ac27",
+      "bannerImageHash": "ce5810a8093042c191512bcb62f88f70"
+    },
+    "styles": [],
+    "questions": [],
+    "newlyAdded": true,
     "modifiedInLatestUpdate": false
   },
   {

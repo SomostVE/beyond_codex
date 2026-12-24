@@ -1,17 +1,1851 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-21T11:56:46.866Z",
-  "previousGeneratedAt": "2026-12-14T21:03:32.830Z",
+  "generatedAt": "2026-12-24T06:23:04.052Z",
+  "previousGeneratedAt": "2026-12-21T11:56:46.866Z",
   "baselineAvailable": true,
   "policy": "append-or-replace-never-delete",
   "counts": {
-    "added": 0,
-    "modified": 0,
+    "added": 88,
+    "modified": 81,
     "removed": 0,
     "retainedMissingFromSource": 0
   },
-  "added": [],
-  "modified": [],
+  "added": [
+    {
+      "id": 90001120,
+      "name": "Frosty Snowman",
+      "class": "Neutral",
+      "set": "90000",
+      "rarity": "Bronze"
+    },
+    {
+      "id": 90001130,
+      "name": "Snow Knight",
+      "class": "Neutral",
+      "set": "90000",
+      "rarity": "Bronze"
+    },
+    {
+      "id": 11101310,
+      "name": "Escort Mission",
+      "class": "Neutral",
+      "set": "Winterfest Wonders",
+      "rarity": "Bronze"
+    },
+    {
+      "id": 11102310,
+      "name": "Cupid Strike",
+      "class": "Neutral",
+      "set": "Winterfest Wonders",
+      "rarity": "Silver"
+    },
+    {
+      "id": 90001140,
+      "name": "Wild Snowman",
+      "class": "Neutral",
+      "set": "90000",
+      "rarity": "Bronze"
+    },
+    {
+      "id": 11103310,
+      "name": "Stealthy Snack Break",
+      "class": "Neutral",
+      "set": "Winterfest Wonders",
+      "rarity": "Gold"
+    },
+    {
+      "id": 11101110,
+      "name": "Delivery Goblin Mage",
+      "class": "Neutral",
+      "set": "Winterfest Wonders",
+      "rarity": "Bronze"
+    },
+    {
+      "id": 11103110,
+      "name": "Feena, Super Cute Santa",
+      "class": "Neutral",
+      "set": "Winterfest Wonders",
+      "rarity": "Gold"
+    },
+    {
+      "id": 11104120,
+      "name": "Gabriel, Charitable Angel",
+      "class": "Neutral",
+      "set": "Winterfest Wonders",
+      "rarity": "Legendary"
+    },
+    {
+      "id": 11104110,
+      "name": "Alice, Wonderland Festival",
+      "class": "Neutral",
+      "set": "Winterfest Wonders",
+      "rarity": "Legendary"
+    },
+    {
+      "id": 11102110,
+      "name": "Rosso, Seraph of Charity",
+      "class": "Neutral",
+      "set": "Winterfest Wonders",
+      "rarity": "Silver"
+    },
+    {
+      "id": 11112120,
+      "name": "Reindeer Candlebearer",
+      "class": "Forestcraft",
+      "set": "Winterfest Wonders",
+      "rarity": "Silver"
+    },
+    {
+      "id": 11113310,
+      "name": "Deck the Tree",
+      "class": "Forestcraft",
+      "set": "Winterfest Wonders",
+      "rarity": "Gold"
+    },
+    {
+      "id": 11111110,
+      "name": "Fledgling Fashionista",
+      "class": "Forestcraft",
+      "set": "Winterfest Wonders",
+      "rarity": "Bronze"
+    },
+    {
+      "id": 11112110,
+      "name": "Midwinter Leaf Man",
+      "class": "Forestcraft",
+      "set": "Winterfest Wonders",
+      "rarity": "Silver"
+    },
+    {
+      "id": 11113110,
+      "name": "Lily, Niveous Nostalgia",
+      "class": "Forestcraft",
+      "set": "Winterfest Wonders",
+      "rarity": "Gold"
+    },
+    {
+      "id": 11112310,
+      "name": "Nomadic Lessons",
+      "class": "Forestcraft",
+      "set": "Winterfest Wonders",
+      "rarity": "Silver"
+    },
+    {
+      "id": 11114110,
+      "name": "Rayne, Illuminated Smith",
+      "class": "Forestcraft",
+      "set": "Winterfest Wonders",
+      "rarity": "Legendary"
+    },
+    {
+      "id": 11114120,
+      "name": "Piercye, Queen of Beauty",
+      "class": "Forestcraft",
+      "set": "Winterfest Wonders",
+      "rarity": "Legendary"
+    },
+    {
+      "id": 11111310,
+      "name": "Path of Scales",
+      "class": "Forestcraft",
+      "set": "Winterfest Wonders",
+      "rarity": "Bronze"
+    },
+    {
+      "id": 11111120,
+      "name": "Sparkling Treant",
+      "class": "Forestcraft",
+      "set": "Winterfest Wonders",
+      "rarity": "Bronze"
+    },
+    {
+      "id": 11124120,
+      "name": "Lecia & Nano, Twilight Gifts",
+      "class": "Swordcraft",
+      "set": "Winterfest Wonders",
+      "rarity": "Legendary"
+    },
+    {
+      "id": 11121310,
+      "name": "Weapon Appraisal",
+      "class": "Swordcraft",
+      "set": "Winterfest Wonders",
+      "rarity": "Bronze"
+    },
+    {
+      "id": 11123310,
+      "name": "Monika's Taste Test",
+      "class": "Swordcraft",
+      "set": "Winterfest Wonders",
+      "rarity": "Gold"
+    },
+    {
+      "id": 11121110,
+      "name": "Charitable Thief",
+      "class": "Swordcraft",
+      "set": "Winterfest Wonders",
+      "rarity": "Bronze"
+    },
+    {
+      "id": 11122110,
+      "name": "Floating Scout",
+      "class": "Swordcraft",
+      "set": "Winterfest Wonders",
+      "rarity": "Silver"
+    },
+    {
+      "id": 11123110,
+      "name": "Teena, Hoarfrost Blaze",
+      "class": "Swordcraft",
+      "set": "Winterfest Wonders",
+      "rarity": "Gold"
+    },
+    {
+      "id": 11121120,
+      "name": "Jolly Pugilist",
+      "class": "Swordcraft",
+      "set": "Winterfest Wonders",
+      "rarity": "Bronze"
+    },
+    {
+      "id": 11122120,
+      "name": "Lucius, Blizzard Blade",
+      "class": "Swordcraft",
+      "set": "Winterfest Wonders",
+      "rarity": "Silver"
+    },
+    {
+      "id": 11124110,
+      "name": "Albert, Frosted Lightning",
+      "class": "Swordcraft",
+      "set": "Winterfest Wonders",
+      "rarity": "Legendary"
+    },
+    {
+      "id": 11122310,
+      "name": "Sneaky, Sneaky",
+      "class": "Swordcraft",
+      "set": "Winterfest Wonders",
+      "rarity": "Silver"
+    },
+    {
+      "id": 11133110,
+      "name": "Melvie, Starry Princess",
+      "class": "Runecraft",
+      "set": "Winterfest Wonders",
+      "rarity": "Gold"
+    },
+    {
+      "id": 11131110,
+      "name": "Sprite Charmer",
+      "class": "Runecraft",
+      "set": "Winterfest Wonders",
+      "rarity": "Bronze"
+    },
+    {
+      "id": 11132120,
+      "name": "Frozen Fae Owl",
+      "class": "Runecraft",
+      "set": "Winterfest Wonders",
+      "rarity": "Silver"
+    },
+    {
+      "id": 11133310,
+      "name": "Flurrying Guidance",
+      "class": "Runecraft",
+      "set": "Winterfest Wonders",
+      "rarity": "Gold"
+    },
+    {
+      "id": 11132310,
+      "name": "Walking on Water",
+      "class": "Runecraft",
+      "set": "Winterfest Wonders",
+      "rarity": "Silver"
+    },
+    {
+      "id": 11131120,
+      "name": "Snowman Conjurer",
+      "class": "Runecraft",
+      "set": "Winterfest Wonders",
+      "rarity": "Bronze"
+    },
+    {
+      "id": 11134110,
+      "name": "Bergent, Destructive Festival",
+      "class": "Runecraft",
+      "set": "Winterfest Wonders",
+      "rarity": "Legendary"
+    },
+    {
+      "id": 11131310,
+      "name": "Mirage Strike",
+      "class": "Runecraft",
+      "set": "Winterfest Wonders",
+      "rarity": "Bronze"
+    },
+    {
+      "id": 11132110,
+      "name": "Glorious Witch",
+      "class": "Runecraft",
+      "set": "Winterfest Wonders",
+      "rarity": "Silver"
+    },
+    {
+      "id": 11134120,
+      "name": "Daria, Polar Ascension",
+      "class": "Runecraft",
+      "set": "Winterfest Wonders",
+      "rarity": "Legendary"
+    },
+    {
+      "id": 11142120,
+      "name": "Zell, Mistralreader",
+      "class": "Dragoncraft",
+      "set": "Winterfest Wonders",
+      "rarity": "Silver"
+    },
+    {
+      "id": 11144122,
+      "name": "Filene, Whitefrost Cheer",
+      "class": "Dragoncraft",
+      "set": "Winterfest Wonders",
+      "rarity": "Legendary"
+    },
+    {
+      "id": 11143110,
+      "name": "Eyfa, Mistralrider",
+      "class": "Dragoncraft",
+      "set": "Winterfest Wonders",
+      "rarity": "Gold"
+    },
+    {
+      "id": 11141310,
+      "name": "Let Sleeping Dragons Lie",
+      "class": "Dragoncraft",
+      "set": "Winterfest Wonders",
+      "rarity": "Bronze"
+    },
+    {
+      "id": 11143310,
+      "name": "Gifts of Fellowship",
+      "class": "Dragoncraft",
+      "set": "Winterfest Wonders",
+      "rarity": "Gold"
+    },
+    {
+      "id": 11141120,
+      "name": "Mermaid of the Deep",
+      "class": "Dragoncraft",
+      "set": "Winterfest Wonders",
+      "rarity": "Bronze"
+    },
+    {
+      "id": 11144120,
+      "name": "Filene, Whitefrost Cheer",
+      "class": "Dragoncraft",
+      "set": "Winterfest Wonders",
+      "rarity": "Legendary"
+    },
+    {
+      "id": 11142110,
+      "name": "Dragonwear Craftsman",
+      "class": "Dragoncraft",
+      "set": "Winterfest Wonders",
+      "rarity": "Silver"
+    },
+    {
+      "id": 11144110,
+      "name": "Fennie, Legendary Phoenix",
+      "class": "Dragoncraft",
+      "set": "Winterfest Wonders",
+      "rarity": "Legendary"
+    },
+    {
+      "id": 11141110,
+      "name": "Frost Dragon",
+      "class": "Dragoncraft",
+      "set": "Winterfest Wonders",
+      "rarity": "Bronze"
+    },
+    {
+      "id": 11142310,
+      "name": "Fierce Landing",
+      "class": "Dragoncraft",
+      "set": "Winterfest Wonders",
+      "rarity": "Silver"
+    },
+    {
+      "id": 11151310,
+      "name": "Bladebound",
+      "class": "Abysscraft",
+      "set": "Winterfest Wonders",
+      "rarity": "Bronze"
+    },
+    {
+      "id": 11152110,
+      "name": "Seductive Spideress",
+      "class": "Abysscraft",
+      "set": "Winterfest Wonders",
+      "rarity": "Silver"
+    },
+    {
+      "id": 11154120,
+      "name": "Cerberus, Festive Hellfire",
+      "class": "Abysscraft",
+      "set": "Winterfest Wonders",
+      "rarity": "Legendary"
+    },
+    {
+      "id": 11153310,
+      "name": "Hellhound's Snow Day",
+      "class": "Abysscraft",
+      "set": "Winterfest Wonders",
+      "rarity": "Gold"
+    },
+    {
+      "id": 10952112,
+      "name": "Void Colonel",
+      "class": "Abysscraft",
+      "set": "Revenants of Azvaldt",
+      "rarity": "Silver"
+    },
+    {
+      "id": 11152120,
+      "name": "Almina, Santa Trainee",
+      "class": "Abysscraft",
+      "set": "Winterfest Wonders",
+      "rarity": "Silver"
+    },
+    {
+      "id": 11152310,
+      "name": "Monstrous Resurrection",
+      "class": "Abysscraft",
+      "set": "Winterfest Wonders",
+      "rarity": "Silver"
+    },
+    {
+      "id": 11153110,
+      "name": "Nhilm & Hejve, Wishful Twins",
+      "class": "Abysscraft",
+      "set": "Winterfest Wonders",
+      "rarity": "Gold"
+    },
+    {
+      "id": 11154110,
+      "name": "Vania, Moonlit Princess",
+      "class": "Abysscraft",
+      "set": "Winterfest Wonders",
+      "rarity": "Legendary"
+    },
+    {
+      "id": 11151120,
+      "name": "Fiend of the Frozen Depths",
+      "class": "Abysscraft",
+      "set": "Winterfest Wonders",
+      "rarity": "Bronze"
+    },
+    {
+      "id": 11151110,
+      "name": "Snowball Scamps",
+      "class": "Abysscraft",
+      "set": "Winterfest Wonders",
+      "rarity": "Bronze"
+    },
+    {
+      "id": 11161310,
+      "name": "Blessing of the Fount",
+      "class": "Havencraft",
+      "set": "Winterfest Wonders",
+      "rarity": "Bronze"
+    },
+    {
+      "id": 10662112,
+      "name": "Venerating Dyer",
+      "class": "Havencraft",
+      "set": "Apocalypse Pact",
+      "rarity": "Silver"
+    },
+    {
+      "id": 10663112,
+      "name": "Worshipful Crusader",
+      "class": "Havencraft",
+      "set": "Apocalypse Pact",
+      "rarity": "Gold"
+    },
+    {
+      "id": 10962122,
+      "name": "Miraculous Al-mi'raj",
+      "class": "Havencraft",
+      "set": "Revenants of Azvaldt",
+      "rarity": "Silver"
+    },
+    {
+      "id": 11163110,
+      "name": "Unica, Festival Dancer",
+      "class": "Havencraft",
+      "set": "Winterfest Wonders",
+      "rarity": "Gold"
+    },
+    {
+      "id": 11162310,
+      "name": "Punishment from Above",
+      "class": "Havencraft",
+      "set": "Winterfest Wonders",
+      "rarity": "Silver"
+    },
+    {
+      "id": 10661112,
+      "name": "Prostrating Coward",
+      "class": "Havencraft",
+      "set": "Apocalypse Pact",
+      "rarity": "Bronze"
+    },
+    {
+      "id": 11161120,
+      "name": "Lightfooted Reindeer",
+      "class": "Havencraft",
+      "set": "Winterfest Wonders",
+      "rarity": "Bronze"
+    },
+    {
+      "id": 11164120,
+      "name": "Aether, Wings of Snow White",
+      "class": "Havencraft",
+      "set": "Winterfest Wonders",
+      "rarity": "Legendary"
+    },
+    {
+      "id": 11163310,
+      "name": "Refined Baking",
+      "class": "Havencraft",
+      "set": "Winterfest Wonders",
+      "rarity": "Gold"
+    },
+    {
+      "id": 11162110,
+      "name": "Crafty Merchant",
+      "class": "Havencraft",
+      "set": "Winterfest Wonders",
+      "rarity": "Silver"
+    },
+    {
+      "id": 11164110,
+      "name": "Elana, Winter Prayer",
+      "class": "Havencraft",
+      "set": "Winterfest Wonders",
+      "rarity": "Legendary"
+    },
+    {
+      "id": 90064220,
+      "name": "Elana's Prayer",
+      "class": "Havencraft",
+      "set": "90000",
+      "rarity": "Legendary"
+    },
+    {
+      "id": 11162120,
+      "name": "Priest of the Holy Cudgel",
+      "class": "Havencraft",
+      "set": "Winterfest Wonders",
+      "rarity": "Silver"
+    },
+    {
+      "id": 11161110,
+      "name": "Snowbound Sprinter",
+      "class": "Havencraft",
+      "set": "Winterfest Wonders",
+      "rarity": "Bronze"
+    },
+    {
+      "id": 11171110,
+      "name": "Festival Pup",
+      "class": "Portalcraft",
+      "set": "Winterfest Wonders",
+      "rarity": "Bronze"
+    },
+    {
+      "id": 11172120,
+      "name": "Carnelia, Devoted Heart",
+      "class": "Portalcraft",
+      "set": "Winterfest Wonders",
+      "rarity": "Silver"
+    },
+    {
+      "id": 11173110,
+      "name": "Lazuli, Warmth Connector",
+      "class": "Portalcraft",
+      "set": "Winterfest Wonders",
+      "rarity": "Gold"
+    },
+    {
+      "id": 11172310,
+      "name": "Puppet Mass Production",
+      "class": "Portalcraft",
+      "set": "Winterfest Wonders",
+      "rarity": "Silver"
+    },
+    {
+      "id": 11173310,
+      "name": "Innocent Shopping Spree",
+      "class": "Portalcraft",
+      "set": "Winterfest Wonders",
+      "rarity": "Gold"
+    },
+    {
+      "id": 11171120,
+      "name": "Resting Mechanic",
+      "class": "Portalcraft",
+      "set": "Winterfest Wonders",
+      "rarity": "Bronze"
+    },
+    {
+      "id": 11172110,
+      "name": "Frozen Puppeteer",
+      "class": "Portalcraft",
+      "set": "Winterfest Wonders",
+      "rarity": "Silver"
+    },
+    {
+      "id": 11171310,
+      "name": "Imprudent Excavation",
+      "class": "Portalcraft",
+      "set": "Winterfest Wonders",
+      "rarity": "Bronze"
+    },
+    {
+      "id": 11174110,
+      "name": "Orchis & Zwei, Wintry Hearts",
+      "class": "Portalcraft",
+      "set": "Winterfest Wonders",
+      "rarity": "Legendary"
+    },
+    {
+      "id": 11174120,
+      "name": "Vesha, Herald of Tranquility",
+      "class": "Portalcraft",
+      "set": "Winterfest Wonders",
+      "rarity": "Legendary"
+    }
+  ],
+  "modified": [
+    {
+      "id": 10501110,
+      "name": "Monster Litterateur",
+      "class": "Neutral",
+      "set": "Blossoming Fate",
+      "rarity": "Bronze",
+      "changes": [
+        {
+          "field": "rotation",
+          "before": true,
+          "after": false
+        }
+      ]
+    },
+    {
+      "id": 10503210,
+      "name": "World of Games",
+      "class": "Neutral",
+      "set": "Blossoming Fate",
+      "rarity": "Gold",
+      "changes": [
+        {
+          "field": "rotation",
+          "before": true,
+          "after": false
+        }
+      ]
+    },
+    {
+      "id": 10502120,
+      "name": "Behemoth General",
+      "class": "Neutral",
+      "set": "Blossoming Fate",
+      "rarity": "Silver",
+      "changes": [
+        {
+          "field": "rotation",
+          "before": true,
+          "after": false
+        }
+      ]
+    },
+    {
+      "id": 10502110,
+      "name": "Goddess of Starlight",
+      "class": "Neutral",
+      "set": "Blossoming Fate",
+      "rarity": "Silver",
+      "changes": [
+        {
+          "field": "rotation",
+          "before": true,
+          "after": false
+        }
+      ]
+    },
+    {
+      "id": 10503310,
+      "name": "Fate of the World",
+      "class": "Neutral",
+      "set": "Blossoming Fate",
+      "rarity": "Gold",
+      "changes": [
+        {
+          "field": "rotation",
+          "before": true,
+          "after": false
+        }
+      ]
+    },
+    {
+      "id": 10504110,
+      "name": "Getenou, Eightfold Glory",
+      "class": "Neutral",
+      "set": "Blossoming Fate",
+      "rarity": "Legendary",
+      "changes": [
+        {
+          "field": "rotation",
+          "before": true,
+          "after": false
+        }
+      ]
+    },
+    {
+      "id": 10511110,
+      "name": "Prudent Tanuki",
+      "class": "Forestcraft",
+      "set": "Blossoming Fate",
+      "rarity": "Bronze",
+      "changes": [
+        {
+          "field": "rotation",
+          "before": true,
+          "after": false
+        }
+      ]
+    },
+    {
+      "id": 10512110,
+      "name": "Flowering Friendship",
+      "class": "Forestcraft",
+      "set": "Blossoming Fate",
+      "rarity": "Silver",
+      "changes": [
+        {
+          "field": "rotation",
+          "before": true,
+          "after": false
+        }
+      ]
+    },
+    {
+      "id": 10514110,
+      "name": "Wolfraud, Skybound Hanged Man",
+      "class": "Forestcraft",
+      "set": "Blossoming Fate",
+      "rarity": "Legendary",
+      "changes": [
+        {
+          "field": "rotation",
+          "before": true,
+          "after": false
+        }
+      ]
+    },
+    {
+      "id": 10511310,
+      "name": "Flight of the Swarmpetal",
+      "class": "Forestcraft",
+      "set": "Blossoming Fate",
+      "rarity": "Bronze",
+      "changes": [
+        {
+          "field": "rotation",
+          "before": true,
+          "after": false
+        }
+      ]
+    },
+    {
+      "id": 10514120,
+      "name": "Miroku, Swarmpetal",
+      "class": "Forestcraft",
+      "set": "Blossoming Fate",
+      "rarity": "Legendary",
+      "changes": [
+        {
+          "field": "rotation",
+          "before": true,
+          "after": false
+        }
+      ]
+    },
+    {
+      "id": 10512310,
+      "name": "Quiet Encouragement",
+      "class": "Forestcraft",
+      "set": "Blossoming Fate",
+      "rarity": "Silver",
+      "changes": [
+        {
+          "field": "rotation",
+          "before": true,
+          "after": false
+        }
+      ]
+    },
+    {
+      "id": 10513310,
+      "name": "Grace of the Swarmpetal",
+      "class": "Forestcraft",
+      "set": "Blossoming Fate",
+      "rarity": "Gold",
+      "changes": [
+        {
+          "field": "rotation",
+          "before": true,
+          "after": false
+        }
+      ]
+    },
+    {
+      "id": 10511120,
+      "name": "Battledore Woodsmaiden",
+      "class": "Forestcraft",
+      "set": "Blossoming Fate",
+      "rarity": "Bronze",
+      "changes": [
+        {
+          "field": "rotation",
+          "before": true,
+          "after": false
+        }
+      ]
+    },
+    {
+      "id": 10512120,
+      "name": "Fairy Beastwhisperer",
+      "class": "Forestcraft",
+      "set": "Blossoming Fate",
+      "rarity": "Silver",
+      "changes": [
+        {
+          "field": "rotation",
+          "before": true,
+          "after": false
+        }
+      ]
+    },
+    {
+      "id": 10513110,
+      "name": "Spirited Skipper",
+      "class": "Forestcraft",
+      "set": "Blossoming Fate",
+      "rarity": "Gold",
+      "changes": [
+        {
+          "field": "rotation",
+          "before": true,
+          "after": false
+        }
+      ]
+    },
+    {
+      "id": 10223120,
+      "name": "Prim, Princess's Picnic",
+      "class": "Swordcraft",
+      "set": "Infinity Evolved",
+      "rarity": "Gold",
+      "changes": [
+        {
+          "field": "relatedCards",
+          "before": [
+            90023110,
+            10223120
+          ],
+          "after": [
+            90023110
+          ]
+        }
+      ]
+    },
+    {
+      "id": 10521310,
+      "name": "Extravagance of the Goldbloom",
+      "class": "Swordcraft",
+      "set": "Blossoming Fate",
+      "rarity": "Bronze",
+      "changes": [
+        {
+          "field": "rotation",
+          "before": true,
+          "after": false
+        }
+      ]
+    },
+    {
+      "id": 10522310,
+      "name": "Serenity's Shield",
+      "class": "Swordcraft",
+      "set": "Blossoming Fate",
+      "rarity": "Silver",
+      "changes": [
+        {
+          "field": "rotation",
+          "before": true,
+          "after": false
+        }
+      ]
+    },
+    {
+      "id": 10521120,
+      "name": "Smoke-Shrouded Beauty",
+      "class": "Swordcraft",
+      "set": "Blossoming Fate",
+      "rarity": "Bronze",
+      "changes": [
+        {
+          "field": "rotation",
+          "before": true,
+          "after": false
+        }
+      ]
+    },
+    {
+      "id": 10523310,
+      "name": "Splendor of the Goldbloom",
+      "class": "Swordcraft",
+      "set": "Blossoming Fate",
+      "rarity": "Gold",
+      "changes": [
+        {
+          "field": "rotation",
+          "before": true,
+          "after": false
+        }
+      ]
+    },
+    {
+      "id": 10523110,
+      "name": "Unmoving Tactician",
+      "class": "Swordcraft",
+      "set": "Blossoming Fate",
+      "rarity": "Gold",
+      "changes": [
+        {
+          "field": "rotation",
+          "before": true,
+          "after": false
+        }
+      ]
+    },
+    {
+      "id": 10524120,
+      "name": "Unkei, Goldbloom",
+      "class": "Swordcraft",
+      "set": "Blossoming Fate",
+      "rarity": "Legendary",
+      "changes": [
+        {
+          "field": "rotation",
+          "before": true,
+          "after": false
+        }
+      ]
+    },
+    {
+      "id": 10521110,
+      "name": "Altruistic Aristocrat",
+      "class": "Swordcraft",
+      "set": "Blossoming Fate",
+      "rarity": "Bronze",
+      "changes": [
+        {
+          "field": "rotation",
+          "before": true,
+          "after": false
+        }
+      ]
+    },
+    {
+      "id": 10522110,
+      "name": "Swift Staffmaster",
+      "class": "Swordcraft",
+      "set": "Blossoming Fate",
+      "rarity": "Silver",
+      "changes": [
+        {
+          "field": "rotation",
+          "before": true,
+          "after": false
+        }
+      ]
+    },
+    {
+      "id": 10522120,
+      "name": "Amphibian Goldmuncher",
+      "class": "Swordcraft",
+      "set": "Blossoming Fate",
+      "rarity": "Silver",
+      "changes": [
+        {
+          "field": "rotation",
+          "before": true,
+          "after": false
+        }
+      ]
+    },
+    {
+      "id": 10524110,
+      "name": "Oluon, Raging Chariot",
+      "class": "Swordcraft",
+      "set": "Blossoming Fate",
+      "rarity": "Legendary",
+      "changes": [
+        {
+          "field": "rotation",
+          "before": true,
+          "after": false
+        }
+      ]
+    },
+    {
+      "id": 10534110,
+      "name": "Lhynkal, Wandering Fool",
+      "class": "Runecraft",
+      "set": "Blossoming Fate",
+      "rarity": "Legendary",
+      "changes": [
+        {
+          "field": "rotation",
+          "before": true,
+          "after": false
+        }
+      ]
+    },
+    {
+      "id": 10532310,
+      "name": "Kitty Cunning",
+      "class": "Runecraft",
+      "set": "Blossoming Fate",
+      "rarity": "Silver",
+      "changes": [
+        {
+          "field": "rotation",
+          "before": true,
+          "after": false
+        }
+      ]
+    },
+    {
+      "id": 10531310,
+      "name": "Metamorphosis of the Dawnblossom",
+      "class": "Runecraft",
+      "set": "Blossoming Fate",
+      "rarity": "Bronze",
+      "changes": [
+        {
+          "field": "rotation",
+          "before": true,
+          "after": false
+        }
+      ]
+    },
+    {
+      "id": 10531110,
+      "name": "Terraforming Wizard",
+      "class": "Runecraft",
+      "set": "Blossoming Fate",
+      "rarity": "Bronze",
+      "changes": [
+        {
+          "field": "rotation",
+          "before": true,
+          "after": false
+        }
+      ]
+    },
+    {
+      "id": 10532110,
+      "name": "Insomniac Witch",
+      "class": "Runecraft",
+      "set": "Blossoming Fate",
+      "rarity": "Silver",
+      "changes": [
+        {
+          "field": "rotation",
+          "before": true,
+          "after": false
+        }
+      ]
+    },
+    {
+      "id": 10531120,
+      "name": "Waterbending Charmwielder",
+      "class": "Runecraft",
+      "set": "Blossoming Fate",
+      "rarity": "Bronze",
+      "changes": [
+        {
+          "field": "rotation",
+          "before": true,
+          "after": false
+        }
+      ]
+    },
+    {
+      "id": 10532120,
+      "name": "Woodsong Haikumaster",
+      "class": "Runecraft",
+      "set": "Blossoming Fate",
+      "rarity": "Silver",
+      "changes": [
+        {
+          "field": "rotation",
+          "before": true,
+          "after": false
+        }
+      ]
+    },
+    {
+      "id": 10533110,
+      "name": "Emperor of Elements",
+      "class": "Runecraft",
+      "set": "Blossoming Fate",
+      "rarity": "Gold",
+      "changes": [
+        {
+          "field": "rotation",
+          "before": true,
+          "after": false
+        }
+      ]
+    },
+    {
+      "id": 10533310,
+      "name": "Grandeur of the Dawnblossom",
+      "class": "Runecraft",
+      "set": "Blossoming Fate",
+      "rarity": "Gold",
+      "changes": [
+        {
+          "field": "rotation",
+          "before": true,
+          "after": false
+        }
+      ]
+    },
+    {
+      "id": 10534120,
+      "name": "Ara, Dawnblossom",
+      "class": "Runecraft",
+      "set": "Blossoming Fate",
+      "rarity": "Legendary",
+      "changes": [
+        {
+          "field": "rotation",
+          "before": true,
+          "after": false
+        }
+      ]
+    },
+    {
+      "id": 10541110,
+      "name": "Springwell Steward",
+      "class": "Dragoncraft",
+      "set": "Blossoming Fate",
+      "rarity": "Bronze",
+      "changes": [
+        {
+          "field": "rotation",
+          "before": true,
+          "after": false
+        }
+      ]
+    },
+    {
+      "id": 10542120,
+      "name": "Jellyfish Dancer",
+      "class": "Dragoncraft",
+      "set": "Blossoming Fate",
+      "rarity": "Silver",
+      "changes": [
+        {
+          "field": "rotation",
+          "before": true,
+          "after": false
+        }
+      ]
+    },
+    {
+      "id": 10543310,
+      "name": "Sloth of the Crestpetal",
+      "class": "Dragoncraft",
+      "set": "Blossoming Fate",
+      "rarity": "Gold",
+      "changes": [
+        {
+          "field": "rotation",
+          "before": true,
+          "after": false
+        }
+      ]
+    },
+    {
+      "id": 10544120,
+      "name": "Yube, Crestpetal",
+      "class": "Dragoncraft",
+      "set": "Blossoming Fate",
+      "rarity": "Legendary",
+      "changes": [
+        {
+          "field": "rotation",
+          "before": true,
+          "after": false
+        }
+      ]
+    },
+    {
+      "id": 10541310,
+      "name": "Blade of the Crestpetal",
+      "class": "Dragoncraft",
+      "set": "Blossoming Fate",
+      "rarity": "Bronze",
+      "changes": [
+        {
+          "field": "rotation",
+          "before": true,
+          "after": false
+        }
+      ]
+    },
+    {
+      "id": 10542310,
+      "name": "Roar of Prominence",
+      "class": "Dragoncraft",
+      "set": "Blossoming Fate",
+      "rarity": "Silver",
+      "changes": [
+        {
+          "field": "rotation",
+          "before": true,
+          "after": false
+        }
+      ]
+    },
+    {
+      "id": 10541120,
+      "name": "Stormy Shamisen Shredder",
+      "class": "Dragoncraft",
+      "set": "Blossoming Fate",
+      "rarity": "Bronze",
+      "changes": [
+        {
+          "field": "rotation",
+          "before": true,
+          "after": false
+        }
+      ]
+    },
+    {
+      "id": 10842310,
+      "name": "Art of Decay",
+      "class": "Dragoncraft",
+      "set": "Chronicle of Destiny",
+      "rarity": "Silver",
+      "changes": [
+        {
+          "field": "text",
+          "before": "Deal 4 damage to a random enemy follower. Deal 4 damage to the enemy leader.",
+          "after": "Deal 4 damage to a random enemy follower and the enemy leader."
+        },
+        {
+          "field": "rawSkillText",
+          "before": "Deal 4 damage to a random enemy follower. Deal 4 damage to the enemy leader.",
+          "after": "Deal 4 damage to a random enemy follower and the enemy leader."
+        }
+      ]
+    },
+    {
+      "id": 10543110,
+      "name": "Ruinbringer",
+      "class": "Dragoncraft",
+      "set": "Blossoming Fate",
+      "rarity": "Gold",
+      "changes": [
+        {
+          "field": "rotation",
+          "before": true,
+          "after": false
+        }
+      ]
+    },
+    {
+      "id": 10542110,
+      "name": "Ironmace Dragoon",
+      "class": "Dragoncraft",
+      "set": "Blossoming Fate",
+      "rarity": "Silver",
+      "changes": [
+        {
+          "field": "rotation",
+          "before": true,
+          "after": false
+        }
+      ]
+    },
+    {
+      "id": 10544110,
+      "name": "Erntz, Governing Justice",
+      "class": "Dragoncraft",
+      "set": "Blossoming Fate",
+      "rarity": "Legendary",
+      "changes": [
+        {
+          "field": "rotation",
+          "before": true,
+          "after": false
+        }
+      ]
+    },
+    {
+      "id": 10551110,
+      "name": "Support Wolf",
+      "class": "Abysscraft",
+      "set": "Blossoming Fate",
+      "rarity": "Bronze",
+      "changes": [
+        {
+          "field": "rotation",
+          "before": true,
+          "after": false
+        }
+      ]
+    },
+    {
+      "id": 10551310,
+      "name": "Valor of the Nightblossom",
+      "class": "Abysscraft",
+      "set": "Blossoming Fate",
+      "rarity": "Bronze",
+      "changes": [
+        {
+          "field": "rotation",
+          "before": true,
+          "after": false
+        }
+      ]
+    },
+    {
+      "id": 10552310,
+      "name": "Tyrannical Fists",
+      "class": "Abysscraft",
+      "set": "Blossoming Fate",
+      "rarity": "Silver",
+      "changes": [
+        {
+          "field": "rotation",
+          "before": true,
+          "after": false
+        }
+      ]
+    },
+    {
+      "id": 10553310,
+      "name": "Rigor of the Nightblossom",
+      "class": "Abysscraft",
+      "set": "Blossoming Fate",
+      "rarity": "Gold",
+      "changes": [
+        {
+          "field": "rotation",
+          "before": true,
+          "after": false
+        }
+      ]
+    },
+    {
+      "id": 10552110,
+      "name": "Fickle Necromancer",
+      "class": "Abysscraft",
+      "set": "Blossoming Fate",
+      "rarity": "Silver",
+      "changes": [
+        {
+          "field": "rotation",
+          "before": true,
+          "after": false
+        }
+      ]
+    },
+    {
+      "id": 10551120,
+      "name": "Crimson Soulmancer",
+      "class": "Abysscraft",
+      "set": "Blossoming Fate",
+      "rarity": "Bronze",
+      "changes": [
+        {
+          "field": "rotation",
+          "before": true,
+          "after": false
+        }
+      ]
+    },
+    {
+      "id": 10552120,
+      "name": "Friendly Blue Ogre",
+      "class": "Abysscraft",
+      "set": "Blossoming Fate",
+      "rarity": "Silver",
+      "changes": [
+        {
+          "field": "rotation",
+          "before": true,
+          "after": false
+        }
+      ]
+    },
+    {
+      "id": 10953110,
+      "name": "Rampaging Commander",
+      "class": "Abysscraft",
+      "set": "Revenants of Azvaldt",
+      "rarity": "Gold",
+      "changes": [
+        {
+          "field": "text",
+          "before": "Fanfare: Deal 3 damage to all enemy followers. Deal 3 damage to both leaders.\n\nSuper-Evolve: Draw 2 cards. Deal 1 damage to both leaders.",
+          "after": "Fanfare: Deal 3 damage to all enemy followers and both leaders.\n\nSuper-Evolve: Draw 2 cards. Deal 1 damage to both leaders."
+        },
+        {
+          "field": "rawSkillText",
+          "before": "<b><color=Keyword>Fanfare</color></b>: Deal 3 damage to all enemy followers. Deal 3 damage to both leaders.\n<hr><sev><b><color=Keyword>Super-Evolve</color></b>: Draw 2 cards. Deal 1 damage to both leaders.</sev>",
+          "after": "<b><color=Keyword>Fanfare</color></b>: Deal 3 damage to all enemy followers and both leaders.\n<hr><sev><b><color=Keyword>Super-Evolve</color></b>: Draw 2 cards. Deal 1 damage to both leaders.</sev>"
+        },
+        {
+          "field": "evolved",
+          "before": {
+            "text": "Fanfare: Deal 3 damage to all enemy followers. Deal 3 damage to both leaders.\n\nSuper-Evolve: Draw 2 cards. Deal 1 damage to both leaders.",
+            "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Deal 3 damage to all enemy followers. Deal 3 damage to both leaders.\n<hr><sev><b><color=Keyword>Super-Evolve</color></b>: Draw 2 cards. Deal 1 damage to both leaders.</sev>",
+            "flavourText": "That brat failed to see that violence will never bring about our dreams. If anything, it would set us back. I should've made sure that lesson stuck with him. So, as his mentor, I guess it's my job now to steer him back on to the straight and narrow.\n—<i>Serpent's Lair: Memories of an Enforcer</i>, Part 4",
+            "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/0758b17f612b4dd8b119c3a033146644.png",
+            "imageHash": "0758b17f612b4dd8b119c3a033146644",
+            "bannerImageHash": "e067d9b9b0ba4062b5455949165587c4"
+          },
+          "after": {
+            "text": "Fanfare: Deal 3 damage to all enemy followers and both leaders.\n\nSuper-Evolve: Draw 2 cards. Deal 1 damage to both leaders.",
+            "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Deal 3 damage to all enemy followers and both leaders.\n<hr><sev><b><color=Keyword>Super-Evolve</color></b>: Draw 2 cards. Deal 1 damage to both leaders.</sev>",
+            "flavourText": "That brat failed to see that violence will never bring about our dreams. If anything, it would set us back. I should've made sure that lesson stuck with him. So, as his mentor, I guess it's my job now to steer him back on to the straight and narrow.\n—<i>Serpent's Lair: Memories of an Enforcer</i>, Part 4",
+            "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/0758b17f612b4dd8b119c3a033146644.png",
+            "imageHash": "0758b17f612b4dd8b119c3a033146644",
+            "bannerImageHash": "e067d9b9b0ba4062b5455949165587c4"
+          }
+        }
+      ]
+    },
+    {
+      "id": 10554110,
+      "name": "Milteo & Luzen",
+      "class": "Abysscraft",
+      "set": "Blossoming Fate",
+      "rarity": "Legendary",
+      "changes": [
+        {
+          "field": "rotation",
+          "before": true,
+          "after": false
+        }
+      ]
+    },
+    {
+      "id": 10553110,
+      "name": "Lifestealer",
+      "class": "Abysscraft",
+      "set": "Blossoming Fate",
+      "rarity": "Gold",
+      "changes": [
+        {
+          "field": "rotation",
+          "before": true,
+          "after": false
+        }
+      ]
+    },
+    {
+      "id": 10554120,
+      "name": "Shakdoh, Nightblossom",
+      "class": "Abysscraft",
+      "set": "Blossoming Fate",
+      "rarity": "Legendary",
+      "changes": [
+        {
+          "field": "rotation",
+          "before": true,
+          "after": false
+        }
+      ]
+    },
+    {
+      "id": 10561120,
+      "name": "Bouquet Believer",
+      "class": "Havencraft",
+      "set": "Blossoming Fate",
+      "rarity": "Bronze",
+      "changes": [
+        {
+          "field": "rotation",
+          "before": true,
+          "after": false
+        }
+      ]
+    },
+    {
+      "id": 10361120,
+      "name": "Knight of the Holy Order",
+      "class": "Havencraft",
+      "set": "Heirs of the Omen",
+      "rarity": "Bronze",
+      "changes": [
+        {
+          "field": "text",
+          "before": "Ward\nWhenever this follower is given + attack or defense on the field, restore 1 defense to your leader.",
+          "after": "Ward\nOnce on each of your turns, when this follower is given + attack or defense on the field, restore 1 defense to your leader."
+        },
+        {
+          "field": "rawSkillText",
+          "before": "<b><color=Keyword>Ward</color></b>\nWhenever this follower is given + attack or defense on the field, restore 1 defense to your leader.",
+          "after": "<b><color=Keyword>Ward</color></b>\nOnce on each of your turns, when this follower is given + attack or defense on the field, restore 1 defense to your leader."
+        },
+        {
+          "field": "evolved",
+          "before": {
+            "text": "Ward\nWhenever this follower is given + attack or defense on the field, restore 1 defense to your leader.",
+            "rawSkillText": "<b><color=Keyword>Ward</color></b>\nWhenever this follower is given + attack or defense on the field, restore 1 defense to your leader.",
+            "flavourText": "The overturned trial is empowered anew. A dire threat looms ahead—the Heir to Repose, who stole the adoration of the people, making them forget their god. The repose is not yet over. The despair has yet to end.",
+            "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/240ce9376a42469fa7efb2722166910d.png",
+            "imageHash": "240ce9376a42469fa7efb2722166910d",
+            "bannerImageHash": "746db6aceeec4a6ea795704cc3efd00d"
+          },
+          "after": {
+            "text": "Ward\nOnce on each of your turns, when this follower is given + attack or defense on the field, restore 1 defense to your leader.",
+            "rawSkillText": "<b><color=Keyword>Ward</color></b>\nOnce on each of your turns, when this follower is given + attack or defense on the field, restore 1 defense to your leader.",
+            "flavourText": "The overturned trial is empowered anew. A dire threat looms ahead—the Heir to Repose, who stole the adoration of the people, making them forget their god. The repose is not yet over. The despair has yet to end.",
+            "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/240ce9376a42469fa7efb2722166910d.png",
+            "imageHash": "240ce9376a42469fa7efb2722166910d",
+            "bannerImageHash": "746db6aceeec4a6ea795704cc3efd00d"
+          }
+        }
+      ]
+    },
+    {
+      "id": 10562210,
+      "name": "Protective Shell",
+      "class": "Havencraft",
+      "set": "Blossoming Fate",
+      "rarity": "Silver",
+      "changes": [
+        {
+          "field": "rotation",
+          "before": true,
+          "after": false
+        }
+      ]
+    },
+    {
+      "id": 10561110,
+      "name": "Prescient Priestess",
+      "class": "Havencraft",
+      "set": "Blossoming Fate",
+      "rarity": "Bronze",
+      "changes": [
+        {
+          "field": "rotation",
+          "before": true,
+          "after": false
+        }
+      ]
+    },
+    {
+      "id": 10561310,
+      "name": "Malice of the Mistbloom",
+      "class": "Havencraft",
+      "set": "Blossoming Fate",
+      "rarity": "Bronze",
+      "changes": [
+        {
+          "field": "rotation",
+          "before": true,
+          "after": false
+        }
+      ]
+    },
+    {
+      "id": 10563210,
+      "name": "Resolve of the Mistbloom",
+      "class": "Havencraft",
+      "set": "Blossoming Fate",
+      "rarity": "Gold",
+      "changes": [
+        {
+          "field": "rotation",
+          "before": true,
+          "after": false
+        }
+      ]
+    },
+    {
+      "id": 10564110,
+      "name": "Sofina, Inspiring Strength",
+      "class": "Havencraft",
+      "set": "Blossoming Fate",
+      "rarity": "Legendary",
+      "changes": [
+        {
+          "field": "rotation",
+          "before": true,
+          "after": false
+        }
+      ]
+    },
+    {
+      "id": 10562120,
+      "name": "Desperate Shrinemouse",
+      "class": "Havencraft",
+      "set": "Blossoming Fate",
+      "rarity": "Silver",
+      "changes": [
+        {
+          "field": "rotation",
+          "before": true,
+          "after": false
+        }
+      ]
+    },
+    {
+      "id": 10563110,
+      "name": "Saint of Rehabilitation",
+      "class": "Havencraft",
+      "set": "Blossoming Fate",
+      "rarity": "Gold",
+      "changes": [
+        {
+          "field": "rotation",
+          "before": true,
+          "after": false
+        }
+      ]
+    },
+    {
+      "id": 10564120,
+      "name": "Kukishiro, Mistbloom",
+      "class": "Havencraft",
+      "set": "Blossoming Fate",
+      "rarity": "Legendary",
+      "changes": [
+        {
+          "field": "rotation",
+          "before": true,
+          "after": false
+        }
+      ]
+    },
+    {
+      "id": 10562110,
+      "name": "Immovable Paladin",
+      "class": "Havencraft",
+      "set": "Blossoming Fate",
+      "rarity": "Silver",
+      "changes": [
+        {
+          "field": "rotation",
+          "before": true,
+          "after": false
+        }
+      ]
+    },
+    {
+      "id": 10571310,
+      "name": "Light of the Dewdrop",
+      "class": "Portalcraft",
+      "set": "Blossoming Fate",
+      "rarity": "Bronze",
+      "changes": [
+        {
+          "field": "rotation",
+          "before": true,
+          "after": false
+        }
+      ]
+    },
+    {
+      "id": 10572310,
+      "name": "Resurrection Tuner",
+      "class": "Portalcraft",
+      "set": "Blossoming Fate",
+      "rarity": "Silver",
+      "changes": [
+        {
+          "field": "rotation",
+          "before": true,
+          "after": false
+        }
+      ]
+    },
+    {
+      "id": 10573310,
+      "name": "Sincerity of the Dewdrop",
+      "class": "Portalcraft",
+      "set": "Blossoming Fate",
+      "rarity": "Gold",
+      "changes": [
+        {
+          "field": "rotation",
+          "before": true,
+          "after": false
+        }
+      ]
+    },
+    {
+      "id": 10572120,
+      "name": "Lunar Bunny",
+      "class": "Portalcraft",
+      "set": "Blossoming Fate",
+      "rarity": "Silver",
+      "changes": [
+        {
+          "field": "rotation",
+          "before": true,
+          "after": false
+        }
+      ]
+    },
+    {
+      "id": 10574120,
+      "name": "Imari, Dewdrop",
+      "class": "Portalcraft",
+      "set": "Blossoming Fate",
+      "rarity": "Legendary",
+      "changes": [
+        {
+          "field": "rotation",
+          "before": true,
+          "after": false
+        }
+      ]
+    },
+    {
+      "id": 10574110,
+      "name": "Slaus, Revolving Wheel of Fortune",
+      "class": "Portalcraft",
+      "set": "Blossoming Fate",
+      "rarity": "Legendary",
+      "changes": [
+        {
+          "field": "rotation",
+          "before": true,
+          "after": false
+        }
+      ]
+    },
+    {
+      "id": 10571110,
+      "name": "Marionette Master",
+      "class": "Portalcraft",
+      "set": "Blossoming Fate",
+      "rarity": "Bronze",
+      "changes": [
+        {
+          "field": "rotation",
+          "before": true,
+          "after": false
+        }
+      ]
+    },
+    {
+      "id": 10572110,
+      "name": "New-Age Cartographer",
+      "class": "Portalcraft",
+      "set": "Blossoming Fate",
+      "rarity": "Silver",
+      "changes": [
+        {
+          "field": "rotation",
+          "before": true,
+          "after": false
+        }
+      ]
+    },
+    {
+      "id": 10571120,
+      "name": "Flowering Artisan",
+      "class": "Portalcraft",
+      "set": "Blossoming Fate",
+      "rarity": "Bronze",
+      "changes": [
+        {
+          "field": "rotation",
+          "before": true,
+          "after": false
+        }
+      ]
+    },
+    {
+      "id": 10573110,
+      "name": "Neuron Disrupter",
+      "class": "Portalcraft",
+      "set": "Blossoming Fate",
+      "rarity": "Gold",
+      "changes": [
+        {
+          "field": "rotation",
+          "before": true,
+          "after": false
+        }
+      ]
+    },
+    {
+      "id": 11073110,
+      "name": "Extinctionist Dandy",
+      "class": "Portalcraft",
+      "set": "Deicide in Nacreheim",
+      "rarity": "Gold",
+      "changes": [
+        {
+          "field": "text",
+          "before": "Fanfare: Add 2 copies of Divine Evidence to your hand.\n\nWhenever you Fuse an amulet, destroy a random enemy follower and restore 2 defense to your leader.\nWard",
+          "after": "Fanfare: Add 2 copies of Divine Evidence to your hand.\n\nWard\nWhenever you Fuse an amulet, destroy a random enemy follower and restore 2 defense to your leader."
+        },
+        {
+          "field": "rawSkillText",
+          "before": "<b><color=Keyword>Fanfare</color></b>: Add 2 copies of <b><i><color=Keyword>Divine Evidence</color></i></b> to your hand.\n<hr>Whenever you <b><color=Keyword>Fuse</color></b> an amulet, destroy a random enemy follower and restore 2 defense to your leader.\n<b><color=Keyword>Ward</color></b>",
+          "after": "<b><color=Keyword>Fanfare</color></b>: Add 2 copies of <b><i><color=Keyword>Divine Evidence</color></i></b> to your hand.\n<hr><b><color=Keyword>Ward</color></b>\nWhenever you <b><color=Keyword>Fuse</color></b> an amulet, destroy a random enemy follower and restore 2 defense to your leader."
+        },
+        {
+          "field": "evolved",
+          "before": {
+            "text": "Fanfare: Add 2 copies of Divine Evidence to your hand.\n\nWhenever you Fuse an amulet, destroy a random enemy follower and restore 2 defense to your leader.\nWard",
+            "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Add 2 copies of <b><i><color=Keyword>Divine Evidence</color></i></b> to your hand.\n<hr>Whenever you <b><color=Keyword>Fuse</color></b> an amulet, destroy a random enemy follower and restore 2 defense to your leader.\n<b><color=Keyword>Ward</color></b>",
+            "flavourText": "DEATH TOLL HALTED, WIDESPREAD LOOTING & RIOTS\nGovernment authorities declared a moratorium on the death toll, citing public safety concerns. Readers, this is clearly a conspiracy. It's you and me next, dead before we can blink!\n—<i>The Nacreheim Times</i>, front page",
+            "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/1eff0d0e70bb4ab3a99f1e4639c1feca.png",
+            "imageHash": "1eff0d0e70bb4ab3a99f1e4639c1feca",
+            "bannerImageHash": "352261fac790403ba885e5ed6abd8c41"
+          },
+          "after": {
+            "text": "Fanfare: Add 2 copies of Divine Evidence to your hand.\n\nWard\nWhenever you Fuse an amulet, destroy a random enemy follower and restore 2 defense to your leader.",
+            "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Add 2 copies of <b><i><color=Keyword>Divine Evidence</color></i></b> to your hand.\n<hr><b><color=Keyword>Ward</color></b>\nWhenever you <b><color=Keyword>Fuse</color></b> an amulet, destroy a random enemy follower and restore 2 defense to your leader.",
+            "flavourText": "DEATH TOLL HALTED, WIDESPREAD LOOTING & RIOTS\nGovernment authorities declared a moratorium on the death toll, citing public safety concerns. Readers, this is clearly a conspiracy. It's you and me next, dead before we can blink!\n—<i>The Nacreheim Times</i>, front page",
+            "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/1eff0d0e70bb4ab3a99f1e4639c1feca.png",
+            "imageHash": "1eff0d0e70bb4ab3a99f1e4639c1feca",
+            "bannerImageHash": "352261fac790403ba885e5ed6abd8c41"
+          }
+        }
+      ]
+    }
+  ],
   "removed": [],
   "retainedMissingFromSource": []
 }

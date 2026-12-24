@@ -294,6 +294,46 @@
     "modifiedInLatestUpdate": false
   },
   {
+    "id": 11171110,
+    "baseCardId": 11171110,
+    "name": "Festival Pup",
+    "class": "Portalcraft",
+    "setId": 10011,
+    "set": "Winterfest Wonders",
+    "type": "Follower",
+    "rarity": "Bronze",
+    "cost": 1,
+    "attack": 1,
+    "defense": 1,
+    "traits": [],
+    "keywords": [
+      "Fanfare",
+      "Ward"
+    ],
+    "text": "Fanfare: Give this follower +0/+X. X is the number of differently named allied Artifact followers that have entered the field this match.\n\nWard",
+    "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Give this follower +0/+X. X is the number of differently named allied Artifact followers that have entered the field this match.\n<hr><b><color=Keyword>Ward</color></b>",
+    "flavourText": "On the other hand, Orchis's brows furrowed with worry as she continued her work. Whenever a customer smiled at her, she was reminded of Zwei's expression.\n\"Why does she seem so sad when it's meant to be a party?\"\n—<i>The Sewing of Orchis and Zwei</i>, Part 2",
+    "rotation": true,
+    "token": false,
+    "maxCopies": 3,
+    "relatedCards": [],
+    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/ba31fcba790b426b8cf7c2f3c6e64e05.png",
+    "imageHash": "ba31fcba790b426b8cf7c2f3c6e64e05",
+    "bannerImageHash": "aa0c4a2b911e4050b67b5c5edeb324fe",
+    "evolved": {
+      "text": "Fanfare: Give this follower +0/+X. X is the number of differently named allied Artifact followers that have entered the field this match.\n\nWard",
+      "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Give this follower +0/+X. X is the number of differently named allied Artifact followers that have entered the field this match.\n<hr><b><color=Keyword>Ward</color></b>",
+      "flavourText": "The more Orchis thought, the slower she worked, until her hands paused mid-stitch. Sensing her distress, a robotic puppy sidled up to her, and she smiled at it... only to realize that her worries stemmed from loneliness.\n\"I... wanted to work together with Zwei.\"",
+      "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/a71fe606149e4b69adad6bff51f897af.png",
+      "imageHash": "a71fe606149e4b69adad6bff51f897af",
+      "bannerImageHash": "7125ab6ba41c403db3580d839e56f9fa"
+    },
+    "styles": [],
+    "questions": [],
+    "newlyAdded": true,
+    "modifiedInLatestUpdate": false
+  },
+  {
     "id": 90071120,
     "baseCardId": 90071120,
     "name": "Enhanced Puppet",
@@ -563,7 +603,7 @@
     "text": "Draw a card.",
     "rawSkillText": "Draw a card.",
     "flavourText": "I draw first, okay? Oh, and... I'm really sorry... Now you'll play with me, right?\n—<i>Games with Dewdrop</i>, No. 1",
-    "rotation": true,
+    "rotation": false,
     "token": false,
     "maxCopies": 3,
     "relatedCards": [],
@@ -574,7 +614,7 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 10572310,
@@ -593,7 +633,7 @@
     "text": "Select a card in your hand and discard it. Add a copy each of 2 random differently named allied followers destroyed this match to your hand without revealing them.",
     "rawSkillText": "Select a card in your hand and discard it. Add a copy each of 2 random differently named allied followers destroyed this match to your hand without revealing them.",
     "flavourText": "You must have caught on by now, O lord. She's not the innocent little flower she pretends to be. Apologies? Since when have apologies changed anyone's luck?\n—<i>Games with Dewdrop</i>, No. 12: Lessons from the Wheel of Fortune",
-    "rotation": true,
+    "rotation": false,
     "token": false,
     "maxCopies": 3,
     "relatedCards": [],
@@ -610,7 +650,7 @@
     ],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 10573310,
@@ -631,7 +671,7 @@
     "text": "Select a card on the field and transform it into an Imari's Little Buddies.",
     "rawSkillText": "Select a card on the field and transform it into an <b><i><color=Keyword>Imari's Little Buddies</color></i></b>.",
     "flavourText": "Stay with me. Don't leave me. I don't want to be alone anymore... You'll be friends with Imari, right? You have to. I said sorry.\n",
-    "rotation": true,
+    "rotation": false,
     "token": false,
     "maxCopies": 3,
     "relatedCards": [
@@ -644,7 +684,7 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 10771310,
@@ -1374,7 +1414,7 @@
     "text": "Ward\nWhen you play a spell, evolve this follower.",
     "rawSkillText": "<b><color=Keyword>Ward</color></b>\nWhen you play a spell, evolve this follower.",
     "flavourText": "To the Flower Kami, games equal friendship. It's scary talking to strangers, right? But play together, and you're not strangers anymore. Try it. Draw a card, and you can be Imari's newest friend.\n—<i>Games with Dewdrop</i>, No. 4",
-    "rotation": true,
+    "rotation": false,
     "token": false,
     "maxCopies": 3,
     "relatedCards": [],
@@ -1392,7 +1432,7 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 10574120,
@@ -1415,7 +1455,7 @@
     "text": "Fanfare: Select a card in your hand and discard it. Draw a spell.\n\nWhenever you play a spell, if this follower is evolved, summon an Imari's Little Buddies.\n\nSuper-Evolve: Draw 2 differently named 1-cost spells.",
     "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Select a card in your hand and discard it. Draw a spell.\n<hr>Whenever you play a spell, if this follower is evolved, summon an <b><i><color=Keyword>Imari's Little Buddies</color></i></b>.\n<hr><sev><b><color=Keyword>Super-Evolve</color></b>: Draw 2 differently named 1-cost spells.</sev>",
     "flavourText": "Oh, I need to introduce myself. I'm Imari, Dewdrop of the Flower Kami. I'm good at making friends through games. Just watch. When you lose, you'll be Imari's friend in no time.\n—<i>Games with Dewdrop</i>, No. 6",
-    "rotation": true,
+    "rotation": false,
     "token": false,
     "maxCopies": 3,
     "relatedCards": [
@@ -1446,7 +1486,7 @@
     ],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 10674120,
@@ -1680,6 +1720,94 @@
     "modifiedInLatestUpdate": false
   },
   {
+    "id": 11172120,
+    "baseCardId": 11172120,
+    "name": "Carnelia, Devoted Heart",
+    "class": "Portalcraft",
+    "setId": 10011,
+    "set": "Winterfest Wonders",
+    "type": "Follower",
+    "rarity": "Silver",
+    "cost": 2,
+    "attack": 1,
+    "defense": 1,
+    "traits": [],
+    "keywords": [
+      "Barrier",
+      "Fanfare",
+      "Fortifier Artifact",
+      "Super-Evolve"
+    ],
+    "text": "Fanfare: Add a Fortifier Artifact to your hand and give it Barrier.\n\nSuper-Evolve: Select an Artifact follower in your hand that costs 5 or less and summon an exact copy of it.",
+    "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Add a <b><i><color=Keyword>Fortifier Artifact</color></i></b> to your hand and give it <b><color=Keyword>Barrier</color></b>.\n<hr><sev><b><color=Keyword>Super-Evolve</color></b>: Select an Artifact follower in your hand that costs 5 or less and summon an exact copy of it.</sev>",
+    "flavourText": "A girl approached the melancholic Orchis to comfort her. She too had lost her former owner, and like Zwei, was plagued with trauma from the past.\n—<i>The Sewing of Orchis and Zwei</i>, Part 3",
+    "rotation": true,
+    "token": false,
+    "maxCopies": 3,
+    "relatedCards": [
+      90072120,
+      90073110,
+      90073120,
+      90073130,
+      90074110
+    ],
+    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/57b78d1f383e482b8fec3d0b80e720f9.png",
+    "imageHash": "57b78d1f383e482b8fec3d0b80e720f9",
+    "bannerImageHash": "d8ebb2025e054873a103fb06f9b19bf8",
+    "evolved": {
+      "text": "Fanfare: Add a Fortifier Artifact to your hand and give it Barrier.\n\nSuper-Evolve: Select an Artifact follower in your hand that costs 5 or less and summon an exact copy of it.",
+      "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Add a <b><i><color=Keyword>Fortifier Artifact</color></i></b> to your hand and give it <b><color=Keyword>Barrier</color></b>.\n<hr><sev><b><color=Keyword>Super-Evolve</color></b>: Select an Artifact follower in your hand that costs 5 or less and summon an exact copy of it.</sev>",
+      "flavourText": "\"Maybe it's best that I don't look for her if all I'm doing is making her sad...\"\n\"Perhaps. It is difficult for your thoughts to reach those that have closed their hearts.\"\nCarnelia smiled as she reminisced about how she used to be.\n\"But that is exactly why you need to reach out.\"",
+      "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/e6d22055ab624f18894d83d90b492c36.png",
+      "imageHash": "e6d22055ab624f18894d83d90b492c36",
+      "bannerImageHash": "a6057c77025442688cbc29830db93942"
+    },
+    "styles": [],
+    "questions": [],
+    "newlyAdded": true,
+    "modifiedInLatestUpdate": false
+  },
+  {
+    "id": 11173110,
+    "baseCardId": 11173110,
+    "name": "Lazuli, Warmth Connector",
+    "class": "Portalcraft",
+    "setId": 10011,
+    "set": "Winterfest Wonders",
+    "type": "Follower",
+    "rarity": "Gold",
+    "cost": 2,
+    "attack": 2,
+    "defense": 2,
+    "traits": [],
+    "keywords": [
+      "Enhance",
+      "Ward"
+    ],
+    "text": "Enhance (4): Evolve this follower.\nEnhance (10): Draw a follower with the highest cost and set its cost to 0 until the end of the turn.\n\nWard",
+    "rawSkillText": "<b><color=Keyword>Enhance</color> (4)</b>: Evolve this follower.\n<b><color=Keyword>Enhance</color> (10)</b>: Draw a follower with the highest cost and set its cost to 0 until the end of the turn.\n<hr><b><color=Keyword>Ward</color></b>",
+    "flavourText": "\"Maybe she can understand my feelings if I put them into a gift...\"\nWith that thought in mind, Orchis crafted a present and wandered the streets looking for Zwei, to no avail. Hearing of her struggles, a girl decided to lend her a hand.\n—<i>The Sewing of Orchis and Zwei</i>, Part 5",
+    "rotation": true,
+    "token": false,
+    "maxCopies": 3,
+    "relatedCards": [],
+    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/31366741a15143cbad7f5133ffc6f802.png",
+    "imageHash": "31366741a15143cbad7f5133ffc6f802",
+    "bannerImageHash": "4d14d765209c428c8355a5ec7b747d6a",
+    "evolved": {
+      "text": "Enhance (4): Evolve this follower.\nEnhance (10): Draw a follower with the highest cost and set its cost to 0 until the end of the turn.\n\nWard",
+      "rawSkillText": "<b><color=Keyword>Enhance</color> (4)</b>: Evolve this follower.\n<b><color=Keyword>Enhance</color> (10)</b>: Draw a follower with the highest cost and set its cost to 0 until the end of the turn.\n<hr><b><color=Keyword>Ward</color></b>",
+      "flavourText": "Technically, using the teleportation gates for personal usage is forbidden, but I'll make a special exception this time. After all, you made such wonderful clothes... and, hehe, it's a rare request from Carnelia.",
+      "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/36a931d171a84a7f814c59e34fd1188e.png",
+      "imageHash": "36a931d171a84a7f814c59e34fd1188e",
+      "bannerImageHash": "9371080db06a4974b90a1cf61e8f6191"
+    },
+    "styles": [],
+    "questions": [],
+    "newlyAdded": true,
+    "modifiedInLatestUpdate": false
+  },
+  {
     "id": 90074140,
     "baseCardId": 90074140,
     "name": "Imari's Little Buddies",
@@ -1865,6 +1993,75 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
+    "modifiedInLatestUpdate": false
+  },
+  {
+    "id": 11172310,
+    "baseCardId": 11172310,
+    "name": "Puppet Mass Production",
+    "class": "Portalcraft",
+    "setId": 10011,
+    "set": "Winterfest Wonders",
+    "type": "Spell",
+    "rarity": "Silver",
+    "cost": 2,
+    "attack": 0,
+    "defense": 0,
+    "traits": [],
+    "keywords": [
+      "Puppet"
+    ],
+    "text": "Add 3 copies of Puppet to your hand.",
+    "rawSkillText": "Add 3 copies of <b><i><color=Keyword>Puppet</color></i></b> to your hand.",
+    "flavourText": "Countless methods. One goal.",
+    "rotation": true,
+    "token": false,
+    "maxCopies": 3,
+    "relatedCards": [
+      90071110
+    ],
+    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/17409c1146204a58b96f31d5d7020076.png",
+    "imageHash": "17409c1146204a58b96f31d5d7020076",
+    "bannerImageHash": "85e247ed4c4d4f9585f947f32d85ee29",
+    "evolved": null,
+    "styles": [],
+    "questions": [],
+    "newlyAdded": true,
+    "modifiedInLatestUpdate": false
+  },
+  {
+    "id": 11173310,
+    "baseCardId": 11173310,
+    "name": "Innocent Shopping Spree",
+    "class": "Portalcraft",
+    "setId": 10011,
+    "set": "Winterfest Wonders",
+    "type": "Spell",
+    "rarity": "Gold",
+    "cost": 2,
+    "attack": 0,
+    "defense": 0,
+    "traits": [],
+    "keywords": [],
+    "text": "If your leader's defense is higher than the enemy leader's defense, deal 2 damage to the enemy leader. If it's lower, restore 3 defense to your leader.",
+    "rawSkillText": "If your leader's defense is higher than the enemy leader's defense, deal 2 damage to the enemy leader. If it's lower, restore 3 defense to your leader.",
+    "flavourText": "Inspired by the festival sights, Zwei also made a present for Orchis. But seeing it in her hands, she sighed.\n\"Why am I doing this? It's already too late to give it to her.\"\nYet no sooner than those words left her lips, a glowing portal appeared before her.\n—<i>The Sewing of Orchis and Zwei</i>, Part 6",
+    "rotation": true,
+    "token": false,
+    "maxCopies": 3,
+    "relatedCards": [],
+    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/3e5e0194423a44d2903ec3499a8af428.png",
+    "imageHash": "3e5e0194423a44d2903ec3499a8af428",
+    "bannerImageHash": "d2f23d3c457f4b609c73a951fb1b541f",
+    "evolved": null,
+    "styles": [],
+    "questions": [
+      {
+        "question": "What happens if I play Innocent Shopping Spree when both leaders have the same defense?",
+        "answer": "Nothing."
+      }
+    ],
+    "newlyAdded": true,
     "modifiedInLatestUpdate": false
   },
   {
@@ -2228,7 +2425,7 @@
     "text": "Ambush\nAt the end of your turn, if this follower is evolved, give your opponent Crest: Slaus, Revolving Wheel of Fortune and banish this card.\nAt the start of your turn, activate a random ability that hasn't been activated yet from the following.\n1. Reduce the cost of all cards in your hand by 1 until the end of the turn.\n2. Give all allied followers on the field +2/+2.\n3. Restore 3 defense to your leader.",
     "rawSkillText": "<b><color=Keyword>Ambush</color></b>\nAt the end of your turn, if this follower is evolved, give your opponent <b><i>Crest: Slaus, Revolving Wheel of Fortune</i></b> and banish this card.\nAt the start of your turn, activate a random ability that hasn't been activated yet from the following.\n<ridx=0>1. Reduce the cost of all cards in your hand by 1 until the end of the turn.</ridx>\n<ridx=1>2. Give all allied followers on the field +2/+2.</ridx>\n<ridx=2>3. Restore 3 defense to your leader.</ridx>",
     "flavourText": "All things come to those who wait, O lord. I would know—I'm the Wheel of Fortune, purveyor of fortune. The future is all sunshine and rainbows and pots of gold. Don't believe me? Just think...",
-    "rotation": true,
+    "rotation": false,
     "token": false,
     "maxCopies": 3,
     "relatedCards": [],
@@ -2246,7 +2443,7 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 10773110,
@@ -2429,6 +2626,51 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
+    "modifiedInLatestUpdate": false
+  },
+  {
+    "id": 11171120,
+    "baseCardId": 11171120,
+    "name": "Resting Mechanic",
+    "class": "Portalcraft",
+    "setId": 10011,
+    "set": "Winterfest Wonders",
+    "type": "Follower",
+    "rarity": "Bronze",
+    "cost": 3,
+    "attack": 2,
+    "defense": 3,
+    "traits": [],
+    "keywords": [
+      "Evolve",
+      "Fanfare",
+      "Mystic Artifact",
+      "Snow Knight"
+    ],
+    "text": "Fanfare: Add a Mystic Artifact to your hand.\n\nEvolve: Summon a Snow Knight.",
+    "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Add a <b><i><color=Keyword>Mystic Artifact</color></i></b> to your hand.\n<hr><ev><b><color=Keyword>Evolve</color></b>: Summon a <b><i><color=Keyword>Snow Knight</color></i></b>.</ev>",
+    "flavourText": "Orchis and Zwei were selected to join the costume corp for the party. With precise stitches and quick needlework, Orchis delighted the partygoers with fantastic costumes, but Zwei did not give anyone her work.\n—<i>The Sewing of Orchis and Zwei</i>, Part 1",
+    "rotation": true,
+    "token": false,
+    "maxCopies": 3,
+    "relatedCards": [
+      90071150,
+      90001130
+    ],
+    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/788fc888a8864bc3ae34ad8c632dbe3c.png",
+    "imageHash": "788fc888a8864bc3ae34ad8c632dbe3c",
+    "bannerImageHash": "a6ffc754f17746bb8528ea88c0a6445e",
+    "evolved": {
+      "text": "Fanfare: Add a Mystic Artifact to your hand.\n\nEvolve: Summon a Snow Knight.",
+      "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Add a <b><i><color=Keyword>Mystic Artifact</color></i></b> to your hand.\n<hr><ev><b><color=Keyword>Evolve</color></b>: Summon a <b><i><color=Keyword>Snow Knight</color></i></b>.</ev>",
+      "flavourText": "As Zwei worked, she couldn't help but be reminded of her former owner's disapproval of everything she did, and she feared that she would disappoint the partygoers in the same way. With a quiet whisper, Zwei decided to leave the venue.\n\"Everyone would be happier with Orchis's clothes anyways...\"",
+      "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/7843073076a0425ba4bea5d33d1e4220.png",
+      "imageHash": "7843073076a0425ba4bea5d33d1e4220",
+      "bannerImageHash": "ac809b2eb0f14e3cb7289e08b0845050"
+    },
+    "styles": [],
+    "questions": [],
+    "newlyAdded": true,
     "modifiedInLatestUpdate": false
   },
   {
@@ -3199,7 +3441,7 @@
     "text": "Fanfare: Summon an Enhanced Puppet and Puppet.\nEnhance (7): Give them Storm.",
     "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Summon an <b><i><color=Keyword>Enhanced Puppet</color></i></b> and <b><i><color=Keyword>Puppet</color></i></b>.\n<b><color=Keyword>Enhance</color> (7)</b>: Give them <b><color=Keyword>Storm</color></b>.",
     "flavourText": "Let's play, okay? I want you to try your very very best to lose. That way, we can be together forever...\n—<i>Games with Dewdrop</i>, No. 8",
-    "rotation": true,
+    "rotation": false,
     "token": false,
     "maxCopies": 3,
     "relatedCards": [
@@ -3220,7 +3462,7 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 10572110,
@@ -3243,7 +3485,7 @@
     "text": "Fanfare: Add an Ominous Artifact β to your hand.\n\nSuper-Evolve: Select an Artifact follower in your hand that costs 5 or less and summon an exact copy of it.",
     "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Add an <b><i><color=Keyword>Ominous Artifact β</color></i></b> to your hand.\n<hr><sev><b><color=Keyword>Super-Evolve</color></b>: Select an Artifact follower in your hand that costs 5 or less and summon an exact copy of it.</sev>",
     "flavourText": "Is that fluffy boy your friend, player? Look, Imari has friends too! We match!\n—<i>Games with Dewdrop</i>, No. 10",
-    "rotation": true,
+    "rotation": false,
     "token": false,
     "maxCopies": 3,
     "relatedCards": [
@@ -3263,7 +3505,7 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 10672120,
@@ -3515,6 +3757,51 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
+    "modifiedInLatestUpdate": false
+  },
+  {
+    "id": 11172110,
+    "baseCardId": 11172110,
+    "name": "Frozen Puppeteer",
+    "class": "Portalcraft",
+    "setId": 10011,
+    "set": "Winterfest Wonders",
+    "type": "Follower",
+    "rarity": "Silver",
+    "cost": 4,
+    "attack": 3,
+    "defense": 3,
+    "traits": [],
+    "keywords": [
+      "Aura",
+      "Enhanced Puppet",
+      "Evolve",
+      "Fanfare",
+      "Ward"
+    ],
+    "text": "Fanfare: Summon an Enhanced Puppet. Add an Enhanced Puppet to your hand.\n\nAura\n\nEvolve: Give all allied Puppetry followers on the field Ward.",
+    "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Summon an <b><i><color=Keyword>Enhanced Puppet</color></i></b>. Add an <b><i><color=Keyword>Enhanced Puppet</color></i></b> to your hand.\n<hr><b><color=Keyword>Aura</color></b>\n<hr><ev><b><color=Keyword>Evolve</color></b>: Give all allied Puppetry followers on the field <b><color=Keyword>Ward</color></b>.</ev>",
+    "flavourText": "As Zwei wandered the streets, she came across a certain boy who has never tasted a drop of affection from his family. Starved of love, he did not—could not—understand how to love even his own toys... almost a mirror of her past self.\n—<i>The Sewing of Orchis and Zwei</i>, Part 4",
+    "rotation": true,
+    "token": false,
+    "maxCopies": 3,
+    "relatedCards": [
+      90071120
+    ],
+    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/71400c2846c646fbb1d12e8c18339798.png",
+    "imageHash": "71400c2846c646fbb1d12e8c18339798",
+    "bannerImageHash": "eab286910df74b8385bfcce3f2abcdc9",
+    "evolved": {
+      "text": "Fanfare: Summon an Enhanced Puppet. Add an Enhanced Puppet to your hand.\n\nAura\n\nEvolve: Give all allied Puppetry followers on the field Ward.",
+      "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Summon an <b><i><color=Keyword>Enhanced Puppet</color></i></b>. Add an <b><i><color=Keyword>Enhanced Puppet</color></i></b> to your hand.\n<hr><b><color=Keyword>Aura</color></b>\n<hr><ev><b><color=Keyword>Evolve</color></b>: Give all allied Puppetry followers on the field <b><color=Keyword>Ward</color></b>.</ev>",
+      "flavourText": "Before Zwei knew it, she had made a toy for this boy who was chilled in both body and heart. This gift warmed the boy, for he could tell that Zwei understood what he felt, and the ice around him began to melt.\n\"So even a gift from me can make someone happy.\"",
+      "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/62e3f8d4334d4c428fb012e735e5f7d7.png",
+      "imageHash": "62e3f8d4334d4c428fb012e735e5f7d7",
+      "bannerImageHash": "83603684be0b49868624ca264e54d8fc"
+    },
+    "styles": [],
+    "questions": [],
+    "newlyAdded": true,
     "modifiedInLatestUpdate": false
   },
   {
@@ -4075,7 +4362,7 @@
     "text": "Fanfare: Draw a spell.\n\nWhenever you play a spell, deal 3 damage to all enemy followers.",
     "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Draw a spell.\n<hr>Whenever you play a spell, deal 3 damage to all enemy followers.",
     "flavourText": "I know it's my fault... I said sorry, didn't I? But no one came back... No one will play Imari's games... What should I do? I don't want to be alone anymore...\n—<i>Games with Dewdrop</i>, No. 2",
-    "rotation": true,
+    "rotation": false,
     "token": false,
     "maxCopies": 3,
     "relatedCards": [],
@@ -4093,7 +4380,7 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 10573110,
@@ -4116,7 +4403,7 @@
     "text": "Fanfare: Recover X play points. X is the number of other allied followers on the field.\n\nRush\nLast Words: Draw 2 cards.",
     "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Recover X play points. X is the number of other allied followers on the field.\n<hr><b><color=Keyword>Rush</color></b>\n<b><color=Keyword>Last Words</color></b>: Draw 2 cards.",
     "flavourText": "I'm sorry. I'm sorry. So please don't win this game. I want us to be friends forever.\n—<i>Games with Dewdrop</i>, No. 13",
-    "rotation": true,
+    "rotation": false,
     "token": false,
     "maxCopies": 3,
     "relatedCards": [],
@@ -4134,7 +4421,7 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 10672110,
@@ -5443,6 +5730,44 @@
     "modifiedInLatestUpdate": false
   },
   {
+    "id": 11171310,
+    "baseCardId": 11171310,
+    "name": "Imprudent Excavation",
+    "class": "Portalcraft",
+    "setId": 10011,
+    "set": "Winterfest Wonders",
+    "type": "Spell",
+    "rarity": "Bronze",
+    "cost": 7,
+    "attack": 0,
+    "defense": 0,
+    "traits": [],
+    "keywords": [
+      "Ancient Artifact",
+      "Mystic Artifact",
+      "Radiant Artifact"
+    ],
+    "text": "Summon a Radiant Artifact, Ancient Artifact, and Mystic Artifact.",
+    "rawSkillText": "Summon a <b><i><color=Keyword>Radiant Artifact</color></i></b>, <b><i><color=Keyword>Ancient Artifact</color></i></b>, and <b><i><color=Keyword>Mystic Artifact</color></i></b>.",
+    "flavourText": "I was certain the artifact was buried there! It felt like it was calling to me!\n—Statements throughout the world from explorers who have unearthed artifacts",
+    "rotation": true,
+    "token": false,
+    "maxCopies": 3,
+    "relatedCards": [
+      90071160,
+      90071140,
+      90071150
+    ],
+    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/e2089b3b05eb4857ab2361de4ed60972.png",
+    "imageHash": "e2089b3b05eb4857ab2361de4ed60972",
+    "bannerImageHash": "8a8d2c09a64a447eb5535c6fcfeb1e8e",
+    "evolved": null,
+    "styles": [],
+    "questions": [],
+    "newlyAdded": true,
+    "modifiedInLatestUpdate": false
+  },
+  {
     "id": 10174120,
     "baseCardId": 10174120,
     "name": "Orchis, Newfound Heart",
@@ -5656,8 +5981,8 @@
       "Fuse",
       "Ward"
     ],
-    "text": "Fanfare: Add 2 copies of Divine Evidence to your hand.\n\nWhenever you Fuse an amulet, destroy a random enemy follower and restore 2 defense to your leader.\nWard",
-    "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Add 2 copies of <b><i><color=Keyword>Divine Evidence</color></i></b> to your hand.\n<hr>Whenever you <b><color=Keyword>Fuse</color></b> an amulet, destroy a random enemy follower and restore 2 defense to your leader.\n<b><color=Keyword>Ward</color></b>",
+    "text": "Fanfare: Add 2 copies of Divine Evidence to your hand.\n\nWard\nWhenever you Fuse an amulet, destroy a random enemy follower and restore 2 defense to your leader.",
+    "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Add 2 copies of <b><i><color=Keyword>Divine Evidence</color></i></b> to your hand.\n<hr><b><color=Keyword>Ward</color></b>\nWhenever you <b><color=Keyword>Fuse</color></b> an amulet, destroy a random enemy follower and restore 2 defense to your leader.",
     "flavourText": "By questioning the departed souls of his victims, Nocturne was able to put a stop to Lineage's killings. Then, the detective asked the criminal to make use of his detestable knowledge for the sake of the truth.\n—Nocturne's case files, page 4",
     "rotation": true,
     "token": false,
@@ -5669,8 +5994,8 @@
     "imageHash": "ccded874192b49d3a6e0ebdef31b5fde",
     "bannerImageHash": "b87f52b42cb84747bd459ceaa94335ea",
     "evolved": {
-      "text": "Fanfare: Add 2 copies of Divine Evidence to your hand.\n\nWhenever you Fuse an amulet, destroy a random enemy follower and restore 2 defense to your leader.\nWard",
-      "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Add 2 copies of <b><i><color=Keyword>Divine Evidence</color></i></b> to your hand.\n<hr>Whenever you <b><color=Keyword>Fuse</color></b> an amulet, destroy a random enemy follower and restore 2 defense to your leader.\n<b><color=Keyword>Ward</color></b>",
+      "text": "Fanfare: Add 2 copies of Divine Evidence to your hand.\n\nWard\nWhenever you Fuse an amulet, destroy a random enemy follower and restore 2 defense to your leader.",
+      "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Add 2 copies of <b><i><color=Keyword>Divine Evidence</color></i></b> to your hand.\n<hr><b><color=Keyword>Ward</color></b>\nWhenever you <b><color=Keyword>Fuse</color></b> an amulet, destroy a random enemy follower and restore 2 defense to your leader.",
       "flavourText": "DEATH TOLL HALTED, WIDESPREAD LOOTING & RIOTS\nGovernment authorities declared a moratorium on the death toll, citing public safety concerns. Readers, this is clearly a conspiracy. It's you and me next, dead before we can blink!\n—<i>The Nacreheim Times</i>, front page",
       "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/1eff0d0e70bb4ab3a99f1e4639c1feca.png",
       "imageHash": "1eff0d0e70bb4ab3a99f1e4639c1feca",
@@ -5679,7 +6004,7 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 10173130,
@@ -5841,6 +6166,100 @@
       }
     ],
     "newlyAdded": false,
+    "modifiedInLatestUpdate": false
+  },
+  {
+    "id": 11174110,
+    "baseCardId": 11174110,
+    "name": "Orchis & Zwei, Wintry Hearts",
+    "class": "Portalcraft",
+    "setId": 10011,
+    "set": "Winterfest Wonders",
+    "type": "Follower",
+    "rarity": "Legendary",
+    "cost": 9,
+    "attack": 5,
+    "defense": 5,
+    "traits": [],
+    "keywords": [
+      "Bane",
+      "Enhanced Puppet",
+      "Fanfare",
+      "Lloyd",
+      "Puppet",
+      "Super-Evolve",
+      "Victoria"
+    ],
+    "text": "Fanfare: Gain Crest: Orchis & Zwei, Wintry Hearts. Summon a Lloyd and Victoria.\n\nSuper-Evolve: Add an Enhanced Puppet and Puppet to your hand and give them Bane.",
+    "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Gain <b><i>Crest: Orchis & Zwei, Wintry Hearts</i></b>. Summon a <b><i><color=Keyword>Lloyd</color></i></b> and <b><i><color=Keyword>Victoria</color></i></b>.\n<hr><sev><b><color=Keyword>Super-Evolve</color></b>: Add an <b><i><color=Keyword>Enhanced Puppet</color></i></b> and <b><i><color=Keyword>Puppet</color></i></b> to your hand and give them <b><color=Keyword>Bane</color></b>.</sev>",
+    "flavourText": "\"I'm not good at expressing myself through words... so instead, I'd like to share my feelings with this outfit I made for you.\"\n\"Huh, I didn't think we'd feel the same way, not to mention that we'd make matching outfits. I don't even know what I was worried about.\"",
+    "rotation": true,
+    "token": false,
+    "maxCopies": 3,
+    "relatedCards": [
+      90074120,
+      90074130,
+      90071120,
+      90071110
+    ],
+    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/27b24c4689664c3797a7e481de3c74e2.png",
+    "imageHash": "27b24c4689664c3797a7e481de3c74e2",
+    "bannerImageHash": "566ba0265ae3415ca889ee9e12ca76e2",
+    "evolved": {
+      "text": "Fanfare: Gain Crest: Orchis & Zwei, Wintry Hearts. Summon a Lloyd and Victoria.\n\nSuper-Evolve: Add an Enhanced Puppet and Puppet to your hand and give them Bane.",
+      "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Gain <b><i>Crest: Orchis & Zwei, Wintry Hearts</i></b>. Summon a <b><i><color=Keyword>Lloyd</color></i></b> and <b><i><color=Keyword>Victoria</color></i></b>.\n<hr><sev><b><color=Keyword>Super-Evolve</color></b>: Add an <b><i><color=Keyword>Enhanced Puppet</color></i></b> and <b><i><color=Keyword>Puppet</color></i></b> to your hand and give them <b><color=Keyword>Bane</color></b>.</sev>",
+      "flavourText": "\"Some people still don't have costumes, so I'd like to prepare them together with you. Without you there, it isn't fun at all.\"\n\"Really? I guess I <i>was</i> being childish, so okay, I'll go back with you. Because... I feel the same way, too.\"",
+      "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/8e45f78115b14877847d5350a58f5b77.png",
+      "imageHash": "8e45f78115b14877847d5350a58f5b77",
+      "bannerImageHash": "efc646aed5dd42f6a12c2dfcab1e37b7"
+    },
+    "styles": [],
+    "questions": [],
+    "newlyAdded": true,
+    "modifiedInLatestUpdate": false
+  },
+  {
+    "id": 11174120,
+    "baseCardId": 11174120,
+    "name": "Vesha, Herald of Tranquility",
+    "class": "Portalcraft",
+    "setId": 10011,
+    "set": "Winterfest Wonders",
+    "type": "Follower",
+    "rarity": "Legendary",
+    "cost": 10,
+    "attack": 15,
+    "defense": 15,
+    "traits": [],
+    "keywords": [
+      "Aura",
+      "Fanfare",
+      "Last Words",
+      "Vesha, Herald of Tranquility"
+    ],
+    "text": "Fanfare: Discard your hand.\n\nAura\nAt the end of your turn, destroy all enemy followers.\nLast Words: Summon a Vesha, Herald of Tranquility.",
+    "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Discard your hand.\n<hr><b><color=Keyword>Aura</color></b>\nAt the end of your turn, destroy all enemy followers.\n<b><color=Keyword>Last Words</color></b>: Summon a <b><i><color=Keyword>Vesha, Herald of Tranquility</color></i></b>.",
+    "flavourText": "This outfit is amazing. Thank you for such a wonderful taste of the festival despite being so far away. Oh, but I don't mind not joining in. I'm here of my own volition. I'm a god of destruction, after all, and it'd be disastrous if I let loose... especially to these clothes.",
+    "rotation": true,
+    "token": false,
+    "maxCopies": 3,
+    "relatedCards": [
+      11174120
+    ],
+    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/4bd7313742464c9e9e316ed17fc692cf.png",
+    "imageHash": "4bd7313742464c9e9e316ed17fc692cf",
+    "bannerImageHash": "6177eed302904927aa9d1a3e5a76775f",
+    "evolved": {
+      "text": "Fanfare: Discard your hand.\n\nAura\nAt the end of your turn, destroy all enemy followers.\nLast Words: Summon a Vesha, Herald of Tranquility.",
+      "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Discard your hand.\n<hr><b><color=Keyword>Aura</color></b>\nAt the end of your turn, destroy all enemy followers.\n<b><color=Keyword>Last Words</color></b>: Summon a <b><i><color=Keyword>Vesha, Herald of Tranquility</color></i></b>.",
+      "flavourText": "Huh? These clothes are so durable that they're practically indestructible, even by me? Is that even possible...? Um, but if that's true... i-is it okay if I enjoy the festival too?",
+      "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/50a2c197a25441888c0e093371c84e47.png",
+      "imageHash": "50a2c197a25441888c0e093371c84e47",
+      "bannerImageHash": "2ea3da481b704b1c941b05e0cd58047a"
+    },
+    "styles": [],
+    "questions": [],
+    "newlyAdded": true,
     "modifiedInLatestUpdate": false
   },
   {

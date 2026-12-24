@@ -60,7 +60,7 @@
     "text": "Fanfare: Gain Crest: Lhynkal, Wandering Fool.\n\nRush\n\nSuper-Evolve: Add 10 copies of Lhynkal, Wandering Fool to your deck.",
     "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Gain <b><i>Crest: Lhynkal, Wandering Fool</i></b>.\n<hr><b><color=Keyword>Rush</color></b>\n<hr><sev><b><color=Keyword>Super-Evolve</color></b>: Add 10 copies of <b><i><color=Keyword>Lhynkal, Wandering Fool</color></i></b> to your deck.</sev>",
     "flavourText": "I am the Fool, steward of unknowing. All life begins in my domain. But, with a touch of curiosity, what was once benighted can grow enlightened. Well, pactbearer? Have you the courage to journey towards the light?",
-    "rotation": true,
+    "rotation": false,
     "token": false,
     "maxCopies": 3,
     "relatedCards": [
@@ -80,7 +80,7 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 10631110,
@@ -121,6 +121,49 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
+    "modifiedInLatestUpdate": false
+  },
+  {
+    "id": 11133110,
+    "baseCardId": 11133110,
+    "name": "Melvie, Starry Princess",
+    "class": "Runecraft",
+    "setId": 10011,
+    "set": "Winterfest Wonders",
+    "type": "Follower",
+    "rarity": "Gold",
+    "cost": 1,
+    "attack": 1,
+    "defense": 1,
+    "traits": [],
+    "keywords": [
+      "Earth Rite",
+      "Last Words",
+      "Super-Evolve"
+    ],
+    "text": "Last Words: Gain an earth sigil.\n\nSuper-Evolve: Earth Rite (2) - Draw 2 cards. Restore 2 defense to your leader.",
+    "rawSkillText": "<b><color=Keyword>Last Words</color></b>: Gain an earth sigil.\n<hr><sev><b><color=Keyword>Super-Evolve</color></b>: <b><color=Keyword>Earth Rite</color> (2)</b> - Draw 2 cards. Restore 2 defense to your leader.</sev>",
+    "flavourText": "Just as the witch was at her lowest, she came across a girl who was chasing her dream to become the cutest that ever lived, no matter how many times she failed.\n\"What's making you sparkle so much?\"\n—<i>Bergent's Holiday Rampage</i>, Part 5",
+    "rotation": true,
+    "token": false,
+    "maxCopies": 3,
+    "relatedCards": [
+      90031210
+    ],
+    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/b0e7e331407044ea85ec91cb6ff84607.png",
+    "imageHash": "b0e7e331407044ea85ec91cb6ff84607",
+    "bannerImageHash": "4e384b1e82b84c2887065ba43b2a4011",
+    "evolved": {
+      "text": "Last Words: Gain an earth sigil.\n\nSuper-Evolve: Earth Rite (2) - Draw 2 cards. Restore 2 defense to your leader.",
+      "rawSkillText": "<b><color=Keyword>Last Words</color></b>: Gain an earth sigil.\n<hr><sev><b><color=Keyword>Super-Evolve</color></b>: <b><color=Keyword>Earth Rite</color> (2)</b> - Draw 2 cards. Restore 2 defense to your leader.</sev>",
+      "flavourText": "\"Me? Hehehe. I want to be so cute so that I can charm everyone I meet, and I'll do whatever it takes to make that come true!\"\nThe girl's unwavering eyes made the witch reflect upon herself. Had she relied too heavily on her tools and lost sight of the destruction that she pledged to bring?",
+      "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/96121fce8ac14382bb09464bfd6c852c.png",
+      "imageHash": "96121fce8ac14382bb09464bfd6c852c",
+      "bannerImageHash": "b7442fb21f1547d78980b497818f6097"
+    },
+    "styles": [],
+    "questions": [],
+    "newlyAdded": true,
     "modifiedInLatestUpdate": false
   },
   {
@@ -296,7 +339,7 @@
     "text": "Earth Rite (2) - Activate 2 random abilities from the following.\n1. Summon a Clay Golem.\n2. Restore 2 defense to your leader.\n3. Gain 3 earth sigils.",
     "rawSkillText": "<b><color=Keyword>Earth Rite</color> (2)</b> - Activate 2 random abilities from the following.\n<ridx=0>1. Summon a <b><i><color=Keyword>Clay Golem</color></i></b>.</ridx>\n<ridx=1>2. Restore 2 defense to your leader.</ridx>\n<ridx=2>3. Gain 3 earth sigils.</ridx>",
     "flavourText": "I thought games were meant to kill time. Here, they're meant to win it back. Funny how in the blink of an eye all that you know can turn false.\n—<i>Games with Dawnblossom</i>, No. 12: Lessons from the Fool",
-    "rotation": true,
+    "rotation": false,
     "token": false,
     "maxCopies": 3,
     "relatedCards": [
@@ -310,7 +353,7 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 10632310,
@@ -1258,6 +1301,90 @@
     "modifiedInLatestUpdate": false
   },
   {
+    "id": 11131110,
+    "baseCardId": 11131110,
+    "name": "Sprite Charmer",
+    "class": "Runecraft",
+    "setId": 10011,
+    "set": "Winterfest Wonders",
+    "type": "Follower",
+    "rarity": "Bronze",
+    "cost": 2,
+    "attack": 1,
+    "defense": 1,
+    "traits": [],
+    "keywords": [
+      "Fanfare",
+      "Frosty Snowman",
+      "Last Words",
+      "On Spellboost"
+    ],
+    "text": "X starts at 0.\nOn Spellboost: Increase X by 1.\n\nFanfare: Summon X copies of Frosty Snowman.\n\nLast Words: Spellboost your hand.",
+    "rawSkillText": "X starts at 0.\n<b><color=Keyword>On Spellboost</color></b>: Increase X by 1.\n<hr><b><color=Keyword>Fanfare</color></b>: Summon X copies of <b><i><color=Keyword>Frosty Snowman</color></i></b>.\n<hr><b><color=Keyword>Last Words</color></b>: Spellboost your hand.",
+    "flavourText": "For some reason, the bombs failed to detonate, but that didn't deter the witch. She would never forgive the world that forgot the pain it caused her.\n\"Fine! Let's blast away the pristine snowscape!\"\n\"Pow pow!\"\n—<i>Bergent's Holiday Rampage</i>, Part 2",
+    "rotation": true,
+    "token": false,
+    "maxCopies": 3,
+    "relatedCards": [
+      90001120
+    ],
+    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/f12ff151354d48d996b1246823e047a3.png",
+    "imageHash": "f12ff151354d48d996b1246823e047a3",
+    "bannerImageHash": "29ca1e948037486fb65b1fd58b6144fe",
+    "evolved": {
+      "text": "X starts at 0.\nOn Spellboost: Increase X by 1.\n\nFanfare: Summon X copies of Frosty Snowman.\n\nLast Words: Spellboost your hand.",
+      "rawSkillText": "X starts at 0.\n<b><color=Keyword>On Spellboost</color></b>: Increase X by 1.\n<hr><b><color=Keyword>Fanfare</color></b>: Summon X copies of <b><i><color=Keyword>Frosty Snowman</color></i></b>.\n<hr><b><color=Keyword>Last Words</color></b>: Spellboost your hand.",
+      "flavourText": "\"Amazing... I wasn't expecting this many snow sprites to show up. I guess you guys are interested in those magic items? Hehe, how adorable. Oh, you probably shouldn't be nibbling on them... but eh, you're cute so...\"\nAnd so the onion bombs were devoured by the snow sprites.",
+      "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/532688b6ae6d4eeeb0ba3e7f4190d278.png",
+      "imageHash": "532688b6ae6d4eeeb0ba3e7f4190d278",
+      "bannerImageHash": "453d446382d846fb82597186c6133978"
+    },
+    "styles": [],
+    "questions": [],
+    "newlyAdded": true,
+    "modifiedInLatestUpdate": false
+  },
+  {
+    "id": 11132120,
+    "baseCardId": 11132120,
+    "name": "Frozen Fae Owl",
+    "class": "Runecraft",
+    "setId": 10011,
+    "set": "Winterfest Wonders",
+    "type": "Follower",
+    "rarity": "Silver",
+    "cost": 2,
+    "attack": 1,
+    "defense": 1,
+    "traits": [],
+    "keywords": [
+      "Evolve",
+      "Fanfare"
+    ],
+    "text": "Fanfare: Draw a card. Spellboost your hand.\n\nEvolve: Replicate the effects of this card's Fanfare ability.",
+    "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Draw a card. Spellboost your hand.\n<hr><ev><b><color=Keyword>Evolve</color></b>: Replicate the effects of this card's <b><color=Keyword>Fanfare</color></b> ability.</ev>",
+    "flavourText": "\"Why isn't anything going right for meee?\"\n\"Are you okay?\"\n\"Coming through with tissues! Waaah!\"\nBut then, as the witch was about to cry, an owl delivered a letter.\n—<i>Bergent's Holiday Rampage</i>, Part 4",
+    "rotation": true,
+    "token": false,
+    "maxCopies": 3,
+    "relatedCards": [],
+    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/9f3e7d52977447cf8ab2b84efef89e4e.png",
+    "imageHash": "9f3e7d52977447cf8ab2b84efef89e4e",
+    "bannerImageHash": "ff07f11516f64ff6b471188e07317fcf",
+    "evolved": {
+      "text": "Fanfare: Draw a card. Spellboost your hand.\n\nEvolve: Replicate the effects of this card's Fanfare ability.",
+      "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Draw a card. Spellboost your hand.\n<hr><ev><b><color=Keyword>Evolve</color></b>: Replicate the effects of this card's <b><color=Keyword>Fanfare</color></b> ability.</ev>",
+      "flavourText": "The letter was a recruitment flyer for a massive party held in a faraway land in celebration of the season.\n\"What's this?! How dare they! I must destroy it! But... I'm all out of bombs... and tricks...\"",
+      "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/47854fc4c8d54afa9f030424d2c01443.png",
+      "imageHash": "47854fc4c8d54afa9f030424d2c01443",
+      "bannerImageHash": "df034a44cdf64e8998b3b9d01ed8fbf6"
+    },
+    "styles": [],
+    "questions": [],
+    "newlyAdded": true,
+    "modifiedInLatestUpdate": false
+  },
+  {
     "id": 90031130,
     "baseCardId": 90031130,
     "name": "Paper Shikigami",
@@ -1495,7 +1622,7 @@
     "text": "Select a card in your hand and discard it. Draw 2 cards.",
     "rawSkillText": "Select a card in your hand and discard it. Draw 2 cards.",
     "flavourText": "I shall draw the first card. But before we begin the game in earnest, wouldn't you like to know why I pity you? Well, burn enough bridges, and in time, you are left with nowhere to go.\n—<i>Games with Dawnblossom</i>, No. 1",
-    "rotation": true,
+    "rotation": false,
     "token": false,
     "maxCopies": 3,
     "relatedCards": [],
@@ -1506,7 +1633,7 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 10631310,
@@ -1643,6 +1770,43 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
+    "modifiedInLatestUpdate": false
+  },
+  {
+    "id": 11133310,
+    "baseCardId": 11133310,
+    "name": "Flurrying Guidance",
+    "class": "Runecraft",
+    "setId": 10011,
+    "set": "Winterfest Wonders",
+    "type": "Spell",
+    "rarity": "Gold",
+    "cost": 2,
+    "attack": 0,
+    "defense": 0,
+    "traits": [],
+    "keywords": [
+      "On Spellboost",
+      "Snow Knight",
+      "Wild Snowman"
+    ],
+    "text": "X starts at 0.\nOn Spellboost: Increase X by 1.\n\nSummon a Snow Knight. If X is at least 5, summon a Wild Snowman instead.",
+    "rawSkillText": "X starts at 0.\n<b><color=Keyword>On Spellboost</color></b>: Increase X by 1.\n<hr>Summon a <b><i><color=Keyword>Snow Knight</color></i></b>. If X is at least 5, summon a <b><i><color=Keyword>Wild Snowman</color></i></b> instead.",
+    "flavourText": "The witch sat down to ponder, and seeing her in distress, a passing prophet gave her some advice.\n\"Whenever people are troubled, guidance is often right by their sides.\"\n\"Guidance, by my side? I don't have anything like... Oh.\"\n—<i>Bergent's Holiday Rampage</i>, Part 6",
+    "rotation": true,
+    "token": false,
+    "maxCopies": 3,
+    "relatedCards": [
+      90001130,
+      90001140
+    ],
+    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/c49086399ab14929a6ea975b595793c6.png",
+    "imageHash": "c49086399ab14929a6ea975b595793c6",
+    "bannerImageHash": "9deb993947224327b791f863ed798ed8",
+    "evolved": null,
+    "styles": [],
+    "questions": [],
+    "newlyAdded": true,
     "modifiedInLatestUpdate": false
   },
   {
@@ -1972,7 +2136,7 @@
     "text": "Fanfare: Gain 2 earth sigils.\n\nSuper-Evolve: Summon 2 copies of Guardian Golem.",
     "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Gain 2 earth sigils.\n<hr><sev><b><color=Keyword>Super-Evolve</color></b>: Summon 2 copies of <b><i><color=Keyword>Guardian Golem</color></i></b>.</sev>",
     "flavourText": "Pitiful soul. The game's already begun. Savor your last moments as a human.\n—<i>Games with Dawnblossom</i>, No. 8",
-    "rotation": true,
+    "rotation": false,
     "token": false,
     "maxCopies": 3,
     "relatedCards": [
@@ -1993,7 +2157,7 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 10632120,
@@ -2576,6 +2740,39 @@
     "modifiedInLatestUpdate": false
   },
   {
+    "id": 11132310,
+    "baseCardId": 11132310,
+    "name": "Walking on Water",
+    "class": "Runecraft",
+    "setId": 10011,
+    "set": "Winterfest Wonders",
+    "type": "Spell",
+    "rarity": "Silver",
+    "cost": 3,
+    "attack": 0,
+    "defense": 0,
+    "traits": [],
+    "keywords": [
+      "On Spellboost",
+      "Ward"
+    ],
+    "text": "On Spellboost: Reduce the cost of this card by 1.\n\nSelect an allied follower on the field and give it \"Ignores Ward.\"",
+    "rawSkillText": "<b><color=Keyword>On Spellboost</color></b>: Reduce the cost of this card by 1.\n<hr>Select an allied follower on the field and give it \"Ignores <b><color=Keyword>Ward</color></b>.\"",
+    "flavourText": "Parting the sea would be a miracle by any other means, but to a magician, it is elementary.",
+    "rotation": true,
+    "token": false,
+    "maxCopies": 3,
+    "relatedCards": [],
+    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/af711d9370f74e9599ec0e44ebc1cf45.png",
+    "imageHash": "af711d9370f74e9599ec0e44ebc1cf45",
+    "bannerImageHash": "863eb7b7d9524c6aa5ea0b409721469c",
+    "evolved": null,
+    "styles": [],
+    "questions": [],
+    "newlyAdded": true,
+    "modifiedInLatestUpdate": false
+  },
+  {
     "id": 10332210,
     "baseCardId": 10332210,
     "name": "Institute of Truth",
@@ -2895,7 +3092,7 @@
     "text": "Fanfare: Gain Crest: Insomniac Witch.\n\nEvolve: Destroy your Crest: Insomniac Witch.",
     "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Gain <b><i>Crest: Insomniac Witch</i></b>.\n<hr><ev><b><color=Keyword>Evolve</color></b>: Destroy your <b><i>Crest: Insomniac Witch</i></b>.</ev>",
     "flavourText": "You may be only human, but you are governed by monstrous laws. Utility. Economy. Logic. By these tenets, humanity rationalizes the cruelest acts.\n—<i>Games with Dawnblossom</i>, No. 10",
-    "rotation": true,
+    "rotation": false,
     "token": false,
     "maxCopies": 3,
     "relatedCards": [],
@@ -2913,7 +3110,7 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 10633110,
@@ -3141,6 +3338,51 @@
     ],
     "questions": [],
     "newlyAdded": false,
+    "modifiedInLatestUpdate": false
+  },
+  {
+    "id": 11131120,
+    "baseCardId": 11131120,
+    "name": "Snowman Conjurer",
+    "class": "Runecraft",
+    "setId": 10011,
+    "set": "Winterfest Wonders",
+    "type": "Follower",
+    "rarity": "Bronze",
+    "cost": 4,
+    "attack": 2,
+    "defense": 3,
+    "traits": [],
+    "keywords": [
+      "Evolve",
+      "Fanfare",
+      "Frosty Snowman",
+      "Snow Knight"
+    ],
+    "text": "Fanfare: Summon 2 copies of Frosty Snowman.\n\nAt the end of your turn, spellboost your hand X times. X is the number of allied Snowman followers on the field.\n\nEvolve: Summon a Snow Knight.",
+    "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Summon 2 copies of <b><i><color=Keyword>Frosty Snowman</color></i></b>.\n<hr>At the end of your turn, spellboost your hand X times. X is the number of allied Snowman followers on the field.\n<hr><ev><b><color=Keyword>Evolve</color></b>: Summon a <b><i><color=Keyword>Snow Knight</color></i></b>.</ev>",
+    "flavourText": "How dare the world that rejected her celebrate despite the pain it caused her? So she decided to destroy the festival... with the help of her handmade onion bombs.\n\"Let's start by ruining the atmosphere of this street!\"\n\"Waaah!\"\n—<i>Bergent's Holiday Rampage</i>, Part 1",
+    "rotation": true,
+    "token": false,
+    "maxCopies": 3,
+    "relatedCards": [
+      90001120,
+      90001130
+    ],
+    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/9bea20b9be584c0db3786b588f3ec2f8.png",
+    "imageHash": "9bea20b9be584c0db3786b588f3ec2f8",
+    "bannerImageHash": "6da6b1efd4084a34879a76e982454739",
+    "evolved": {
+      "text": "Fanfare: Summon 2 copies of Frosty Snowman.\n\nAt the end of your turn, spellboost your hand X times. X is the number of allied Snowman followers on the field.\n\nEvolve: Summon a Snow Knight.",
+      "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Summon 2 copies of <b><i><color=Keyword>Frosty Snowman</color></i></b>.\n<hr>At the end of your turn, spellboost your hand X times. X is the number of allied Snowman followers on the field.\n<hr><ev><b><color=Keyword>Evolve</color></b>: Summon a <b><i><color=Keyword>Snow Knight</color></i></b>.</ev>",
+      "flavourText": "\"Sturdiness, check. Coldness, check. Aesthetics... perfect. My snowman army will look even cuter with ornaments. So let's take these presents and put them to good use!\"\nAnd so the onion bombs were frozen into adorable decorations.",
+      "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/524b7a1e83ad4d1f892d717590a98e7f.png",
+      "imageHash": "524b7a1e83ad4d1f892d717590a98e7f",
+      "bannerImageHash": "c67ee8b50bac491c9e5a315133a89272"
+    },
+    "styles": [],
+    "questions": [],
+    "newlyAdded": true,
     "modifiedInLatestUpdate": false
   },
   {
@@ -4268,7 +4510,7 @@
     "text": "Fanfare: Deal 3 damage to 3 random enemy followers. Spellboost your hand 3 times.",
     "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Deal 3 damage to 3 random enemy followers. Spellboost your hand 3 times.",
     "flavourText": "In the past, games made up the fabric of society. Creation was the child of joy. But you have forgotten. You wretched, pitiful souls.\n—<i>Games with Dawnblossom</i>, No. 2",
-    "rotation": true,
+    "rotation": false,
     "token": false,
     "maxCopies": 3,
     "relatedCards": [],
@@ -4286,7 +4528,7 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 10532120,
@@ -4309,7 +4551,7 @@
     "text": "On Spellboost: Reduce the cost of this card by 1.\n\nFanfare: Draw a card.\n\nLast Words: Spellboost your hand.",
     "rawSkillText": "<b><color=Keyword>On Spellboost</color></b>: Reduce the cost of this card by 1.\n<hr><b><color=Keyword>Fanfare</color></b>: Draw a card.\n<hr><b><color=Keyword>Last Words</color></b>: Spellboost your hand.",
     "flavourText": "The Flower Kami believe games are a form of invention. Your love of puppets led to technology. Your fascination with firecrackers and fireworks led to warfare.\n—<i>Games with Dawnblossom</i>, No. 4",
-    "rotation": true,
+    "rotation": false,
     "token": false,
     "maxCopies": 3,
     "relatedCards": [],
@@ -4333,7 +4575,7 @@
     ],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 10631120,
@@ -4527,6 +4769,55 @@
     "modifiedInLatestUpdate": false
   },
   {
+    "id": 11134110,
+    "baseCardId": 11134110,
+    "name": "Bergent, Destructive Festival",
+    "class": "Runecraft",
+    "setId": 10011,
+    "set": "Winterfest Wonders",
+    "type": "Follower",
+    "rarity": "Legendary",
+    "cost": 6,
+    "attack": 5,
+    "defense": 5,
+    "traits": [],
+    "keywords": [
+      "Evolve",
+      "Fanfare",
+      "Onion Patch"
+    ],
+    "text": "Fanfare: Summon 3 copies of Onion Patch and give them the Snowman trait.\n\nEvolve: Gain Crest: Bergent, Destructive Festival.",
+    "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Summon 3 copies of <b><i><color=Keyword>Onion Patch</color></i></b> and give them the Snowman trait.\n<hr><ev><b><color=Keyword>Evolve</color></b>: Gain <b><i>Crest: Bergent, Destructive Festival</i></b>.</ev>",
+    "flavourText": "Right! I don't need any bombs! I've got my adorable onions! With my loyal underlings by my side, we can destroy any festival and any world in our way!",
+    "rotation": true,
+    "token": false,
+    "maxCopies": 3,
+    "relatedCards": [
+      90032110
+    ],
+    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/fe8231cb7f024771a5b7adc3169190d2.png",
+    "imageHash": "fe8231cb7f024771a5b7adc3169190d2",
+    "bannerImageHash": "a9a8511643eb4795bb623032bece1e58",
+    "evolved": {
+      "text": "Fanfare: Summon 3 copies of Onion Patch and give them the Snowman trait.\n\nEvolve: Gain Crest: Bergent, Destructive Festival.",
+      "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Summon 3 copies of <b><i><color=Keyword>Onion Patch</color></i></b> and give them the Snowman trait.\n<hr><ev><b><color=Keyword>Evolve</color></b>: Gain <b><i>Crest: Bergent, Destructive Festival</i></b>.</ev>",
+      "flavourText": "All right, here's the plan! First, my onions, distract them with your cuteness! Then, I'll come in with my magic and blow the festivities away! Got it? Now march! Wait... what's this magic? I-it's dragging us all in!",
+      "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/4aa2b57d309340e6a634a34e3e7939bc.png",
+      "imageHash": "4aa2b57d309340e6a634a34e3e7939bc",
+      "bannerImageHash": "d826a467b0284dc7bb6a9f616aae1f1d"
+    },
+    "styles": [
+      {
+        "name": "Bergent, Holiday Blast",
+        "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/541c70bdd9454b679ba3936b80d86473.png",
+        "evolvedImage": "https://shadowverse-wb.com/uploads/card_image/eng/card/26723500a09140f78991775fe3258a8f.png"
+      }
+    ],
+    "questions": [],
+    "newlyAdded": true,
+    "modifiedInLatestUpdate": false
+  },
+  {
     "id": 90034330,
     "baseCardId": 90034330,
     "name": "Depths of the Eld Crystals",
@@ -4641,7 +4932,7 @@
     "text": "Fanfare: Summon 2 copies of Guardian Golem.\n\nWhenever an allied Golem follower enters the field, Earth Rite (1) - Evolve it.\n\nSuper-Evolve: Select an allied Golem follower on the field and give it Storm.",
     "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Summon 2 copies of <b><i><color=Keyword>Guardian Golem</color></i></b>.\n<hr>Whenever an allied Golem follower enters the field, <b><color=Keyword>Earth Rite</color> (1)</b> - Evolve it.\n<hr><sev><b><color=Keyword>Super-Evolve</color></b>: Select an allied Golem follower on the field and give it <b><color=Keyword>Storm</color></b>.</sev>",
     "flavourText": "Your indifference has doomed you. In time, humanity will use and abandon everything—then who will pull the green turf over your cold, dead body? You should be glad to shed your monstrous skin.\n—<i>Games with Dawnblossom</i>, No. 13",
-    "rotation": true,
+    "rotation": false,
     "token": false,
     "maxCopies": 3,
     "relatedCards": [
@@ -4661,7 +4952,7 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 10834120,
@@ -4891,7 +5182,7 @@
     "text": "Transform all allied followers on the field into exact copies of random followers in your deck.",
     "rawSkillText": "Transform all allied followers on the field into exact copies of random followers in your deck.",
     "flavourText": "The past is dead; the future is being reborn. Shed your human skin, and with it shed your sins. There is nothing to fear and everything to celebrate. Through rebirth, you shall finally be pure.",
-    "rotation": true,
+    "rotation": false,
     "token": false,
     "maxCopies": 3,
     "relatedCards": [],
@@ -4907,6 +5198,38 @@
       }
     ],
     "newlyAdded": false,
+    "modifiedInLatestUpdate": true
+  },
+  {
+    "id": 11131310,
+    "baseCardId": 11131310,
+    "name": "Mirage Strike",
+    "class": "Runecraft",
+    "setId": 10011,
+    "set": "Winterfest Wonders",
+    "type": "Spell",
+    "rarity": "Bronze",
+    "cost": 7,
+    "attack": 0,
+    "defense": 0,
+    "traits": [],
+    "keywords": [
+      "On Spellboost"
+    ],
+    "text": "On Spellboost: Reduce the cost of this card by 1.\n\nSelect an enemy follower on the field and destroy it.",
+    "rawSkillText": "<b><color=Keyword>On Spellboost</color></b>: Reduce the cost of this card by 1.\n<hr>Select an enemy follower on the field and destroy it.",
+    "flavourText": "Instead of using magic to create something from scratch, it's better to use what's already available. Do youngsters these days not understand the concept of cost efficiency?\n—An experienced wizard",
+    "rotation": true,
+    "token": false,
+    "maxCopies": 3,
+    "relatedCards": [],
+    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/fbef3cd894c14d56a5aa5957e90a0e36.png",
+    "imageHash": "fbef3cd894c14d56a5aa5957e90a0e36",
+    "bannerImageHash": "cd0cb17eb67c42c684b4592735176666",
+    "evolved": null,
+    "styles": [],
+    "questions": [],
+    "newlyAdded": true,
     "modifiedInLatestUpdate": false
   },
   {
@@ -5044,6 +5367,51 @@
       }
     ],
     "newlyAdded": false,
+    "modifiedInLatestUpdate": false
+  },
+  {
+    "id": 11132110,
+    "baseCardId": 11132110,
+    "name": "Glorious Witch",
+    "class": "Runecraft",
+    "setId": 10011,
+    "set": "Winterfest Wonders",
+    "type": "Follower",
+    "rarity": "Silver",
+    "cost": 8,
+    "attack": 4,
+    "defense": 4,
+    "traits": [],
+    "keywords": [
+      "Fanfare",
+      "Snow Knight",
+      "Super-Evolve",
+      "Wild Snowman"
+    ],
+    "text": "Fanfare: Summon 2 copies of Wild Snowman and 2 copies of Snow Knight.\n\nSuper-Evolve: Give all allied Snowman followers on the field +1/+1.",
+    "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Summon 2 copies of <b><i><color=Keyword>Wild Snowman</color></i></b> and 2 copies of <b><i><color=Keyword>Snow Knight</color></i></b>.\n<hr><sev><b><color=Keyword>Super-Evolve</color></b>: Give all allied Snowman followers on the field +1/+1.</sev>",
+    "flavourText": "Another misfire, but the witch could never give up. Throwing a festival while the witch was forgotten and alone was unforgivable.\n\"Fine! Let's blow up all those festive lights!\"\n\"Blow 'em up!\"\n—<i>Bergent's Holiday Rampage</i>, Part 3",
+    "rotation": true,
+    "token": false,
+    "maxCopies": 3,
+    "relatedCards": [
+      90001140,
+      90001130
+    ],
+    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/1abc61a6a6b24a8780c10fe0c90d1d35.png",
+    "imageHash": "1abc61a6a6b24a8780c10fe0c90d1d35",
+    "bannerImageHash": "401a746d6dd94f5fb0d6f6b3f3524600",
+    "evolved": {
+      "text": "Fanfare: Summon 2 copies of Wild Snowman and 2 copies of Snow Knight.\n\nSuper-Evolve: Give all allied Snowman followers on the field +1/+1.",
+      "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Summon 2 copies of <b><i><color=Keyword>Wild Snowman</color></i></b> and 2 copies of <b><i><color=Keyword>Snow Knight</color></i></b>.\n<hr><sev><b><color=Keyword>Super-Evolve</color></b>: Give all allied Snowman followers on the field +1/+1.</sev>",
+      "flavourText": "\"Hmm... Such beautiful, eye-catching lights. It's a crime not to shine on a festive night like this. Oh, these must be fireworks. I'm sure they'll be as pretty as my light magic!\"\nAnd so, the onion bombs turned into flashy fireworks that lit up the night sky.",
+      "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/865406444b0d44489fe2a530c4ed0cce.png",
+      "imageHash": "865406444b0d44489fe2a530c4ed0cce",
+      "bannerImageHash": "3213c4ad5cd145bbb3e3b6a2a7b50671"
+    },
+    "styles": [],
+    "questions": [],
+    "newlyAdded": true,
     "modifiedInLatestUpdate": false
   },
   {
@@ -5186,7 +5554,7 @@
     "text": "On Spellboost: Reduce the cost of this card by 1.\n\nFanfare: Select an enemy follower on the field and deal it 10 damage.\n\nEvolve: Select another follower on the field and transform it into a Regal Falcon.",
     "rawSkillText": "<b><color=Keyword>On Spellboost</color></b>: Reduce the cost of this card by 1.\n<hr><b><color=Keyword>Fanfare</color></b>: Select an enemy follower on the field and deal it 10 damage.\n<hr><ev><b><color=Keyword>Evolve</color></b>: Select another follower on the field and transform it into a <b><i><color=Keyword>Regal Falcon</color></i></b>.</ev>",
     "flavourText": "Allow me to formally introduce myself. I am Ara of the Flower Kami, also known as the Dawnblossom. I believe games can be a force for change. Come, you pitiful soul—let us effect your transformation.\n—<i>Games with Dawnblossom</i>, No. 6",
-    "rotation": true,
+    "rotation": false,
     "token": false,
     "maxCopies": 3,
     "relatedCards": [
@@ -5217,7 +5585,7 @@
     ],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 10634120,
@@ -5349,6 +5717,46 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
+    "modifiedInLatestUpdate": false
+  },
+  {
+    "id": 11134120,
+    "baseCardId": 11134120,
+    "name": "Daria, Polar Ascension",
+    "class": "Runecraft",
+    "setId": 10011,
+    "set": "Winterfest Wonders",
+    "type": "Follower",
+    "rarity": "Legendary",
+    "cost": 12,
+    "attack": 6,
+    "defense": 6,
+    "traits": [],
+    "keywords": [
+      "Fanfare",
+      "On Spellboost"
+    ],
+    "text": "On Spellboost: Reduce the cost of this card by 1.\n\nFanfare: Return your hand to deck. Draw 6 cards. Spellboost your hand 6 times.",
+    "rawSkillText": "<b><color=Keyword>On Spellboost</color></b>: Reduce the cost of this card by 1.\n<hr><b><color=Keyword>Fanfare</color></b>: Return your hand to deck. Draw 6 cards. Spellboost your hand 6 times.",
+    "flavourText": "That's quite the ambitious plan! Hmm, interesting... I'm in! With magic, even a party should take no time at all! Now let me show you why I'm a magical genius! The destination? You'll find out soon enough! Now let's ascend!",
+    "rotation": true,
+    "token": false,
+    "maxCopies": 3,
+    "relatedCards": [],
+    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/9bcd40acdaea4cd9a5ff021258b26161.png",
+    "imageHash": "9bcd40acdaea4cd9a5ff021258b26161",
+    "bannerImageHash": "95ea7dbe1a0e4abaa41a0c335735ff33",
+    "evolved": {
+      "text": "On Spellboost: Reduce the cost of this card by 1.\n\nFanfare: Return your hand to deck. Draw 6 cards. Spellboost your hand 6 times.",
+      "rawSkillText": "<b><color=Keyword>On Spellboost</color></b>: Reduce the cost of this card by 1.\n<hr><b><color=Keyword>Fanfare</color></b>: Return your hand to deck. Draw 6 cards. Spellboost your hand 6 times.",
+      "flavourText": "The magician arrived at the venue without any complications... apart from the peculiar creatures she had in tow. They appeared to be summons, and they were chanting for the destruction of the festival.\n\"Oops, looks like I've brought some trouble... But hey, it looks like they could be great for livening up the matches!\"",
+      "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/ff3ab4feef8241f0a32edb6cabe53cb9.png",
+      "imageHash": "ff3ab4feef8241f0a32edb6cabe53cb9",
+      "bannerImageHash": "a6c7db343a7c4cd58da1f58b5ee0c24b"
+    },
+    "styles": [],
+    "questions": [],
+    "newlyAdded": true,
     "modifiedInLatestUpdate": false
   },
   {

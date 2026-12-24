@@ -721,7 +721,7 @@
     "text": "Evolve: Select an enemy follower on the field and deal it 5 damage.\nSuper-Evolve: Select 2 instead.",
     "rawSkillText": "<ev><b><color=Keyword>Evolve</color></b>: Select an enemy follower on the field and deal it 5 damage.</ev>\n<sev><b><color=Keyword>Super-Evolve</color></b>: Select 2 instead.</sev>",
     "flavourText": "Would you like to follow me into the world of dreams, player? <i>Yawn...</i> Hurry up with that answer, or I'll fall asleep first.\n—<i>Games with Crestpetal</i>, No. 8",
-    "rotation": true,
+    "rotation": false,
     "token": false,
     "maxCopies": 3,
     "relatedCards": [],
@@ -739,7 +739,7 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 10542120,
@@ -763,7 +763,7 @@
     "text": "Fanfare: Add a Majestic Megalorca to your hand.\n\nWhenever an allied Marine follower enters the field, give this follower Rush and Bane.",
     "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Add a <b><i><color=Keyword>Majestic Megalorca</color></i></b> to your hand.\n<hr>Whenever an allied Marine follower enters the field, give this follower <b><color=Keyword>Rush</color></b> and <b><color=Keyword>Bane</color></b>.",
     "flavourText": "To the Flower Kami, games and dreams go hand in hand. You'll see what I mean. By the time we're done playing, all you can think about will be fun.\n—<i>Games with Crestpetal</i>, No. 4",
-    "rotation": true,
+    "rotation": false,
     "token": false,
     "maxCopies": 3,
     "relatedCards": [
@@ -783,7 +783,7 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 10641120,
@@ -1088,6 +1088,48 @@
     "modifiedInLatestUpdate": false
   },
   {
+    "id": 11142120,
+    "baseCardId": 11142120,
+    "name": "Zell, Mistralreader",
+    "class": "Dragoncraft",
+    "setId": 10011,
+    "set": "Winterfest Wonders",
+    "type": "Follower",
+    "rarity": "Silver",
+    "cost": 2,
+    "attack": 2,
+    "defense": 2,
+    "traits": [],
+    "keywords": [
+      "Evolve",
+      "Fanfare",
+      "Overflow",
+      "Ward"
+    ],
+    "text": "Fanfare: If you're in Overflow, draw a card.\n\nWard\n\nEvolve: Select an enemy follower on the field and deal it 2 damage.",
+    "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: If you're in <b><color=Keyword>Overflow</color></b>, draw a card.\n<hr><b><color=Keyword>Ward</color></b>\n<hr><ev><b><color=Keyword>Evolve</color></b>: Select an enemy follower on the field and deal it 2 damage.</ev>",
+    "flavourText": "Something handmade would surely please everyone. After all, how could party favors made by the legendary phoenix deity not go down well? The question now was what to make, so the phoenix consulted with her next gift suggester.\n —<i>The Phoenix's Glorious Grand Prix</i>, Part 4",
+    "rotation": true,
+    "token": false,
+    "maxCopies": 3,
+    "relatedCards": [],
+    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/1882d66258114b46b58ed00643a622ef.png",
+    "imageHash": "1882d66258114b46b58ed00643a622ef",
+    "bannerImageHash": "e9ccfb4a12784104b89ebb736e558ab5",
+    "evolved": {
+      "text": "Fanfare: If you're in Overflow, draw a card.\n\nWard\n\nEvolve: Select an enemy follower on the field and deal it 2 damage.",
+      "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: If you're in <b><color=Keyword>Overflow</color></b>, draw a card.\n<hr><b><color=Keyword>Ward</color></b>\n<hr><ev><b><color=Keyword>Evolve</color></b>: Select an enemy follower on the field and deal it 2 damage.</ev>",
+      "flavourText": "\"How about scented candles? I gave one to Eyfa, my partner in the skies, the other day. She told me she loved it and that it totally revitalized her!\"\n\"Hmm... Candles glow, and they're soothing, warm, and handmade. Perfect! Plus, if they look like me, they'll feel super majestic too!\"",
+      "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/e4533d312d124ad184a098b0f498ef97.png",
+      "imageHash": "e4533d312d124ad184a098b0f498ef97",
+      "bannerImageHash": "c9e961d25b424841b880b81eda525881"
+    },
+    "styles": [],
+    "questions": [],
+    "newlyAdded": true,
+    "modifiedInLatestUpdate": false
+  },
+  {
     "id": 90041130,
     "baseCardId": 90041130,
     "name": "Majestic Megalorca",
@@ -1250,7 +1292,7 @@
     "text": "Do this 2 times: \"Deal 2 damage to a random enemy follower.\" If you're in Overflow, deal 2 damage to the enemy leader.",
     "rawSkillText": "Do this 2 times: \"Deal 2 damage to a random enemy follower.\" If you're in <b><color=Keyword>Overflow</color></b>, deal 2 damage to the enemy leader.",
     "flavourText": "Time to lop that head off your shoulders. Don't worry, it'll be just like falling asleep—only this time, you can dream for as long as you want.",
-    "rotation": true,
+    "rotation": false,
     "token": false,
     "maxCopies": 3,
     "relatedCards": [],
@@ -1267,7 +1309,7 @@
     ],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 10943310,
@@ -1392,6 +1434,38 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
+    "modifiedInLatestUpdate": false
+  },
+  {
+    "id": 11144122,
+    "baseCardId": 11144122,
+    "name": "Filene, Whitefrost Cheer",
+    "class": "Dragoncraft",
+    "setId": 10011,
+    "set": "Winterfest Wonders",
+    "type": "Amulet",
+    "rarity": "Legendary",
+    "cost": 2,
+    "attack": 0,
+    "defense": 0,
+    "traits": [],
+    "keywords": [
+      "Engage"
+    ],
+    "text": "Engage: Destroy this card. Select an enemy follower on the field and deal it 3 damage.",
+    "rawSkillText": "<b><color=Keyword>Engage</color></b>: Destroy this card. Select an enemy follower on the field and deal it 3 damage.",
+    "flavourText": "The whitefrost dragonewt of this world walks a similar yet different path. With an ice fairy by her side, Filene soars to freedom—as one who was never subjected to the Trials of Disdain and Ardor.",
+    "rotation": true,
+    "token": true,
+    "maxCopies": 3,
+    "relatedCards": [],
+    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/900a0a8fa3cf4061b8f1dcb60d8662d4.png",
+    "imageHash": "900a0a8fa3cf4061b8f1dcb60d8662d4",
+    "bannerImageHash": "77360cf35c334c7f85961fcbe9fb580b",
+    "evolved": null,
+    "styles": [],
+    "questions": [],
+    "newlyAdded": true,
     "modifiedInLatestUpdate": false
   },
   {
@@ -1662,7 +1736,7 @@
     "text": "Fanfare: Summon a Majestic Megalorca.\n\nEvolve: Select a card in your hand and discard it. Gain 1 max play point. Gain Crest: Yube, Crestpetal.",
     "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Summon a <b><i><color=Keyword>Majestic Megalorca</color></i></b>.\n<hr><ev><b><color=Keyword>Evolve</color></b>: Select a card in your hand and discard it. Gain 1 max play point. Gain <b><i>Crest: Yube, Crestpetal</i></b>.</ev>",
     "flavourText": "<i>Yawn...</i> I'm Yube, Crestpetal of the Flower Kami. I can teach you a game that'll bring you sweet dreams, so let's play until we fall asleep.\n—<i>Games with Crestpetal</i>, No. 6",
-    "rotation": true,
+    "rotation": false,
     "token": false,
     "maxCopies": 3,
     "relatedCards": [
@@ -1682,7 +1756,7 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 10641110,
@@ -1802,6 +1876,50 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
+    "modifiedInLatestUpdate": false
+  },
+  {
+    "id": 11143110,
+    "baseCardId": 11143110,
+    "name": "Eyfa, Mistralrider",
+    "class": "Dragoncraft",
+    "setId": 10011,
+    "set": "Winterfest Wonders",
+    "type": "Follower",
+    "rarity": "Gold",
+    "cost": 3,
+    "attack": 3,
+    "defense": 3,
+    "traits": [],
+    "keywords": [
+      "Fanfare",
+      "Overflow",
+      "Rush",
+      "Wild Snowman"
+    ],
+    "text": "Fanfare: If you're in Overflow, summon a Wild Snowman.\n\nRush",
+    "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: If you're in <b><color=Keyword>Overflow</color></b>, summon a <b><i><color=Keyword>Wild Snowman</color></i></b>.\n<hr><b><color=Keyword>Rush</color></b>",
+    "flavourText": "To craft scented candles as divine as herself, the phoenix would need special materials—ones that must be gathered from lands far and wide. But just as she set off on her quest through the snow, a girl riding a wyvern landed before her.\n—<i>The Phoenix's Glorious Grand Prix</i>, Part 5",
+    "rotation": true,
+    "token": false,
+    "maxCopies": 3,
+    "relatedCards": [
+      90001140
+    ],
+    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/9ef79a0921a640d196afa4b2f3ae7f4a.png",
+    "imageHash": "9ef79a0921a640d196afa4b2f3ae7f4a",
+    "bannerImageHash": "f5082a9bda774368850072b2f4b11a27",
+    "evolved": {
+      "text": "Fanfare: If you're in Overflow, summon a Wild Snowman.\n\nRush",
+      "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: If you're in <b><color=Keyword>Overflow</color></b>, summon a <b><i><color=Keyword>Wild Snowman</color></i></b>.\n<hr><b><color=Keyword>Rush</color></b>",
+      "flavourText": "\"Zell told me everything! I can fly you anywhere in no time, so I'll help you gather all the materials!\"\n\"Really? Then as a reward, you may join me at a resplendent feas—agh! Stupid wyvern, I'm not the feast! H-help meee!\"",
+      "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/ffb55e29ac754d3483cd74c33472db2e.png",
+      "imageHash": "ffb55e29ac754d3483cd74c33472db2e",
+      "bannerImageHash": "cc327cf5252b443ca1b113ce337ab5e4"
+    },
+    "styles": [],
+    "questions": [],
+    "newlyAdded": true,
     "modifiedInLatestUpdate": false
   },
   {
@@ -1968,7 +2086,7 @@
     "text": "Draw a follower. Deal X damage to a random enemy follower. X is the cost of the card you drew.",
     "rawSkillText": "Draw a follower. Deal X damage to a random enemy follower. X is the cost of the card you drew.",
     "flavourText": "My turn to draw. <i>Yawn...</i> I'm getting sleepy. Sorry in advance if I fall asleep.\n—<i>Games with Crestpetal</i>, No. 1",
-    "rotation": true,
+    "rotation": false,
     "token": false,
     "maxCopies": 3,
     "relatedCards": [],
@@ -1979,7 +2097,7 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 10742310,
@@ -2112,6 +2230,71 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
+    "modifiedInLatestUpdate": false
+  },
+  {
+    "id": 11141310,
+    "baseCardId": 11141310,
+    "name": "Let Sleeping Dragons Lie",
+    "class": "Dragoncraft",
+    "setId": 10011,
+    "set": "Winterfest Wonders",
+    "type": "Spell",
+    "rarity": "Bronze",
+    "cost": 3,
+    "attack": 0,
+    "defense": 0,
+    "traits": [],
+    "keywords": [
+      "Overflow",
+      "Vastwing Dragon"
+    ],
+    "text": "Summon a Vastwing Dragon and give it \"Can't attack followers or leaders unless you're in Overflow.\"",
+    "rawSkillText": "Summon a <b><i><color=Keyword>Vastwing Dragon</color></i></b> and give it \"Can't attack followers or leaders unless you're in <b><color=Keyword>Overflow</color></b>.\"",
+    "flavourText": "Don't wake up, don't wake up, don't wake up...\n—A knight trying to sneak past a dragon",
+    "rotation": true,
+    "token": false,
+    "maxCopies": 3,
+    "relatedCards": [
+      90041120
+    ],
+    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/1b44aafb394a4be8b71e129121936cb5.png",
+    "imageHash": "1b44aafb394a4be8b71e129121936cb5",
+    "bannerImageHash": "3c0157f7a09a4c6eaf56b51a4b436805",
+    "evolved": null,
+    "styles": [],
+    "questions": [],
+    "newlyAdded": true,
+    "modifiedInLatestUpdate": false
+  },
+  {
+    "id": 11143310,
+    "baseCardId": 11143310,
+    "name": "Gifts of Fellowship",
+    "class": "Dragoncraft",
+    "setId": 10011,
+    "set": "Winterfest Wonders",
+    "type": "Spell",
+    "rarity": "Gold",
+    "cost": 3,
+    "attack": 0,
+    "defense": 0,
+    "traits": [],
+    "keywords": [],
+    "text": "Select a card in your hand and reduce its cost by 2.",
+    "rawSkillText": "Select a card in your hand and reduce its cost by 2.",
+    "flavourText": "With the materials in hand, she began to mold her candles. But despite repeated attempts, she was unable to create even a single one shaped like a resplendent phoenix.\n\"As expected, my majestic form is difficult to replicate...\"\n\"In that case, just do what you can!\"\n—<i>The Phoenix's Glorious Grand Prix</i>, Part 6",
+    "rotation": true,
+    "token": false,
+    "maxCopies": 3,
+    "relatedCards": [],
+    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/488add4bd79d4b86ab0b505601acc022.png",
+    "imageHash": "488add4bd79d4b86ab0b505601acc022",
+    "bannerImageHash": "3519cad84cc24cc897b54155348b5762",
+    "evolved": null,
+    "styles": [],
+    "questions": [],
+    "newlyAdded": true,
     "modifiedInLatestUpdate": false
   },
   {
@@ -2533,6 +2716,93 @@
     "modifiedInLatestUpdate": false
   },
   {
+    "id": 11141120,
+    "baseCardId": 11141120,
+    "name": "Mermaid of the Deep",
+    "class": "Dragoncraft",
+    "setId": 10011,
+    "set": "Winterfest Wonders",
+    "type": "Follower",
+    "rarity": "Bronze",
+    "cost": 4,
+    "attack": 1,
+    "defense": 1,
+    "traits": [],
+    "keywords": [
+      "Evolve",
+      "Fanfare",
+      "Majestic Megalorca"
+    ],
+    "text": "Fanfare: Summon 2 copies of Majestic Megalorca.\n\nEvolve: Give all allied Marine followers on the field +0/+2.",
+    "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Summon 2 copies of <b><i><color=Keyword>Majestic Megalorca</color></i></b>.\n<hr><ev><b><color=Keyword>Evolve</color></b>: Give all allied Marine followers on the field +0/+2.</ev>",
+    "flavourText": "\"A party without party favors is just impolite. I know, I'll give the guests and party organizers some tokens of my appreciation!\"\nThus, the phoenix began crowdsourcing ideas for \"soothing\" gifts.\n—<i>The Phoenix's Glorious Grand Prix</i>, Part 1",
+    "rotation": true,
+    "token": false,
+    "maxCopies": 3,
+    "relatedCards": [
+      90041130
+    ],
+    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/e9cccd98e3304370858a77c34fdb1b2f.png",
+    "imageHash": "e9cccd98e3304370858a77c34fdb1b2f",
+    "bannerImageHash": "84da8c31787a461bb9aba11ebd4ce556",
+    "evolved": {
+      "text": "Fanfare: Summon 2 copies of Majestic Megalorca.\n\nEvolve: Give all allied Marine followers on the field +0/+2.",
+      "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Summon 2 copies of <b><i><color=Keyword>Majestic Megalorca</color></i></b>.\n<hr><ev><b><color=Keyword>Evolve</color></b>: Give all allied Marine followers on the field +0/+2.</ev>",
+      "flavourText": "\"How about some romantic decorations to hang up at home? I recommend these glowing starfish. They're brilliant!\"\n\"Can you make them a bit brighter? To more... divine levels? After all, a gift from a resplendent deity like—ack, that's too bright! My eyeees!\"",
+      "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/4b7bf356a62e4ea5a9d969c73460a361.png",
+      "imageHash": "4b7bf356a62e4ea5a9d969c73460a361",
+      "bannerImageHash": "f068d0881812414b996692a6e0ce0025"
+    },
+    "styles": [],
+    "questions": [],
+    "newlyAdded": true,
+    "modifiedInLatestUpdate": false
+  },
+  {
+    "id": 11144120,
+    "baseCardId": 11144120,
+    "name": "Filene, Whitefrost Cheer",
+    "class": "Dragoncraft",
+    "setId": 10011,
+    "set": "Winterfest Wonders",
+    "type": "Follower",
+    "rarity": "Legendary",
+    "cost": 4,
+    "attack": 4,
+    "defense": 4,
+    "traits": [],
+    "keywords": [
+      "Evolve",
+      "Fanfare",
+      "Filene, Whitefrost Cheer",
+      "Overflow"
+    ],
+    "text": "Fanfare: Summon a crystallized Filene, Whitefrost Cheer. If you're in Overflow, summon 2 instead.\n\nEvolve: Summon a crystallized Filene, Whitefrost Cheer.",
+    "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Summon a crystallized <b><i><color=Keyword>Filene, Whitefrost Cheer</color></i></b>. If you're in <b><color=Keyword>Overflow</color></b>, summon 2 instead.\n<hr><ev><b><color=Keyword>Evolve</color></b>: Summon a crystallized <b><i><color=Keyword>Filene, Whitefrost Cheer</color></i></b>.</ev>",
+    "flavourText": "The whitefrost dragonewt of this world walks a similar yet different path. With an ice fairy by her side, Filene soars to freedom—as one who was never subjected to the Trials of Disdain and Ardor.",
+    "rotation": true,
+    "token": false,
+    "maxCopies": 3,
+    "relatedCards": [
+      11144122
+    ],
+    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/ad1e295f422544acb30b0c1b7b2f1d67.png",
+    "imageHash": "ad1e295f422544acb30b0c1b7b2f1d67",
+    "bannerImageHash": "fe9b5daa3c704b2aa1f8571fa03eb2ba",
+    "evolved": {
+      "text": "Fanfare: Summon a crystallized Filene, Whitefrost Cheer. If you're in Overflow, summon 2 instead.\n\nEvolve: Summon a crystallized Filene, Whitefrost Cheer.",
+      "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Summon a crystallized <b><i><color=Keyword>Filene, Whitefrost Cheer</color></i></b>. If you're in <b><color=Keyword>Overflow</color></b>, summon 2 instead.\n<hr><ev><b><color=Keyword>Evolve</color></b>: Summon a crystallized <b><i><color=Keyword>Filene, Whitefrost Cheer</color></i></b>.</ev>",
+      "flavourText": "\"...! It's cold. And sweet. How delicious.\" \n\"Well yeah, it's a winter festival. Still, I'm glad you came, Filene!\"\n\"Me too. Next time, I'll come with Forte and Miriam. But for now...\"\n\"You want another ice cream, right?\"",
+      "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/6b330a25e4484e9b8130d08d841f742f.png",
+      "imageHash": "6b330a25e4484e9b8130d08d841f742f",
+      "bannerImageHash": "d414c89cb8d04fa6b77339eed1534b45"
+    },
+    "styles": [],
+    "questions": [],
+    "newlyAdded": true,
+    "modifiedInLatestUpdate": false
+  },
+  {
     "id": 90044110,
     "baseCardId": 90044110,
     "name": "Supreme Golden Dragon",
@@ -2627,7 +2897,7 @@
     "text": "Deal X damage to all followers. X is the number of followers on the field.",
     "rawSkillText": "Deal X damage to all followers. X is the number of followers on the field.",
     "flavourText": "My friend, do not give in to their sweet temptations. Chase not after illusions in the dark; embrace the light of justice.\n—<i>Games with Crestpetal</i>, No. 12: Lessons from Justice",
-    "rotation": true,
+    "rotation": false,
     "token": false,
     "maxCopies": 3,
     "relatedCards": [],
@@ -2638,7 +2908,7 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 10641310,
@@ -3542,7 +3812,7 @@
     "text": "Fanfare: Summon a Majestic Megalorca.\n\nWhenever an allied Marine follower enters the field, restore 2 defense to your leader.",
     "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Summon a <b><i><color=Keyword>Majestic Megalorca</color></i></b>.\n<hr>Whenever an allied Marine follower enters the field, restore 2 defense to your leader.",
     "flavourText": "A good night's sleep is all it takes for me forget most things. Grudges, anger, sadness—all of it goes <i>pop.</i> You humans are the same way, right?\n—<i>Games with Crestpetal</i>, No. 2",
-    "rotation": true,
+    "rotation": false,
     "token": false,
     "maxCopies": 3,
     "relatedCards": [
@@ -3562,7 +3832,7 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 10643110,
@@ -3696,6 +3966,46 @@
     "modifiedInLatestUpdate": false
   },
   {
+    "id": 11142110,
+    "baseCardId": 11142110,
+    "name": "Dragonwear Craftsman",
+    "class": "Dragoncraft",
+    "setId": 10011,
+    "set": "Winterfest Wonders",
+    "type": "Follower",
+    "rarity": "Silver",
+    "cost": 6,
+    "attack": 6,
+    "defense": 5,
+    "traits": [],
+    "keywords": [
+      "Evolve",
+      "Fanfare"
+    ],
+    "text": "Fanfare: Gain 1 max play point.\n\nEvolve: Replicate the effects of this card's Fanfare ability.",
+    "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Gain 1 max play point.\n<hr><ev><b><color=Keyword>Evolve</color></b>: Replicate the effects of this card's <b><color=Keyword>Fanfare</color></b> ability.</ev>",
+    "flavourText": "The phoenix shared the dragon's mountain of ice cream with everyone. It <i>was</i> delicious, but she thought it best to not give a cold gift in winter. Shivering slightly, the phoenix called out to the next gift suggester.\n—<i>The Phoenix's Glorious Grand Prix</i>, Part 3",
+    "rotation": true,
+    "token": false,
+    "maxCopies": 3,
+    "relatedCards": [],
+    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/73a756132b7043899a559c5467bddf58.png",
+    "imageHash": "73a756132b7043899a559c5467bddf58",
+    "bannerImageHash": "63e582c7919946048bde6d3f9f56ec0f",
+    "evolved": {
+      "text": "Fanfare: Gain 1 max play point.\n\nEvolve: Replicate the effects of this card's Fanfare ability.",
+      "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Gain 1 max play point.\n<hr><ev><b><color=Keyword>Evolve</color></b>: Replicate the effects of this card's <b><color=Keyword>Fanfare</color></b> ability.</ev>",
+      "flavourText": "\"You can never go wrong with a handmade gift, and I'd be happy to help! As it happens, I'm a craftsman who makes horn accessories for dragonewts!\" \n\"Hmm, that's a pretty good idea. I'll take it... Uh, why are you looking at my feathers like that?\"",
+      "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/1281147c4661493385694baa8c082f5c.png",
+      "imageHash": "1281147c4661493385694baa8c082f5c",
+      "bannerImageHash": "54feba6692bc468a9bba76eb6b952c7a"
+    },
+    "styles": [],
+    "questions": [],
+    "newlyAdded": true,
+    "modifiedInLatestUpdate": false
+  },
+  {
     "id": 10141310,
     "baseCardId": 10141310,
     "name": "Calamity Breath",
@@ -3774,8 +4084,8 @@
     "defense": 0,
     "traits": [],
     "keywords": [],
-    "text": "Deal 4 damage to a random enemy follower. Deal 4 damage to the enemy leader.",
-    "rawSkillText": "Deal 4 damage to a random enemy follower. Deal 4 damage to the enemy leader.",
+    "text": "Deal 4 damage to a random enemy follower and the enemy leader.",
+    "rawSkillText": "Deal 4 damage to a random enemy follower and the enemy leader.",
     "flavourText": "The world was extinguished, but not everyone gave in to despair. One denizen of darkness saved three; and three saved one. Together, they overcame a god's ennui, changed fate, and brought eternal strife to its conclusion.\n—<i>Monsters Fumbling in the Dark</i>, 3",
     "rotation": true,
     "token": false,
@@ -3788,7 +4098,7 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 10144110,
@@ -3966,7 +4276,7 @@
     "text": "Super-Evolve: Banish all 1-, 3-, 5-, 7-, and 9-cost cards from your deck. Deal X damage split between all enemy followers. X is the number of cards you banished.",
     "rawSkillText": "<sev><b><color=Keyword>Super-Evolve</color></b>: Banish all 1-, 3-, 5-, 7-, and 9-cost cards from your deck. Deal X damage split between all enemy followers. X is the number of cards you banished.</sev>",
     "flavourText": "I'm getting sleepy... Mind if we end this before my bedtime? Then we can meet in our dreams.\n—<i>Games with Crestpetal</i>, No. 13",
-    "rotation": true,
+    "rotation": false,
     "token": false,
     "maxCopies": 3,
     "relatedCards": [],
@@ -3984,7 +4294,7 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 10644110,
@@ -4253,6 +4563,56 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
+    "modifiedInLatestUpdate": false
+  },
+  {
+    "id": 11144110,
+    "baseCardId": 11144110,
+    "name": "Fennie, Legendary Phoenix",
+    "class": "Dragoncraft",
+    "setId": 10011,
+    "set": "Winterfest Wonders",
+    "type": "Follower",
+    "rarity": "Legendary",
+    "cost": 7,
+    "attack": 5,
+    "defense": 5,
+    "traits": [],
+    "keywords": [
+      "Fanfare"
+    ],
+    "text": "Fanfare: Set the cost of all cards in your deck that cost 6 or more to 5. If this card's cost is 5 or less, deal 5 damage to all enemy followers.",
+    "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Set the cost of all cards in your deck that cost 6 or more to 5. If this card's cost is 5 or less, deal 5 damage to all enemy followers.",
+    "flavourText": "They're finally complete—my divine candles! Circumstances may have forced them to look like small birds... with much less purifying power... But! What matters is what's inside. Plus, if the party goes well, their divine might should increase as well!",
+    "rotation": true,
+    "token": false,
+    "maxCopies": 3,
+    "relatedCards": [],
+    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/ca1a13f57ef846e5b223a56a356cd7a7.png",
+    "imageHash": "ca1a13f57ef846e5b223a56a356cd7a7",
+    "bannerImageHash": "8bff8d0153154aee94161ba635ee24ca",
+    "evolved": {
+      "text": "Fanfare: Set the cost of all cards in your deck that cost 6 or more to 5. If this card's cost is 5 or less, deal 5 damage to all enemy followers.",
+      "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Set the cost of all cards in your deck that cost 6 or more to 5. If this card's cost is 5 or less, deal 5 damage to all enemy followers.",
+      "flavourText": "Foolish mortal. A deity needs no special attire, even in winter. I am perfect and resplendent just as I am. I know if I lack a smidgen of majesty, those who wish to turn me into a chicken again will rear their heads... So I won't wear it. I'm telling you, I won't—no ifs, ands, or buts!",
+      "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/019a218dd4ce471cba3c0437cc9335b9.png",
+      "imageHash": "019a218dd4ce471cba3c0437cc9335b9",
+      "bannerImageHash": "56f67e562d1b417cb4b840d1f3c6d3a0"
+    },
+    "styles": [
+      {
+        "name": "Fennie, Holiday Reveler",
+        "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/ea8f0a49cf934e868911750a7230c668.png",
+        "evolvedImage": "https://shadowverse-wb.com/uploads/card_image/eng/card/4823ef378f4f4cb586260af4d66fa43c.png"
+      },
+      {
+        "name": "Fennie, Holiday Reveler",
+        "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/380668bba0824084b276f13fedcc7359.png",
+        "evolvedImage": "https://shadowverse-wb.com/uploads/card_image/eng/card/c21317f508df46648650f968d762b664.png"
+      }
+    ],
+    "questions": [],
+    "newlyAdded": true,
     "modifiedInLatestUpdate": false
   },
   {
@@ -4562,7 +4922,7 @@
     "text": "Fanfare: Select an enemy follower on the field and deal it 7 damage. Summon a Vastwing Dragon.",
     "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Select an enemy follower on the field and deal it 7 damage. Summon a <b><i><color=Keyword>Vastwing Dragon</color></i></b>.",
     "flavourText": "Did you and your friends come all this way to take me down? Not that I mind. Who cares who wins or loses? Games are like dreams—an escape from our boring realities.\n—<i>Games with Crestpetal</i>, No. 10",
-    "rotation": true,
+    "rotation": false,
     "token": false,
     "maxCopies": 3,
     "relatedCards": [
@@ -4582,7 +4942,7 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 10642120,
@@ -4855,6 +5215,46 @@
     "modifiedInLatestUpdate": false
   },
   {
+    "id": 11141110,
+    "baseCardId": 11141110,
+    "name": "Frost Dragon",
+    "class": "Dragoncraft",
+    "setId": 10011,
+    "set": "Winterfest Wonders",
+    "type": "Follower",
+    "rarity": "Bronze",
+    "cost": 9,
+    "attack": 9,
+    "defense": 9,
+    "traits": [],
+    "keywords": [
+      "Fanfare",
+      "Ward"
+    ],
+    "text": "Fanfare: Select 2 enemy followers on the field and deal them 9 damage. Draw 2 cards.\n\nWard",
+    "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Select 2 enemy followers on the field and deal them 9 damage. Draw 2 cards.\n<hr><b><color=Keyword>Ward</color></b>",
+    "flavourText": "After they dimmed to acceptable levels, the mermaid's glowing starfish were placed in a grand aquarium. A dazzling display like them could be perfect for leaving a lasting impression of her majesty, so as the next suggester entered, the phoenix made up her mind to give a gift that glows.\n—<i>The Phoenix's Glorious Grand Prix</i>, Part 2",
+    "rotation": true,
+    "token": false,
+    "maxCopies": 3,
+    "relatedCards": [],
+    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/7b7004d6aaf642008e9cfc1e7118dfd3.png",
+    "imageHash": "7b7004d6aaf642008e9cfc1e7118dfd3",
+    "bannerImageHash": "31fe7b564c2841b686b83efa60ce3be5",
+    "evolved": {
+      "text": "Fanfare: Select 2 enemy followers on the field and deal them 9 damage. Draw 2 cards.\n\nWard",
+      "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Select 2 enemy followers on the field and deal them 9 damage. Draw 2 cards.\n<hr><b><color=Keyword>Ward</color></b>",
+      "flavourText": "\"Graaawr! Roooar!\" (I've brought my homemade ice cream! One bite of this sweet treat will soothe any fatigue!)\n\"I-I see... That's a wonderful idea!\" (I have no idea what they just said. Does anyone here speak dragon?)",
+      "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/6c0ecfdaa5ff4647a181b836227cb083.png",
+      "imageHash": "6c0ecfdaa5ff4647a181b836227cb083",
+      "bannerImageHash": "5aa3eac87e3a4372bd38a48750cf0ca4"
+    },
+    "styles": [],
+    "questions": [],
+    "newlyAdded": true,
+    "modifiedInLatestUpdate": false
+  },
+  {
     "id": 10143110,
     "baseCardId": 10143110,
     "name": "Genesis Dragon Reborn",
@@ -4961,7 +5361,7 @@
     "text": "Ward\nAt the end of your turn, if this follower is unevolved, deal 8 damage to 2 random enemy followers and restore 8 defense to your leader. If this follower is evolved, deal 8 damage to the enemy leader.\n\nEvolve: Remove Ward from this follower. Give it Intimidate.",
     "rawSkillText": "<b><color=Keyword>Ward</color></b>\nAt the end of your turn, if this follower is unevolved, deal 8 damage to 2 random enemy followers and restore 8 defense to your leader. If this follower is evolved, deal 8 damage to the enemy leader.\n<hr><ev><b><color=Keyword>Evolve</color></b>: Remove <b><color=Keyword>Ward</color></b> from this follower. Give it <b><color=Keyword>Intimidate</color></b>.</ev>",
     "flavourText": "I am Justice, warden of equality.\nAll who have been robbed of their fair share,\nall who are victims of disorder,\nshall find shelter with the law.",
-    "rotation": true,
+    "rotation": false,
     "token": false,
     "maxCopies": 3,
     "relatedCards": [],
@@ -4990,7 +5390,7 @@
     ],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 10744120,
@@ -5074,6 +5474,40 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
+    "modifiedInLatestUpdate": false
+  },
+  {
+    "id": 11142310,
+    "baseCardId": 11142310,
+    "name": "Fierce Landing",
+    "class": "Dragoncraft",
+    "setId": 10011,
+    "set": "Winterfest Wonders",
+    "type": "Spell",
+    "rarity": "Silver",
+    "cost": 10,
+    "attack": 0,
+    "defense": 0,
+    "traits": [],
+    "keywords": [
+      "Vastwing Dragon"
+    ],
+    "text": "Summon a Vastwing Dragon. Deal 5 damage to all enemies.",
+    "rawSkillText": "Summon a <b><i><color=Keyword>Vastwing Dragon</color></i></b>. Deal 5 damage to all enemies.",
+    "flavourText": "What is a fierce landing for man is but a small lingering for dragons.",
+    "rotation": true,
+    "token": false,
+    "maxCopies": 3,
+    "relatedCards": [
+      90041120
+    ],
+    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/9a471d63c68c4d12a522267b300978c9.png",
+    "imageHash": "9a471d63c68c4d12a522267b300978c9",
+    "bannerImageHash": "9e1261bcf64242daa06f403c1c173b41",
+    "evolved": null,
+    "styles": [],
+    "questions": [],
+    "newlyAdded": true,
     "modifiedInLatestUpdate": false
   }
 ]

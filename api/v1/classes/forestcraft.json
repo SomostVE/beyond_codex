@@ -330,6 +330,48 @@
     "modifiedInLatestUpdate": false
   },
   {
+    "id": 11112120,
+    "baseCardId": 11112120,
+    "name": "Reindeer Candlebearer",
+    "class": "Forestcraft",
+    "setId": 10011,
+    "set": "Winterfest Wonders",
+    "type": "Follower",
+    "rarity": "Silver",
+    "cost": 1,
+    "attack": 1,
+    "defense": 1,
+    "traits": [],
+    "keywords": [
+      "Enhance",
+      "Frosty Snowman"
+    ],
+    "text": "Enhance (2): Summon a Frosty Snowman.",
+    "rawSkillText": "<b><color=Keyword>Enhance</color> (2)</b>: Summon a <b><i><color=Keyword>Frosty Snowman</color></i></b>.",
+    "flavourText": "Winter light displays are simply splendid. Showcasing man's dedication, they blend nature and technology to create a tender atmosphere. \n\"When you appreciate beauty, you find better pairings every day. It's a struggle to remember them all!\"\n—<i>Piercye's Winter Party Decorating</i>, Part 4",
+    "rotation": true,
+    "token": false,
+    "maxCopies": 3,
+    "relatedCards": [
+      90001120
+    ],
+    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/a9402610440647daac9d5a964670685d.png",
+    "imageHash": "a9402610440647daac9d5a964670685d",
+    "bannerImageHash": "7e08b723ce184e5aaada90843c4f1af0",
+    "evolved": {
+      "text": "Enhance (2): Summon a Frosty Snowman.",
+      "rawSkillText": "<b><color=Keyword>Enhance</color> (2)</b>: Summon a <b><i><color=Keyword>Frosty Snowman</color></i></b>.",
+      "flavourText": "\"The way these dancing flames illuminate the night... The darkness and the colorful lights accentuate each other perfectly. What a masterful arrangement.\"\n\"Th-thank you, but I'm just standing on the shoulders of the countless people who pursued beauty and the radiant history they left behind!\"",
+      "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/3bfced2a986e47e1bedfadf01e9879dc.png",
+      "imageHash": "3bfced2a986e47e1bedfadf01e9879dc",
+      "bannerImageHash": "bec18d90f73e4dc5b5129427e5bd1f71"
+    },
+    "styles": [],
+    "questions": [],
+    "newlyAdded": true,
+    "modifiedInLatestUpdate": false
+  },
+  {
     "id": 90011110,
     "baseCardId": 90011110,
     "name": "Fairy",
@@ -659,6 +701,38 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
+    "modifiedInLatestUpdate": false
+  },
+  {
+    "id": 11113310,
+    "baseCardId": 11113310,
+    "name": "Deck the Tree",
+    "class": "Forestcraft",
+    "setId": 10011,
+    "set": "Winterfest Wonders",
+    "type": "Spell",
+    "rarity": "Gold",
+    "cost": 1,
+    "attack": 0,
+    "defense": 0,
+    "traits": [],
+    "keywords": [
+      "Combo"
+    ],
+    "text": "Select an allied card on the field and return it to hand. Combo (3) - Draw a card.",
+    "rawSkillText": "Select an allied card on the field and return it to hand. <b><color=Keyword>Combo</color> (3)</b> - Draw a card.",
+    "flavourText": "\"I don't know much about beauty, but I'll do my best to help too!\" said the young Queen of the Forest after seeing Piercye's efforts.\n\"Oh, um, it's okay. You're already stunning, so, p-please just continue gracing us with your presence!\"\n—<i>Piercye's Winter Party Decorating</i>, Part 6",
+    "rotation": true,
+    "token": false,
+    "maxCopies": 3,
+    "relatedCards": [],
+    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/d80fc8d97eea41b1a4dc69b8a7a47c83.png",
+    "imageHash": "d80fc8d97eea41b1a4dc69b8a7a47c83",
+    "bannerImageHash": "7dd1a4c493824b91a14bcd6a867d5e4d",
+    "evolved": null,
+    "styles": [],
+    "questions": [],
+    "newlyAdded": true,
     "modifiedInLatestUpdate": false
   },
   {
@@ -1171,7 +1245,7 @@
     "text": "Ambush\n\nEvolve: Draw a card.",
     "rawSkillText": "<b><color=Keyword>Ambush</color></b>\n<hr><ev><b><color=Keyword>Evolve</color></b>: Draw a card.</ev>",
     "flavourText": "I lured you in so we can play together... Together... <i>Together!</i> Hehe. I'm finally together with a mortal!\n—<i>Games with Swarmpetal</i>, No. 8",
-    "rotation": true,
+    "rotation": false,
     "token": false,
     "maxCopies": 3,
     "relatedCards": [],
@@ -1189,7 +1263,7 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 10512110,
@@ -1212,7 +1286,7 @@
     "text": "Fanfare: Combo (5) - Summon a Flowering Friendship and evolve it and this follower.",
     "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: <b><color=Keyword>Combo</color> (5)</b> - Summon a <b><i><color=Keyword>Flowering Friendship</color></i></b> and evolve it and this follower.",
     "flavourText": "Ahhhhhh... Who's that dangling spider that's drawn you into their web? Your place is at my side... All of you belongs to me!\n—<i>Games with Swarmpetal</i>, No. 10",
-    "rotation": true,
+    "rotation": false,
     "token": false,
     "maxCopies": 3,
     "relatedCards": [
@@ -1232,7 +1306,7 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 10514110,
@@ -1256,7 +1330,7 @@
     "text": "Fanfare: Give this follower +X/+X. X is your Combo.\n\nEvolve: Discard your hand. Add an exact copy each of 6 random cards in your opponent's deck to your hand without revealing them.\nSuper-Evolve: Reduce their costs by 1.",
     "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Give this follower +X/+X. X is your <b><color=Keyword>Combo</color></b>.\n<hr><ev><b><color=Keyword>Evolve</color></b>: Discard your hand. Add an exact copy each of 6 random cards in your opponent's deck to your hand without revealing them.</ev>\n<sev><b><color=Keyword>Super-Evolve</color></b>: Reduce their costs by 1.</sev>",
     "flavourText": "The noble thing to do is concede victory. Draw the Old Maid and end the game! But would you believe wisdom from the mouth of a jester? Maybe there <i>is</i> a way to come out on top, with no one on the bottom. After all, the world's topsy-turvy and straight is curvy!",
-    "rotation": true,
+    "rotation": false,
     "token": false,
     "maxCopies": 3,
     "relatedCards": [],
@@ -1274,7 +1348,7 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 10612110,
@@ -1574,6 +1648,49 @@
     "modifiedInLatestUpdate": false
   },
   {
+    "id": 11111110,
+    "baseCardId": 11111110,
+    "name": "Fledgling Fashionista",
+    "class": "Forestcraft",
+    "setId": 10011,
+    "set": "Winterfest Wonders",
+    "type": "Follower",
+    "rarity": "Bronze",
+    "cost": 2,
+    "attack": 1,
+    "defense": 1,
+    "traits": [],
+    "keywords": [
+      "Evolve",
+      "Fairy",
+      "Fanfare"
+    ],
+    "text": "Fanfare: Add 2 copies of Fairy to your hand.\n\nEvolve: Give this follower +X/+X. X is the number of other allied cards on the field.",
+    "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Add 2 copies of <b><i><color=Keyword>Fairy</color></i></b> to your hand.\n<hr><ev><b><color=Keyword>Evolve</color></b>: Give this follower +X/+X. X is the number of other allied cards on the field.</ev>",
+    "flavourText": "None knew more about beautiful things than the Queen of Frost. Thus, she was put in charge of decorating the event. But such a big role had her scared stiffer than frozen soil.\n\"S-sorry, I'm super nervous! But h-how about this...?\"\n—<i>Piercye's Winter Party Decorating</i>, Part 1",
+    "rotation": true,
+    "token": false,
+    "maxCopies": 3,
+    "relatedCards": [
+      90011110
+    ],
+    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/d7cd279200934bc0b06669094e18cac8.png",
+    "imageHash": "d7cd279200934bc0b06669094e18cac8",
+    "bannerImageHash": "d02fe2afa9544f8cb40d0a4c2a7d8fb8",
+    "evolved": {
+      "text": "Fanfare: Add 2 copies of Fairy to your hand.\n\nEvolve: Give this follower +X/+X. X is the number of other allied cards on the field.",
+      "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Add 2 copies of <b><i><color=Keyword>Fairy</color></i></b> to your hand.\n<hr><ev><b><color=Keyword>Evolve</color></b>: Give this follower +X/+X. X is the number of other allied cards on the field.</ev>",
+      "flavourText": "\"Wow, is this really me? I never thought I could look like this... You sure know how to make everyone and everything look their best, Your Majesty!\"\n\"Y-you're too kind! I just brought out your natural beauty...\"",
+      "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/49744ce1a12548a7b508ae7138df2f6d.png",
+      "imageHash": "49744ce1a12548a7b508ae7138df2f6d",
+      "bannerImageHash": "ca68f365fec04e62973e658c5e3847db"
+    },
+    "styles": [],
+    "questions": [],
+    "newlyAdded": true,
+    "modifiedInLatestUpdate": false
+  },
+  {
     "id": 90011120,
     "baseCardId": 90011120,
     "name": "Springbloom Fairy",
@@ -1762,7 +1879,7 @@
     "text": "Deal 3 damage split between all enemy followers. Add a Fairy to your hand.",
     "rawSkillText": "Deal 3 damage split between all enemy followers. Add a <b><i><color=Keyword>Fairy</color></i></b> to your hand.",
     "flavourText": "I'll draw now. My life's a sob story, but you'll listen, right? Up to the end? Even to the end... of time?\n—<i>Games with Swarmpetal</i>, No. 1",
-    "rotation": true,
+    "rotation": false,
     "token": false,
     "maxCopies": 3,
     "relatedCards": [
@@ -1775,7 +1892,7 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 10912310,
@@ -2162,7 +2279,7 @@
     "text": "Fanfare: Select a Mode to activate.\n1. Add 2 copies of Fairy to your hand.\n2. Recover 2 play points.\n3. Deal 3 damage split between all enemy followers.\n\nEvolve: Replicate the effects of this card's Fanfare ability.",
     "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Select a <b><color=Keyword>Mode</color></b> to activate.\n<ridx=0>1. Add 2 copies of <b><i><color=Keyword>Fairy</color></i></b> to your hand.</ridx>\n<ridx=1>2. Recover 2 play points.</ridx>\n<ridx=2>3. Deal 3 damage split between all enemy followers.</ridx>\n<hr><ev><b><color=Keyword>Evolve</color></b>: Replicate the effects of this card's <b><color=Keyword>Fanfare</color></b> ability.</ev>",
     "flavourText": "You've fluttered into my garden, player... I'm Miroku, the Swarmpetal. How am I keeping you trapped, you ask? Games, of course. You catch more bugs with honey, after all...\n—<i>Games with Swarmpetal</i>, No. 6",
-    "rotation": true,
+    "rotation": false,
     "token": false,
     "maxCopies": 3,
     "relatedCards": [
@@ -2193,7 +2310,7 @@
     ],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 10611120,
@@ -2455,6 +2572,94 @@
     "modifiedInLatestUpdate": false
   },
   {
+    "id": 11112110,
+    "baseCardId": 11112110,
+    "name": "Midwinter Leaf Man",
+    "class": "Forestcraft",
+    "setId": 10011,
+    "set": "Winterfest Wonders",
+    "type": "Follower",
+    "rarity": "Silver",
+    "cost": 3,
+    "attack": 2,
+    "defense": 3,
+    "traits": [],
+    "keywords": [
+      "Barrier",
+      "Fanfare"
+    ],
+    "text": "Fanfare: Select another allied follower on the field and give it Barrier.",
+    "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Select another allied follower on the field and give it <b><color=Keyword>Barrier</color></b>.",
+    "flavourText": "In viewing an object, Piercye can hear how it desires to be displayed. Truly a boon for one tasked with decorating.\n\"Beauty is harmony. Like the rapport between canvas and artist!\"\n—<i>Piercye's Winter Party Decorating</i>, Part 3",
+    "rotation": true,
+    "token": false,
+    "maxCopies": 3,
+    "relatedCards": [],
+    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/5c5892c6d3924350889ef983cfddb340.png",
+    "imageHash": "5c5892c6d3924350889ef983cfddb340",
+    "bannerImageHash": "526514c97a3f4b659e291539f6dfc40b",
+    "evolved": {
+      "text": "Fanfare: Select another allied follower on the field and give it Barrier.",
+      "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Select another allied follower on the field and give it <b><color=Keyword>Barrier</color></b>.",
+      "flavourText": "\"Hiya, Leaf Man here! I'm all dolled up for the winter festivities! Check out my eyeshad-<i>snow!</i> Looks great, right?\"\n\"You look fabulous! This is what natural beauty is all about!\"",
+      "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/244c2d72ecfb486f9635385699226f67.png",
+      "imageHash": "244c2d72ecfb486f9635385699226f67",
+      "bannerImageHash": "b127e75ef8774a588229e8331de70299"
+    },
+    "styles": [],
+    "questions": [],
+    "newlyAdded": true,
+    "modifiedInLatestUpdate": false
+  },
+  {
+    "id": 11113110,
+    "baseCardId": 11113110,
+    "name": "Lily, Niveous Nostalgia",
+    "class": "Forestcraft",
+    "setId": 10011,
+    "set": "Winterfest Wonders",
+    "type": "Follower",
+    "rarity": "Gold",
+    "cost": 3,
+    "attack": 1,
+    "defense": 3,
+    "traits": [],
+    "keywords": [
+      "Evolve",
+      "Fanfare",
+      "Frosty Snowman",
+      "Rush",
+      "Snow Knight",
+      "Wild Snowman"
+    ],
+    "text": "Fanfare: Summon a Frosty Snowman.\n\nWhenever an allied Snowman follower enters the field, give it +1/+0 and Rush.\n\nEvolve: Add a Wild Snowman and Snow Knight to your hand.",
+    "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Summon a <b><i><color=Keyword>Frosty Snowman</color></i></b>.\n<hr>Whenever an allied Snowman follower enters the field, give it +1/+0 and <b><color=Keyword>Rush</color></b>.\n<hr><ev><b><color=Keyword>Evolve</color></b>: Add a <b><i><color=Keyword>Wild Snowman</color></i></b> and <b><i><color=Keyword>Snow Knight</color></i></b> to your hand.</ev>",
+    "flavourText": "Perhaps most importantly, one's decorations should also bring joy to children, for the wonder that stirs their young hearts fuels more wonder.\n\"By caring for both this and the next generation, the beauty of the forest lives on!\"\n—<i>Piercye's Winter Party Decorating</i>, Part 5",
+    "rotation": true,
+    "token": false,
+    "maxCopies": 3,
+    "relatedCards": [
+      90001120,
+      90001140,
+      90001130
+    ],
+    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/9a8497d0d79a4bafaf6495f50c1fcd8c.png",
+    "imageHash": "9a8497d0d79a4bafaf6495f50c1fcd8c",
+    "bannerImageHash": "d4499292dc1e4d209323db1547829537",
+    "evolved": {
+      "text": "Fanfare: Summon a Frosty Snowman.\n\nWhenever an allied Snowman follower enters the field, give it +1/+0 and Rush.\n\nEvolve: Add a Wild Snowman and Snow Knight to your hand.",
+      "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Summon a <b><i><color=Keyword>Frosty Snowman</color></i></b>.\n<hr>Whenever an allied Snowman follower enters the field, give it +1/+0 and <b><color=Keyword>Rush</color></b>.\n<hr><ev><b><color=Keyword>Evolve</color></b>: Add a <b><i><color=Keyword>Wild Snowman</color></i></b> and <b><i><color=Keyword>Snow Knight</color></i></b> to your hand.</ev>",
+      "flavourText": "\"Just as you'd expect from the Crystalians—those gems look perfect on you!\"\n\"Sooo beautiful and pretty! Amazing! Thank you, Piercye! I'll never, ever forget this festival!\"\nAn excited squeak was all Piercye could make in response before she hyperventilated and fainted from joy.",
+      "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/652416759c964137a6492f30f79c0550.png",
+      "imageHash": "652416759c964137a6492f30f79c0550",
+      "bannerImageHash": "7c4c79d9a661477fa68963d127ff3c93"
+    },
+    "styles": [],
+    "questions": [],
+    "newlyAdded": true,
+    "modifiedInLatestUpdate": false
+  },
+  {
     "id": 90014110,
     "baseCardId": 90014110,
     "name": "Eve, Blade of Crystalia",
@@ -2547,7 +2752,7 @@
     "text": "Deal 1 damage to all enemies. Combo (3) - Deal 2 damage instead.",
     "rawSkillText": "Deal 1 damage to all enemies. <b><color=Keyword>Combo</color> (3)</b> - Deal 2 damage instead.",
     "flavourText": "In love, heart and body are like the sky and ground. The heart drifts away, though you keep the body around.\n—<i>Games with Swarmpetal</i>, No. 12: Lessons from the Hanged Man",
-    "rotation": true,
+    "rotation": false,
     "token": false,
     "maxCopies": 3,
     "relatedCards": [],
@@ -2558,7 +2763,7 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 10513310,
@@ -2579,7 +2784,7 @@
     "text": "Draw X cards. X is your Combo.",
     "rawSkillText": "Draw X cards. X is your <b><color=Keyword>Combo</color></b>.",
     "flavourText": "Hehe. How shall I bind you to me? Oh, don't be afraid. I prefer honey to webs. We'll play games day in and day out... until you can't love anything but me!",
-    "rotation": true,
+    "rotation": false,
     "token": false,
     "maxCopies": 3,
     "relatedCards": [],
@@ -2596,7 +2801,7 @@
     ],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 10613310,
@@ -2703,6 +2908,36 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
+    "modifiedInLatestUpdate": false
+  },
+  {
+    "id": 11112310,
+    "baseCardId": 11112310,
+    "name": "Nomadic Lessons",
+    "class": "Forestcraft",
+    "setId": 10011,
+    "set": "Winterfest Wonders",
+    "type": "Spell",
+    "rarity": "Silver",
+    "cost": 3,
+    "attack": 0,
+    "defense": 0,
+    "traits": [],
+    "keywords": [],
+    "text": "Select an enemy follower on the field and deal it 4 damage. Draw a spell.",
+    "rawSkillText": "Select an enemy follower on the field and deal it 4 damage. Draw a spell.",
+    "flavourText": "Now, now, no need to get upset. Even I, your archery instructor, couldn't tell a bow from an arrow once upon a time. Oh? Is that so hard to believe? You can master <i>anything</i> if you just practice for a century or two.",
+    "rotation": true,
+    "token": false,
+    "maxCopies": 3,
+    "relatedCards": [],
+    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/774b5fd0d2aa44afb12173c79a3129f0.png",
+    "imageHash": "774b5fd0d2aa44afb12173c79a3129f0",
+    "bannerImageHash": "f50dd041a1854b00ad31e82181da5325",
+    "evolved": null,
+    "styles": [],
+    "questions": [],
+    "newlyAdded": true,
     "modifiedInLatestUpdate": false
   },
   {
@@ -3335,6 +3570,56 @@
     "modifiedInLatestUpdate": false
   },
   {
+    "id": 11114110,
+    "baseCardId": 11114110,
+    "name": "Rayne, Illuminated Smith",
+    "class": "Forestcraft",
+    "setId": 10011,
+    "set": "Winterfest Wonders",
+    "type": "Follower",
+    "rarity": "Legendary",
+    "cost": 4,
+    "attack": 2,
+    "defense": 2,
+    "traits": [],
+    "keywords": [
+      "Evolve",
+      "Fanfare",
+      "Frosty Snowman",
+      "Super-Evolve"
+    ],
+    "text": "Fanfare: Summon a Frosty Snowman and evolve it.\n\nEvolve: Gain Crest: Rayne, Illuminated Smith.\nSuper-Evolve: Advance the count of your Crest: Rayne, Illuminated Smith by 2.",
+    "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Summon a <b><i><color=Keyword>Frosty Snowman</color></i></b> and evolve it.\n<hr><ev><b><color=Keyword>Evolve</color></b>: Gain <b><i>Crest: Rayne, Illuminated Smith</i></b>.</ev>\n<sev><b><color=Keyword>Super-Evolve</color></b>: Advance the count of your <b><i>Crest: Rayne, Illuminated Smith</i></b> by 2.</sev>",
+    "flavourText": "N-no way! I can't do that! Ask someone else! I mean, I'm a blacksmith, sure, but I'm extremely by-the-book. Decorations for a lively event where everyone's looking to have fun is way out of my wheelhouse! Best I can do is a sacred blade that can cut down both gods and demons alike.",
+    "rotation": true,
+    "token": false,
+    "maxCopies": 3,
+    "relatedCards": [
+      90001120
+    ],
+    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/e84865cdc99a4720b14a05662d6aa529.png",
+    "imageHash": "e84865cdc99a4720b14a05662d6aa529",
+    "bannerImageHash": "42ae5a6b35864790b40cae83e622edef",
+    "evolved": {
+      "text": "Fanfare: Summon a Frosty Snowman and evolve it.\n\nEvolve: Gain Crest: Rayne, Illuminated Smith.\nSuper-Evolve: Advance the count of your Crest: Rayne, Illuminated Smith by 2.",
+      "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Summon a <b><i><color=Keyword>Frosty Snowman</color></i></b> and evolve it.\n<hr><ev><b><color=Keyword>Evolve</color></b>: Gain <b><i>Crest: Rayne, Illuminated Smith</i></b>.</ev>\n<sev><b><color=Keyword>Super-Evolve</color></b>: Advance the count of your <b><i>Crest: Rayne, Illuminated Smith</i></b> by 2.</sev>",
+      "flavourText": "She wasn't the best at socializing. Festivals and the like were for other people. But still... the thoughts that she'd be doing her craft a disservice or letting everyone down spurred on her hammer.\n\"Let's go, reindeer! Only 30 minutes left until the deadline!\"",
+      "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/1fe118e3d6b848b4b873f06af6b8d24d.png",
+      "imageHash": "1fe118e3d6b848b4b873f06af6b8d24d",
+      "bannerImageHash": "a722302fa1244bfc879f98f6524f614e"
+    },
+    "styles": [
+      {
+        "name": "Rayne, Festive Merrymaker",
+        "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/910ff858ddf54b77a53f9b208d116104.png",
+        "evolvedImage": "https://shadowverse-wb.com/uploads/card_image/eng/card/464f1133c8e24faea536d54c2068e24e.png"
+      }
+    ],
+    "questions": [],
+    "newlyAdded": true,
+    "modifiedInLatestUpdate": false
+  },
+  {
     "id": 10812310,
     "baseCardId": 10812310,
     "name": "Peaceful Solitude",
@@ -3582,7 +3867,7 @@
     "text": "Fanfare: Summon a Fairy.\n\nWhenever an allied Pixie follower enters the field, deal 1 damage to the enemy leader.\n\nEvolve: Replicate the effects of this card's Fanfare ability.",
     "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Summon a <b><i><color=Keyword>Fairy</color></i></b>.\n<hr>Whenever an allied Pixie follower enters the field, deal 1 damage to the enemy leader.\n<hr><ev><b><color=Keyword>Evolve</color></b>: Replicate the effects of this card's <b><color=Keyword>Fanfare</color></b> ability.</ev>",
     "flavourText": "Mortals are cruel. Crueler than the most venomous spider. I loved your kind... I would've loved them forever. But what do they do? Grow bored. Throw away and forget.\n—<i>Games with Swarmpetal</i>, No. 2",
-    "rotation": true,
+    "rotation": false,
     "token": false,
     "maxCopies": 3,
     "relatedCards": [
@@ -3602,7 +3887,7 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 10512120,
@@ -3625,7 +3910,7 @@
     "text": "Rush\nBane\nDrain",
     "rawSkillText": "<b><color=Keyword>Rush</color></b>\n<b><color=Keyword>Bane</color></b>\n<b><color=Keyword>Drain</color></b>",
     "flavourText": "The Flower Kami play to connect. Games bring people closer together. No matter how reality tears us apart, at the card table, we're all friends...\n—<i>Games with Swarmpetal</i>, No. 4",
-    "rotation": true,
+    "rotation": false,
     "token": false,
     "maxCopies": 3,
     "relatedCards": [],
@@ -3643,7 +3928,7 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 10513110,
@@ -3668,7 +3953,7 @@
     "text": "Fanfare: Summon 3 copies of Fairy.\n\nEvolve: Replicate the effects of this card's Fanfare ability.\nSuper-Evolve: Give all allied Pixie followers on the field Bane.",
     "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Summon 3 copies of <b><i><color=Keyword>Fairy</color></i></b>.\n<hr><ev><b><color=Keyword>Evolve</color></b>: Replicate the effects of this card's <b><color=Keyword>Fanfare</color></b> ability.</ev>\n<sev><b><color=Keyword>Super-Evolve</color></b>: Give all allied Pixie followers on the field <b><color=Keyword>Bane</color></b>.</sev>",
     "flavourText": "They're mine, they're mine, they're mine! Once a mortal has joined my swarm, they're mine and mine alone!\n—<i>Games with Swarmpetal</i>, No. 13",
-    "rotation": true,
+    "rotation": false,
     "token": false,
     "maxCopies": 3,
     "relatedCards": [
@@ -3694,7 +3979,7 @@
     ],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 10613110,
@@ -3777,6 +4062,56 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
+    "modifiedInLatestUpdate": false
+  },
+  {
+    "id": 11114120,
+    "baseCardId": 11114120,
+    "name": "Piercye, Queen of Beauty",
+    "class": "Forestcraft",
+    "setId": 10011,
+    "set": "Winterfest Wonders",
+    "type": "Follower",
+    "rarity": "Legendary",
+    "cost": 5,
+    "attack": 2,
+    "defense": 2,
+    "traits": [],
+    "keywords": [
+      "Fanfare"
+    ],
+    "text": "Fanfare: Draw 2 cards. Recover 2 play points.\n\nWhenever you play another card, deal 2 damage to a random enemy follower.",
+    "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Draw 2 cards. Recover 2 play points.\n<hr>Whenever you play another card, deal 2 damage to a random enemy follower.",
+    "flavourText": "Th-thank you so much for having me! I will do my best to offer any help I can as your beauty advisor. I promise to—sorry, but the decorations there should be hung the other way round. A beautiful event relies on an intricate melding of the right weather, flow through its venue, and...",
+    "rotation": true,
+    "token": false,
+    "maxCopies": 3,
+    "relatedCards": [],
+    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/3b7b76d3bee94de8b26f75a6dfdc1e31.png",
+    "imageHash": "3b7b76d3bee94de8b26f75a6dfdc1e31",
+    "bannerImageHash": "976a0dc14421493abcb55ea1a7254ac5",
+    "evolved": {
+      "text": "Fanfare: Draw 2 cards. Recover 2 play points.\n\nWhenever you play another card, deal 2 damage to a random enemy follower.",
+      "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Draw 2 cards. Recover 2 play points.\n<hr>Whenever you play another card, deal 2 damage to a random enemy follower.",
+      "flavourText": "Beauty is subjective, and I'm really just an enthusiast. So it was v-very... nerve-racking—and a little intimidating—to advise on the aesthetics of this event. But I'm so glad my work brought smiles to everyone's faces. It's lovely to realize that I can also <i>create</i> beautiful things!",
+      "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/3b6ceb88f7aa432087986e3aeaabc54b.png",
+      "imageHash": "3b6ceb88f7aa432087986e3aeaabc54b",
+      "bannerImageHash": "671e2960103a451384977941bf761976"
+    },
+    "styles": [
+      {
+        "name": "Piercye, Queen of Decoration",
+        "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/ce19476b0e6f46fe88c6acdee3860a64.png",
+        "evolvedImage": "https://shadowverse-wb.com/uploads/card_image/eng/card/47d8743d5b024669833c9d6edceab009.png"
+      },
+      {
+        "name": "Piercye, Queen of Decoration",
+        "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/f99ebf2c3c3c41cca7e98966e44f5631.png",
+        "evolvedImage": "https://shadowverse-wb.com/uploads/card_image/eng/card/f545717a4b92462d9e683783737a9ec7.png"
+      }
+    ],
+    "questions": [],
+    "newlyAdded": true,
     "modifiedInLatestUpdate": false
   },
   {
@@ -4586,6 +4921,36 @@
     "modifiedInLatestUpdate": false
   },
   {
+    "id": 11111310,
+    "baseCardId": 11111310,
+    "name": "Path of Scales",
+    "class": "Forestcraft",
+    "setId": 10011,
+    "set": "Winterfest Wonders",
+    "type": "Spell",
+    "rarity": "Bronze",
+    "cost": 7,
+    "attack": 0,
+    "defense": 0,
+    "traits": [],
+    "keywords": [],
+    "text": "Gain Crest: Path of Scales.",
+    "rawSkillText": "Gain <b><i>Crest: Path of Scales</i></b>.",
+    "flavourText": "A silhouette. An appellation. A flutter by. All filled with beauty and grace, yet each calls for sacrifice. Is such a call irony, or the secret to enthrall prey?",
+    "rotation": true,
+    "token": false,
+    "maxCopies": 3,
+    "relatedCards": [],
+    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/6950a66d484347d7afe14850c207c6a4.png",
+    "imageHash": "6950a66d484347d7afe14850c207c6a4",
+    "bannerImageHash": "f3dbcc1ab8114184b6d176d44f9f1604",
+    "evolved": null,
+    "styles": [],
+    "questions": [],
+    "newlyAdded": true,
+    "modifiedInLatestUpdate": false
+  },
+  {
     "id": 10111130,
     "baseCardId": 10111130,
     "name": "Deepwood Fairy Beast",
@@ -4985,6 +5350,46 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
+    "modifiedInLatestUpdate": false
+  },
+  {
+    "id": 11111120,
+    "baseCardId": 11111120,
+    "name": "Sparkling Treant",
+    "class": "Forestcraft",
+    "setId": 10011,
+    "set": "Winterfest Wonders",
+    "type": "Follower",
+    "rarity": "Bronze",
+    "cost": 9,
+    "attack": 9,
+    "defense": 12,
+    "traits": [],
+    "keywords": [
+      "Last Words",
+      "Rush"
+    ],
+    "text": "Rush\nLast Words: Deal 6 damage to the enemy leader.",
+    "rawSkillText": "<b><color=Keyword>Rush</color></b>\n<b><color=Keyword>Last Words</color></b>: Deal 6 damage to the enemy leader.",
+    "flavourText": "Both the origin and pinnacle of beauty have long since lain in nature. Raised in a world of glittering ice and snow, the Queen of Frost has a keener eye for it than most.\n\"What can I say? I just love beautiful things, hehe...\"\n—<i>Piercye's Winter Party Decorating</i>, Part 2",
+    "rotation": true,
+    "token": false,
+    "maxCopies": 3,
+    "relatedCards": [],
+    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/2785ddee243d43949e6ff549d8ca8e25.png",
+    "imageHash": "2785ddee243d43949e6ff549d8ca8e25",
+    "bannerImageHash": "78610864435c4565947004025cfe7d13",
+    "evolved": {
+      "text": "Rush\nLast Words: Deal 6 damage to the enemy leader.",
+      "rawSkillText": "<b><color=Keyword>Rush</color></b>\n<b><color=Keyword>Last Words</color></b>: Deal 6 damage to the enemy leader.",
+      "flavourText": "\"Hey, pretty queen lady! Check out these baubles! How do I look?!\"\n\"Oh my! How lovely. But if I may, beauty is a delicate thing. Acting too assertive can spoil its effect.\"\n\"Ack! S-s-sorry! I didn't mean to scare anybody, I was just excited is all!\"",
+      "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/0237695194a34c74b7ce91105ab350a6.png",
+      "imageHash": "0237695194a34c74b7ce91105ab350a6",
+      "bannerImageHash": "308305888f344a38b4ec972ac3bfba12"
+    },
+    "styles": [],
+    "questions": [],
+    "newlyAdded": true,
     "modifiedInLatestUpdate": false
   }
 ]

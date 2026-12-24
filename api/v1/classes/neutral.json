@@ -57,7 +57,7 @@
     "text": "Fanfare: If there's another 1-base-cost card on the field, give this follower +1/+1.",
     "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: If there's another 1-base-cost card on the field, give this follower +1/+1.",
     "flavourText": "January dons a skirt of pines, February veils itself in ume blooms, and March blushes in sakura fair. April threads wisteria through its hair. May's eyes shine with iris light; June's lips are peony bright. Yet six months of growth anew could not add up to the garden of you.",
-    "rotation": true,
+    "rotation": false,
     "token": false,
     "maxCopies": 3,
     "relatedCards": [],
@@ -75,7 +75,7 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 90001110,
@@ -115,6 +115,86 @@
     "modifiedInLatestUpdate": false
   },
   {
+    "id": 90001120,
+    "baseCardId": 90001120,
+    "name": "Frosty Snowman",
+    "class": "Neutral",
+    "setId": 90000,
+    "set": "90000",
+    "type": "Follower",
+    "rarity": "Bronze",
+    "cost": 1,
+    "attack": 1,
+    "defense": 1,
+    "traits": [
+      "Snowman"
+    ],
+    "keywords": [],
+    "text": "",
+    "rawSkillText": "",
+    "flavourText": "The scarf placed around his neck isn't for keeping warm. He keeps it there to remember those days when he was a jolly, happy soul.",
+    "rotation": false,
+    "token": true,
+    "maxCopies": 3,
+    "relatedCards": [],
+    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/ad42319cef104734ab414a403d68d4a6.png",
+    "imageHash": "ad42319cef104734ab414a403d68d4a6",
+    "bannerImageHash": "b2803878faaf49ba8a87b510b656bd39",
+    "evolved": {
+      "text": "",
+      "rawSkillText": "",
+      "flavourText": "Fashion is the least of his worries when this snowman bundles up. Rather, his outfits are to show he's strong enough to not melt under the pressure.",
+      "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/c34f7683597e48bba3c639dfc0253165.png",
+      "imageHash": "c34f7683597e48bba3c639dfc0253165",
+      "bannerImageHash": "4a4bd5719d0a4d59b0da7a7fa39a6f34"
+    },
+    "styles": [],
+    "questions": [],
+    "newlyAdded": true,
+    "modifiedInLatestUpdate": false
+  },
+  {
+    "id": 90001130,
+    "baseCardId": 90001130,
+    "name": "Snow Knight",
+    "class": "Neutral",
+    "setId": 90000,
+    "set": "90000",
+    "type": "Follower",
+    "rarity": "Bronze",
+    "cost": 1,
+    "attack": 1,
+    "defense": 3,
+    "traits": [
+      "Snowman"
+    ],
+    "keywords": [
+      "Ward"
+    ],
+    "text": "Ward",
+    "rawSkillText": "<b><color=Keyword>Ward</color></b>",
+    "flavourText": "Agh, it's freezing! Why did that savage go wild like that? I can't believe a brute like that is part of the royal guard. I won't accept—Brrrr!",
+    "rotation": false,
+    "token": true,
+    "maxCopies": 3,
+    "relatedCards": [],
+    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/eeab6d419bf04b88a1fc5c1c7bae5d73.png",
+    "imageHash": "eeab6d419bf04b88a1fc5c1c7bae5d73",
+    "bannerImageHash": "0fa077775d5b44ce9b3adf53da96f5d2",
+    "evolved": {
+      "text": "Ward",
+      "rawSkillText": "<b><color=Keyword>Ward</color></b>",
+      "flavourText": "The snowmen serving the king are loyal to a fault, but their personalities express it in vastly different ways. Today, the wild one accidentally tore up the king's pajamas, so the royal guard have been sent on a happy, blizzardy marathon.",
+      "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/220e994516894e3abe634f9faa553e7b.png",
+      "imageHash": "220e994516894e3abe634f9faa553e7b",
+      "bannerImageHash": "d95e5ee5f45849bc9c8de6d5b94ac973"
+    },
+    "styles": [],
+    "questions": [],
+    "newlyAdded": true,
+    "modifiedInLatestUpdate": false
+  },
+  {
     "id": 90004120,
     "baseCardId": 90004120,
     "name": "Servant of Cocytus",
@@ -149,6 +229,71 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
+    "modifiedInLatestUpdate": false
+  },
+  {
+    "id": 11101310,
+    "baseCardId": 11101310,
+    "name": "Escort Mission",
+    "class": "Neutral",
+    "setId": 10011,
+    "set": "Winterfest Wonders",
+    "type": "Spell",
+    "rarity": "Bronze",
+    "cost": 1,
+    "attack": 0,
+    "defense": 0,
+    "traits": [],
+    "keywords": [],
+    "text": "Select a follower in your hand and give it +0/+2.",
+    "rawSkillText": "Select a follower in your hand and give it +0/+2.",
+    "flavourText": "Technically, we should protect both the merchant and his wares. Ideally, we'll just protect the wares.",
+    "rotation": true,
+    "token": false,
+    "maxCopies": 3,
+    "relatedCards": [],
+    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/983a07b392df495996cb81d1e09fe810.png",
+    "imageHash": "983a07b392df495996cb81d1e09fe810",
+    "bannerImageHash": "9aa864bc52c94cc9a3609cce776a8760",
+    "evolved": null,
+    "styles": [],
+    "questions": [
+      {
+        "question": "If I play a No Life, Dichotomous Detective with attack equal to its defense, what will its Fanfare ability do?",
+        "answer": "It will summon an exact copy but nothing else."
+      }
+    ],
+    "newlyAdded": true,
+    "modifiedInLatestUpdate": false
+  },
+  {
+    "id": 11102310,
+    "baseCardId": 11102310,
+    "name": "Cupid Strike",
+    "class": "Neutral",
+    "setId": 10011,
+    "set": "Winterfest Wonders",
+    "type": "Spell",
+    "rarity": "Silver",
+    "cost": 1,
+    "attack": 0,
+    "defense": 0,
+    "traits": [],
+    "keywords": [],
+    "text": "Select an enemy follower on the field or the enemy leader and deal it 1 damage.",
+    "rawSkillText": "Select an enemy follower on the field or the enemy leader and deal it 1 damage.",
+    "flavourText": "AAAGH, JUST FALL IN LOVE ALREADY!\n—Cupid, after exhausting all his tricks",
+    "rotation": true,
+    "token": false,
+    "maxCopies": 3,
+    "relatedCards": [],
+    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/dca3a9284d1a4ff79afed7e4d3b8b97f.png",
+    "imageHash": "dca3a9284d1a4ff79afed7e4d3b8b97f",
+    "bannerImageHash": "1739c1cc330e44cf9af8b159f57e0c45",
+    "evolved": null,
+    "styles": [],
+    "questions": [],
+    "newlyAdded": true,
     "modifiedInLatestUpdate": false
   },
   {
@@ -201,7 +346,7 @@
     "text": "Countdown (5)\nWhenever you play another card, if there's a card on the field other than it with the same base cost, advance this amulet's count by 1.\nLast Words: Draw 2 cards.",
     "rawSkillText": "<b><color=Keyword>Countdown</color> (5)</b>\nWhenever you play another card, if there's a card on the field other than it with the same base cost, advance this amulet's count by 1.\n<b><color=Keyword>Last Words</color></b>: Draw 2 cards.",
     "flavourText": "The lost Flower Kami spirit their most beloved mortals away, trapping them in a world of games. Players must win back their freedom—or sink with the Kami into a fading dream.",
-    "rotation": true,
+    "rotation": false,
     "token": false,
     "maxCopies": 3,
     "relatedCards": [],
@@ -223,7 +368,7 @@
       }
     ],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 10703210,
@@ -941,6 +1086,47 @@
     "modifiedInLatestUpdate": false
   },
   {
+    "id": 90001140,
+    "baseCardId": 90001140,
+    "name": "Wild Snowman",
+    "class": "Neutral",
+    "setId": 90000,
+    "set": "90000",
+    "type": "Follower",
+    "rarity": "Bronze",
+    "cost": 2,
+    "attack": 2,
+    "defense": 1,
+    "traits": [
+      "Snowman"
+    ],
+    "keywords": [
+      "Storm"
+    ],
+    "text": "Storm",
+    "rawSkillText": "<b><color=Keyword>Storm</color></b>",
+    "flavourText": "Whoa, it's cold! Tch, some knight that snowman is! Just because you're hardheaded doesn't mean you can block arrows for the king with it! Brrr!",
+    "rotation": false,
+    "token": true,
+    "maxCopies": 3,
+    "relatedCards": [],
+    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/4a477abafb0a42158b1f9be3a9604868.png",
+    "imageHash": "4a477abafb0a42158b1f9be3a9604868",
+    "bannerImageHash": "3a967ac41d7a48828e5945d9cbd5d977",
+    "evolved": {
+      "text": "Storm",
+      "rawSkillText": "<b><color=Keyword>Storm</color></b>",
+      "flavourText": "The snowmen serving the king are loyal to a fault, but their personalities express it in vastly different ways. Today, the knight accidentally criticized the king's swordsmanship, so the royal guard have been sent on a thrilling, freezing climb.",
+      "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/6369aa4fd54a4dada93c65f1638f132d.png",
+      "imageHash": "6369aa4fd54a4dada93c65f1638f132d",
+      "bannerImageHash": "0314bb1a5d214ad49f686c7de2e79e48"
+    },
+    "styles": [],
+    "questions": [],
+    "newlyAdded": true,
+    "modifiedInLatestUpdate": false
+  },
+  {
     "id": 10201310,
     "baseCardId": 10201310,
     "name": "Dark Side",
@@ -1042,6 +1228,41 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
+    "modifiedInLatestUpdate": false
+  },
+  {
+    "id": 11103310,
+    "baseCardId": 11103310,
+    "name": "Stealthy Snack Break",
+    "class": "Neutral",
+    "setId": 10011,
+    "set": "Winterfest Wonders",
+    "type": "Spell",
+    "rarity": "Gold",
+    "cost": 2,
+    "attack": 0,
+    "defense": 0,
+    "traits": [],
+    "keywords": [
+      "Frosty Snowman",
+      "Mode"
+    ],
+    "text": "Select a Mode to activate.\n1. Summon 2 copies of Frosty Snowman.\n2. Gain Crest: Stealthy Snack Break.",
+    "rawSkillText": "Select a <b><color=Keyword>Mode</color></b> to activate.\n<ridx=0>1. Summon 2 copies of <b><i><color=Keyword>Frosty Snowman</color></i></b>.</ridx>\n<ridx=1>2. Gain <b><i>Crest: Stealthy Snack Break</i></b>.</ridx>",
+    "flavourText": "Alice was moved by everyone's efforts, and sought to encourage them all with something fun. And with the festive season drawing near—\n\"It's the perfect opportunity for a party!\"\n—<i>Alice's Adventure</i>, Part 4",
+    "rotation": true,
+    "token": false,
+    "maxCopies": 3,
+    "relatedCards": [
+      90001120
+    ],
+    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/f58575bae0a24840903c6606d859e920.png",
+    "imageHash": "f58575bae0a24840903c6606d859e920",
+    "bannerImageHash": "52c9ed25d12c4636b62084cdd01dd559",
+    "evolved": null,
+    "styles": [],
+    "questions": [],
+    "newlyAdded": true,
     "modifiedInLatestUpdate": false
   },
   {
@@ -1544,6 +1765,141 @@
     "modifiedInLatestUpdate": false
   },
   {
+    "id": 11101110,
+    "baseCardId": 11101110,
+    "name": "Delivery Goblin Mage",
+    "class": "Neutral",
+    "setId": 10011,
+    "set": "Winterfest Wonders",
+    "type": "Follower",
+    "rarity": "Bronze",
+    "cost": 3,
+    "attack": 2,
+    "defense": 2,
+    "traits": [],
+    "keywords": [
+      "Last Words"
+    ],
+    "text": "Last Words: Draw a 2-cost follower.",
+    "rawSkillText": "<b><color=Keyword>Last Words</color></b>: Draw a 2-cost follower.",
+    "flavourText": "On one of her various wanderings, Alice found herself in a strange new world—a park with a large tree, a fountain, and a crowd of people who seem to be focused on something.\n\"Is there an event happening? It seems like a lot of fun!\"\n—<i>Alice's Adventure</i>, Part 1",
+    "rotation": true,
+    "token": false,
+    "maxCopies": 3,
+    "relatedCards": [],
+    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/df648842bba94f3990f795f64e516833.png",
+    "imageHash": "df648842bba94f3990f795f64e516833",
+    "bannerImageHash": "f3dfc072859246e7a188509d9954c4c7",
+    "evolved": {
+      "text": "Last Words: Draw a 2-cost follower.",
+      "rawSkillText": "<b><color=Keyword>Last Words</color></b>: Draw a 2-cost follower.",
+      "flavourText": "<i>Looking for sparklies with packages on my back! Got a present for Feena waiting in my sack!</i>\nWoooah, the town is so sparkly today... Wait, where am I?\n—Goblin Mage, lost in thought and in town",
+      "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/e3e62a1ec4524009bf97d7d6bbc4dd23.png",
+      "imageHash": "e3e62a1ec4524009bf97d7d6bbc4dd23",
+      "bannerImageHash": "7d7610a8a48f46c3a56607c6974c76c6"
+    },
+    "styles": [],
+    "questions": [],
+    "newlyAdded": true,
+    "modifiedInLatestUpdate": false
+  },
+  {
+    "id": 11103110,
+    "baseCardId": 11103110,
+    "name": "Feena, Super Cute Santa",
+    "class": "Neutral",
+    "setId": 10011,
+    "set": "Winterfest Wonders",
+    "type": "Follower",
+    "rarity": "Gold",
+    "cost": 3,
+    "attack": 2,
+    "defense": 2,
+    "traits": [],
+    "keywords": [
+      "Delivery Goblin Mage",
+      "Enhance",
+      "Evolve",
+      "Fanfare"
+    ],
+    "text": "Fanfare: Select an enemy follower on the field and deal it 3 damage.\nEnhance (5): Summon a Delivery Goblin Mage.\n\nEvolve: Replicate the effects of this card's Fanfare ability.",
+    "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Select an enemy follower on the field and deal it 3 damage.\n<b><color=Keyword>Enhance</color> (5)</b>: Summon a <b><i><color=Keyword>Delivery Goblin Mage</color></i></b>.\n<hr><ev><b><color=Keyword>Evolve</color></b>: Replicate the effects of this card's <b><color=Keyword>Fanfare</color></b> ability.</ev>",
+    "flavourText": "Marveling at how organized the park is, Alice came across a certain girl who seemed to handle everything—from solving issues, to hosting events, and even preparing gifts.\n\"Being a mentor seems tough. It's remarkable that she makes it look so easy!\"\n—<i>Alice's Adventure</i>, Part 3",
+    "rotation": true,
+    "token": false,
+    "maxCopies": 3,
+    "relatedCards": [
+      11101110
+    ],
+    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/33a5a37fe6e746f38932264a1de111ab.png",
+    "imageHash": "33a5a37fe6e746f38932264a1de111ab",
+    "bannerImageHash": "73813ae7ba8b490db01e068e35a34c90",
+    "evolved": {
+      "text": "Fanfare: Select an enemy follower on the field and deal it 3 damage.\nEnhance (5): Summon a Delivery Goblin Mage.\n\nEvolve: Replicate the effects of this card's Fanfare ability.",
+      "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Select an enemy follower on the field and deal it 3 damage.\n<b><color=Keyword>Enhance</color> (5)</b>: Summon a <b><i><color=Keyword>Delivery Goblin Mage</color></i></b>.\n<hr><ev><b><color=Keyword>Evolve</color></b>: Replicate the effects of this card's <b><color=Keyword>Fanfare</color></b> ability.</ev>",
+      "flavourText": "Leave it all to me, Feena, the greatest Santa ever! There's no way this party won't be great when I'm involved! No matter how remote the destination is, I'll be there in a flash! Plus, Goblin Mage gets to pick up a bunch of her favorite sparkly stuff on the way!",
+      "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/e4e1fe4f433a442695af48c88844a5b6.png",
+      "imageHash": "e4e1fe4f433a442695af48c88844a5b6",
+      "bannerImageHash": "4adb7981ee6442868c50c319235fd4ba"
+    },
+    "styles": [
+      {
+        "name": "",
+        "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/61ee84579d784c11bf6c338df11cffaa.png",
+        "evolvedImage": "https://shadowverse-wb.com/uploads/card_image/eng/card/597e1d1a1ba84e39a67f51f004dfbd01.png"
+      }
+    ],
+    "questions": [
+      {
+        "question": "If I play a Feena, Super Cute Santa with Enhance (5) and evolve it, will its Evolve ability replicate the effects of its Enhance (5) ability as well?",
+        "answer": "No, it won't."
+      }
+    ],
+    "newlyAdded": true,
+    "modifiedInLatestUpdate": false
+  },
+  {
+    "id": 11104120,
+    "baseCardId": 11104120,
+    "name": "Gabriel, Charitable Angel",
+    "class": "Neutral",
+    "setId": 10011,
+    "set": "Winterfest Wonders",
+    "type": "Follower",
+    "rarity": "Legendary",
+    "cost": 3,
+    "attack": 3,
+    "defense": 3,
+    "traits": [],
+    "keywords": [
+      "Barrier",
+      "Rush",
+      "Ward"
+    ],
+    "text": "Whenever you play another follower, activate an ability that hasn't been activated yet in sequence from the following.\n1. Give it Rush.\n2. Give it Ward and Barrier.\n3. Give it +3/+3.",
+    "rawSkillText": "Whenever you play another follower, activate an ability that hasn't been activated yet in sequence from the following.\n<ridx=0>1. Give it <b><color=Keyword>Rush</color></b>.</ridx>\n<ridx=1>2. Give it <b><color=Keyword>Ward</color></b> and <b><color=Keyword>Barrier</color></b>.</ridx>\n<ridx=2>3. Give it +3/+3.</ridx>",
+    "flavourText": "There was just one goal for the party: It must be fun for everyone, whether they're wanderers that work hard every day, or the mentor that guides them with a kind smile.\n\"If we are to liven things up, the more participants the merrier, right?\"\n—<i>Alice's Adventure</i>, Part 5",
+    "rotation": true,
+    "token": false,
+    "maxCopies": 3,
+    "relatedCards": [],
+    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/b5a69d6852214b1491b4ba3544207bba.png",
+    "imageHash": "b5a69d6852214b1491b4ba3544207bba",
+    "bannerImageHash": "7ecbbd0ff352402e8e46fa922c9e1fe9",
+    "evolved": {
+      "text": "Whenever you play another follower, activate an ability that hasn't been activated yet in sequence from the following.\n1. Give it Rush.\n2. Give it Ward and Barrier.\n3. Give it +3/+3.",
+      "rawSkillText": "Whenever you play another follower, activate an ability that hasn't been activated yet in sequence from the following.\n<ridx=0>1. Give it <b><color=Keyword>Rush</color></b>.</ridx>\n<ridx=1>2. Give it <b><color=Keyword>Ward</color></b> and <b><color=Keyword>Barrier</color></b>.</ridx>\n<ridx=2>3. Give it +3/+3.</ridx>",
+      "flavourText": "An archangel of purest white watches over the festivities. Carrying a wreath and holding aloft a candlestick, she bestows a compassionate smile upon all as the trumpet of blessing resounds for the people busily preparing. \"Let us celebrate, above all, that gentle heart that cares for one's neighbor...\"",
+      "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/72e2ba086af14954abbc94f98d484877.png",
+      "imageHash": "72e2ba086af14954abbc94f98d484877",
+      "bannerImageHash": "1a40a0d6545f4ac0b9be8fc59a8b4026"
+    },
+    "styles": [],
+    "questions": [],
+    "newlyAdded": true,
+    "modifiedInLatestUpdate": false
+  },
+  {
     "id": 10102310,
     "baseCardId": 10102310,
     "name": "Seraphic Tidings",
@@ -1893,7 +2249,7 @@
     "text": "Evolve: If the sum of the 3 highest base costs in your hand is higher than that of your opponent's, destroy all enemy followers.",
     "rawSkillText": "<ev><b><color=Keyword>Evolve</color></b>: If the sum of the 3 highest base costs in your hand is higher than that of your opponent's, destroy all enemy followers.</ev>",
     "flavourText": "Every time fingers touch a card, they impart it with some of their warmth—their life. A thousand thousand years among mortals transformed hanafuda cards into Flower Kami. A thousand thousand years more transformed the Flower Kami into forgotten memories.",
-    "rotation": true,
+    "rotation": false,
     "token": false,
     "maxCopies": 3,
     "relatedCards": [],
@@ -1911,7 +2267,7 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 10802110,
@@ -2141,7 +2497,7 @@
     "text": "Evolve: Select 3 cards in your hand and discard them. Add an exact copy each of the 3 leftmost cards in your hand to your hand without revealing them.",
     "rawSkillText": "<ev><b><color=Keyword>Evolve</color></b>: Select 3 cards in your hand and discard them. Add an exact copy each of the 3 leftmost cards in your hand to your hand without revealing them.</ev>",
     "flavourText": "The way is lit, but you must walk it.\n—Zelgenea, The World",
-    "rotation": true,
+    "rotation": false,
     "token": false,
     "maxCopies": 3,
     "relatedCards": [],
@@ -2159,7 +2515,7 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 10601120,
@@ -2327,6 +2683,49 @@
     "modifiedInLatestUpdate": false
   },
   {
+    "id": 11104110,
+    "baseCardId": 11104110,
+    "name": "Alice, Wonderland Festival",
+    "class": "Neutral",
+    "setId": 10011,
+    "set": "Winterfest Wonders",
+    "type": "Follower",
+    "rarity": "Legendary",
+    "cost": 5,
+    "attack": 3,
+    "defense": 4,
+    "traits": [],
+    "keywords": [
+      "Evolve",
+      "Fanfare",
+      "Frosty Snowman"
+    ],
+    "text": "Fanfare: Select an enemy follower on the field and transform it into a Frosty Snowman.\n\nEvolve: If there are at least 12 total Neutral cards in your hand and deck, gain Crest: Alice, Wonderland Festival.",
+    "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Select an enemy follower on the field and transform it into a <b><i><color=Keyword>Frosty Snowman</color></i></b>.\n<hr><ev><b><color=Keyword>Evolve</color></b>: If there are at least 12 total Neutral cards in your hand and deck, gain <b><i>Crest: Alice, Wonderland Festival</i></b>.</ev>",
+    "flavourText": "Thanks to a multitude of helpers, the party at Shadowverse Park has successfully begun! We're technically celebrating the most wonderful time of the year, but those at the top of the nice list deserve only the best, right? Hehe.",
+    "rotation": true,
+    "token": false,
+    "maxCopies": 3,
+    "relatedCards": [
+      90001120
+    ],
+    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/14cd0b81c99c4e5190254669b40e9bfe.png",
+    "imageHash": "14cd0b81c99c4e5190254669b40e9bfe",
+    "bannerImageHash": "f505c0caa3ea475f86df2bcd04d47cab",
+    "evolved": {
+      "text": "Fanfare: Select an enemy follower on the field and transform it into a Frosty Snowman.\n\nEvolve: If there are at least 12 total Neutral cards in your hand and deck, gain Crest: Alice, Wonderland Festival.",
+      "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Select an enemy follower on the field and transform it into a <b><i><color=Keyword>Frosty Snowman</color></i></b>.\n<hr><ev><b><color=Keyword>Evolve</color></b>: If there are at least 12 total Neutral cards in your hand and deck, gain <b><i>Crest: Alice, Wonderland Festival</i></b>.</ev>",
+      "flavourText": "Cake, check. Decorations, check. Cute outfits, check. Everything looks ready! Hmm, it feels like we're missing a little bit of excitement... Oh, but if we get all the participants to help out—hehe, this will surely be a party to remember!",
+      "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/42527b6dacd545479e95bfda786f4ff0.png",
+      "imageHash": "42527b6dacd545479e95bfda786f4ff0",
+      "bannerImageHash": "5f8ebe3db73440b182937dab53e90395"
+    },
+    "styles": [],
+    "questions": [],
+    "newlyAdded": true,
+    "modifiedInLatestUpdate": false
+  },
+  {
     "id": 90004130,
     "baseCardId": 90004130,
     "name": "Demon of Purgatory",
@@ -2423,7 +2822,7 @@
     "text": "Draw 2 cards. Destroy a random enemy follower with the highest attack.\nEnhance (10): Deal 4 damage to all enemies.",
     "rawSkillText": "Draw 2 cards. Destroy a random enemy follower with the highest attack.\n<b><color=Keyword>Enhance</color> (10)</b>: Deal 4 damage to all enemies.",
     "flavourText": "He shaped your beginning. You shall shape his end.",
-    "rotation": true,
+    "rotation": false,
     "token": false,
     "maxCopies": 3,
     "relatedCards": [],
@@ -2434,7 +2833,7 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 90004330,
@@ -2666,6 +3065,50 @@
       }
     ],
     "newlyAdded": false,
+    "modifiedInLatestUpdate": false
+  },
+  {
+    "id": 11102110,
+    "baseCardId": 11102110,
+    "name": "Rosso, Seraph of Charity",
+    "class": "Neutral",
+    "setId": 10011,
+    "set": "Winterfest Wonders",
+    "type": "Follower",
+    "rarity": "Silver",
+    "cost": 6,
+    "attack": 4,
+    "defense": 4,
+    "traits": [],
+    "keywords": [
+      "Barrier",
+      "Evolve",
+      "Fanfare",
+      "Lightfooted Reindeer"
+    ],
+    "text": "Fanfare: Summon 2 copies of Lightfooted Reindeer.\n\nEvolve: Select another allied follower on the field and give it Barrier.",
+    "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Summon 2 copies of <b><i><color=Keyword>Lightfooted Reindeer</color></i></b>.\n<hr><ev><b><color=Keyword>Evolve</color></b>: Select another allied follower on the field and give it <b><color=Keyword>Barrier</color></b>.</ev>",
+    "flavourText": "Whatever the activity, be it playing games, dressing up, or chatting with friends, everyone there looked like they were giving it their all.\n\"This is such a wondrous, delightful place!\"\n—<i>Alice's Adventure</i>, Part 2",
+    "rotation": true,
+    "token": false,
+    "maxCopies": 3,
+    "relatedCards": [
+      11161120
+    ],
+    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/8a747c9a535147caa103527ed9899e98.png",
+    "imageHash": "8a747c9a535147caa103527ed9899e98",
+    "bannerImageHash": "ecf7337ce07c45a0bb8a87f8883a0adb",
+    "evolved": {
+      "text": "Fanfare: Summon 2 copies of Lightfooted Reindeer.\n\nEvolve: Select another allied follower on the field and give it Barrier.",
+      "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Summon 2 copies of <b><i><color=Keyword>Lightfooted Reindeer</color></i></b>.\n<hr><ev><b><color=Keyword>Evolve</color></b>: Select another allied follower on the field and give it <b><color=Keyword>Barrier</color></b>.</ev>",
+      "flavourText": "Hm. This world really is full of love. It's so lovely how they're coming together to celebrate the efforts of one hardworking girl. I wanted to help out, but somehow I've just been scaring them off. Is conveying my love too much to ask...?",
+      "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/6b4ff885d2b04c20af82ba16595a134c.png",
+      "imageHash": "6b4ff885d2b04c20af82ba16595a134c",
+      "bannerImageHash": "4d156ebe3ad74f699b368ca85a67ced3"
+    },
+    "styles": [],
+    "questions": [],
+    "newlyAdded": true,
     "modifiedInLatestUpdate": false
   },
   {
@@ -2978,7 +3421,7 @@
     "text": "Fanfare: Discard your hand. Select a Mode to activate.\n1. Draw 8 cards.\n2. Draw 2 cards and reduce their costs by 8.",
     "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Discard your hand. Select a <b><color=Keyword>Mode</color></b> to activate.\n<ridx=0>1. Draw 8 cards.</ridx>\n<ridx=1>2. Draw 2 cards and reduce their costs by 8.</ridx>",
     "flavourText": "Welcome, player! Glad you got my invitation-slash-kidnapping. No need to thank me for the rollicking fun, and yes, you <i>can</i> stay for the rest of your puny mortal lifespan! Hm? What do you mean you want out? Fine, but you'll have to beat all eight of us first!",
-    "rotation": true,
+    "rotation": false,
     "token": false,
     "maxCopies": 3,
     "relatedCards": [],
@@ -2996,7 +3439,7 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 10903210,

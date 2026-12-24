@@ -589,6 +589,36 @@
     "modifiedInLatestUpdate": false
   },
   {
+    "id": 11151310,
+    "baseCardId": 11151310,
+    "name": "Bladebound",
+    "class": "Abysscraft",
+    "setId": 10011,
+    "set": "Winterfest Wonders",
+    "type": "Spell",
+    "rarity": "Bronze",
+    "cost": 1,
+    "attack": 0,
+    "defense": 0,
+    "traits": [],
+    "keywords": [],
+    "text": "Select an enemy follower on the field and deal it 4 damage. Deal 1 damage to your leader.",
+    "rawSkillText": "Select an enemy follower on the field and deal it 4 damage. Deal 1 damage to your leader.",
+    "flavourText": "I died by the sword. Now, it's your turn.",
+    "rotation": true,
+    "token": false,
+    "maxCopies": 3,
+    "relatedCards": [],
+    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/1e1f200d956645bea3a51d66ac3f9454.png",
+    "imageHash": "1e1f200d956645bea3a51d66ac3f9454",
+    "bannerImageHash": "f706fa65c59e46fd95a780baa462e47d",
+    "evolved": null,
+    "styles": [],
+    "questions": [],
+    "newlyAdded": true,
+    "modifiedInLatestUpdate": false
+  },
+  {
     "id": 90054330,
     "baseCardId": 90054330,
     "name": "Depths of the Eld Sight",
@@ -989,7 +1019,7 @@
     "text": "Enhance (6): Give this follower +0/+6, Bane, and Barrier.\n\nRush",
     "rawSkillText": "<b><color=Keyword>Enhance</color> (6)</b>: Give this follower +0/+6, <b><color=Keyword>Bane</color></b>, and <b><color=Keyword>Barrier</color></b>.\n<hr><b><color=Keyword>Rush</color></b>",
     "flavourText": "Player, 'twas I that spirited thee to this plane. But fear not. One game shall not be the arbiter of thy fate. Indeed, we shall play until thou seizest victory.\n—<i>Games with Nightblossom</i>, No. 8",
-    "rotation": true,
+    "rotation": false,
     "token": false,
     "maxCopies": 3,
     "relatedCards": [],
@@ -1007,7 +1037,7 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 10651110,
@@ -1361,6 +1391,98 @@
     "modifiedInLatestUpdate": false
   },
   {
+    "id": 11152110,
+    "baseCardId": 11152110,
+    "name": "Seductive Spideress",
+    "class": "Abysscraft",
+    "setId": 10011,
+    "set": "Winterfest Wonders",
+    "type": "Follower",
+    "rarity": "Silver",
+    "cost": 2,
+    "attack": 1,
+    "defense": 4,
+    "traits": [],
+    "keywords": [
+      "Evolve",
+      "Fanfare",
+      "Ward"
+    ],
+    "text": "Fanfare: Deal 1 damage to your leader.\n\nWard\n\nEvolve: Select an enemy follower on the field and give it \"Can't attack followers or leaders\" until the end of your opponent's turn.",
+    "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Deal 1 damage to your leader.\n<hr><b><color=Keyword>Ward</color></b>\n<hr><ev><b><color=Keyword>Evolve</color></b>: Select an enemy follower on the field and give it \"Can't attack followers or leaders\" until the end of your opponent's turn.</ev>",
+    "flavourText": "She thought it best to think of a fun backup in case the weather wouldn't cooperate. Something everyone can do while staying comfy indoors. Something that'd take more patience, but still be a big hit...\n\"Hey, lady! Can you teach me how to knit?\"\n—<i>Vania's Midwinter Fun Hunt</i>, Part 3",
+    "rotation": true,
+    "token": false,
+    "maxCopies": 3,
+    "relatedCards": [],
+    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/ed1736d7ffd44c2e9c1cdb677a0ad9ab.png",
+    "imageHash": "ed1736d7ffd44c2e9c1cdb677a0ad9ab",
+    "bannerImageHash": "681ea82e636945e38e5aa511c136b205",
+    "evolved": {
+      "text": "Fanfare: Deal 1 damage to your leader.\n\nWard\n\nEvolve: Select an enemy follower on the field and give it \"Can't attack followers or leaders\" until the end of your opponent's turn.",
+      "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Deal 1 damage to your leader.\n<hr><b><color=Keyword>Ward</color></b>\n<hr><ev><b><color=Keyword>Evolve</color></b>: Select an enemy follower on the field and give it \"Can't attack followers or leaders\" until the end of your opponent's turn.</ev>",
+      "flavourText": "\"Set your goal in your mind and make steady progress. Knitting is all about getting your hands dirty, so to speak. But I'll give you a special hint: Weave the yarn as if you were using your creation to catch prey.\"\n\"I see! So you mean I have to put love into it, right?\"",
+      "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/51563502e7a749ffa545c9d630669b96.png",
+      "imageHash": "51563502e7a749ffa545c9d630669b96",
+      "bannerImageHash": "a884f7045ec04cf0aea3139fb17bd704"
+    },
+    "styles": [],
+    "questions": [],
+    "newlyAdded": true,
+    "modifiedInLatestUpdate": false
+  },
+  {
+    "id": 11154120,
+    "baseCardId": 11154120,
+    "name": "Cerberus, Festive Hellfire",
+    "class": "Abysscraft",
+    "setId": 10011,
+    "set": "Winterfest Wonders",
+    "type": "Follower",
+    "rarity": "Legendary",
+    "cost": 2,
+    "attack": 2,
+    "defense": 2,
+    "traits": [],
+    "keywords": [
+      "Coco, Left Paw Hellhound",
+      "Evolve",
+      "Fanfare",
+      "Mimi, Right Paw Hellhound"
+    ],
+    "text": "Fanfare: Deal 1 damage to your leader. Add a Coco, Left Paw Hellhound to your hand.\n\nEvolve: Deal 1 damage to your leader. Add a Mimi, Right Paw Hellhound to your hand.",
+    "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Deal 1 damage to your leader. Add a <b><i><color=Keyword>Coco, Left Paw Hellhound</color></i></b> to your hand.\n<hr><ev><b><color=Keyword>Evolve</color></b>: Deal 1 damage to your leader. Add a <b><i><color=Keyword>Mimi, Right Paw Hellhound</color></i></b> to your hand.</ev>",
+    "flavourText": "Yeah, Vania's really been working super hard on getting ready for the party. I passed on helping, though. Sounded pretty boring. But when I heard about how her hunt thingy was going, I figured I'd at least lend her a paw with the last bit!",
+    "rotation": true,
+    "token": false,
+    "maxCopies": 3,
+    "relatedCards": [
+      90054120,
+      90054110
+    ],
+    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/bf80cd26e7e34c5c9d8a29c5fe276b14.png",
+    "imageHash": "bf80cd26e7e34c5c9d8a29c5fe276b14",
+    "bannerImageHash": "f0a3c6bbf1dd4a62ba840cbca5b61d2f",
+    "evolved": {
+      "text": "Fanfare: Deal 1 damage to your leader. Add a Coco, Left Paw Hellhound to your hand.\n\nEvolve: Deal 1 damage to your leader. Add a Mimi, Right Paw Hellhound to your hand.",
+      "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Deal 1 damage to your leader. Add a <b><i><color=Keyword>Coco, Left Paw Hellhound</color></i></b> to your hand.\n<hr><ev><b><color=Keyword>Evolve</color></b>: Deal 1 damage to your leader. Add a <b><i><color=Keyword>Mimi, Right Paw Hellhound</color></i></b> to your hand.</ev>",
+      "flavourText": "Did you know? It's usually against the rules to cross the boundaries out of the netherworld. Even I'd get in super big trouble if I got caught doing that! So that collars how much I can help. I'll just cause some chaos—enough to attract the attention of the whole world!",
+      "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/78c9c10ce916468aa11fba5a24ad5f15.png",
+      "imageHash": "78c9c10ce916468aa11fba5a24ad5f15",
+      "bannerImageHash": "4db3c545dbb74c559a259e1f23cdd3d1"
+    },
+    "styles": [
+      {
+        "name": "Cerberus, Holiday Hellhound",
+        "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/0b3b38efaa6a4ba3b1bfe4079d43e519.png",
+        "evolvedImage": "https://shadowverse-wb.com/uploads/card_image/eng/card/c190795c619b49ecba97904de345039f.png"
+      }
+    ],
+    "questions": [],
+    "newlyAdded": true,
+    "modifiedInLatestUpdate": false
+  },
+  {
     "id": 90054130,
     "baseCardId": 90054130,
     "name": "One-Tailed Fox",
@@ -1633,7 +1755,7 @@
     "text": "Select an enemy follower on the field and deal it 5 damage. Add a Valor of the Nightblossom to your deck.",
     "rawSkillText": "Select an enemy follower on the field and deal it 5 damage. Add a <b><i><color=Keyword>Valor of the Nightblossom</color></i></b> to your deck.",
     "flavourText": "Tis my turn to draw. But first, as prologue to our game, allow me to indulge in a tale from long ago.\n—<i>Games with Nightblossom</i>, No. 1",
-    "rotation": true,
+    "rotation": false,
     "token": false,
     "maxCopies": 3,
     "relatedCards": [
@@ -1646,7 +1768,7 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 10552310,
@@ -1665,7 +1787,7 @@
     "text": "Deal 3 damage to all leaders with the lowest defense.",
     "rawSkillText": "Deal 3 damage to all leaders with the lowest defense.",
     "flavourText": "\"When one lover pulls you north and another pulls you south, you cannot follow both.\"\n\"Which path then do you take? Temperance lights the way to truth.\"\n—<i>Games with Nightblossom</i>, No. 12: Lessons from the Lovers and Temperance",
-    "rotation": true,
+    "rotation": false,
     "token": false,
     "maxCopies": 3,
     "relatedCards": [],
@@ -1691,7 +1813,7 @@
       }
     ],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 10553310,
@@ -1710,7 +1832,7 @@
     "text": "Gain Crest: Rigor of the Nightblossom.",
     "rawSkillText": "Gain <b><i>Crest: Rigor of the Nightblossom</i></b>.",
     "flavourText": "Struggle. Fail. Lie spent in the dust. But as long as thy demons survive, the training will go on. I have a generous stock of games prepared—but little mercy.",
-    "rotation": true,
+    "rotation": false,
     "token": false,
     "maxCopies": 3,
     "relatedCards": [
@@ -1723,7 +1845,7 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 10853310,
@@ -1820,6 +1942,42 @@
     "modifiedInLatestUpdate": false
   },
   {
+    "id": 11153310,
+    "baseCardId": 11153310,
+    "name": "Hellhound's Snow Day",
+    "class": "Abysscraft",
+    "setId": 10011,
+    "set": "Winterfest Wonders",
+    "type": "Spell",
+    "rarity": "Gold",
+    "cost": 2,
+    "attack": 0,
+    "defense": 0,
+    "traits": [],
+    "keywords": [
+      "Snow Knight",
+      "Wild Snowman"
+    ],
+    "text": "Summon a Snow Knight. If your leader has taken damage this turn, summon a Wild Snowman instead.",
+    "rawSkillText": "Summon a <b><i><color=Keyword>Snow Knight</color></i></b>. If your leader has taken damage this turn, summon a <b><i><color=Keyword>Wild Snowman</color></i></b> instead.",
+    "flavourText": "\"Something to do? Well, Vania, how about you make a snowman of my sis? Any place with her image is bound to attract people from all around!\"\n\"Good idea! That'd be amazing!\"\n—<i>Vania's Midwinter Fun Hunt</i>, Part 6",
+    "rotation": true,
+    "token": false,
+    "maxCopies": 3,
+    "relatedCards": [
+      90001130,
+      90001140
+    ],
+    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/e12632df797848199ba46ac73b8c2d49.png",
+    "imageHash": "e12632df797848199ba46ac73b8c2d49",
+    "bannerImageHash": "ca8ccc30c14241908d56ed51a1b173ae",
+    "evolved": null,
+    "styles": [],
+    "questions": [],
+    "newlyAdded": true,
+    "modifiedInLatestUpdate": false
+  },
+  {
     "id": 10352210,
     "baseCardId": 10352210,
     "name": "Castle of Entwining",
@@ -1851,6 +2009,42 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
+    "modifiedInLatestUpdate": false
+  },
+  {
+    "id": 10952112,
+    "baseCardId": 10952112,
+    "name": "Void Colonel",
+    "class": "Abysscraft",
+    "setId": 10009,
+    "set": "Revenants of Azvaldt",
+    "type": "Amulet",
+    "rarity": "Silver",
+    "cost": 2,
+    "attack": 0,
+    "defense": 0,
+    "traits": [],
+    "keywords": [
+      "Countdown",
+      "Last Words",
+      "Void Colonel"
+    ],
+    "text": "Countdown (4)\nLast Words: Summon a Void Colonel.",
+    "rawSkillText": "<b><color=Keyword>Countdown</color> (4)</b>\n<b><color=Keyword>Last Words</color></b>: Summon a <b><i><color=Keyword>Void Colonel</color></i></b>.",
+    "flavourText": "",
+    "rotation": true,
+    "token": true,
+    "maxCopies": 3,
+    "relatedCards": [
+      10952110
+    ],
+    "image": null,
+    "imageHash": "",
+    "bannerImageHash": "",
+    "evolved": null,
+    "styles": [],
+    "questions": [],
+    "newlyAdded": true,
     "modifiedInLatestUpdate": false
   },
   {
@@ -2251,7 +2445,7 @@
     "text": "Fanfare: Summon a Ghost and Skeleton.\n\nEvolve: Summon a Rotting Zombie.",
     "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Summon a <b><i><color=Keyword>Ghost</color></i></b> and <b><i><color=Keyword>Skeleton</color></i></b>.\n<hr><ev><b><color=Keyword>Evolve</color></b>: Summon a <b><i><color=Keyword>Rotting Zombie</color></i></b>.</ev>",
     "flavourText": "For all thy skill, thou art only a human. Enter my crucible, and thou shalt emerge a rival worthy of the gods.\n—<i>Games with Nightblossom</i>, No. 10",
-    "rotation": true,
+    "rotation": false,
     "token": false,
     "maxCopies": 3,
     "relatedCards": [
@@ -2273,7 +2467,7 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 10651120,
@@ -2357,6 +2551,49 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
+    "modifiedInLatestUpdate": false
+  },
+  {
+    "id": 11152120,
+    "baseCardId": 11152120,
+    "name": "Almina, Santa Trainee",
+    "class": "Abysscraft",
+    "setId": 10011,
+    "set": "Winterfest Wonders",
+    "type": "Follower",
+    "rarity": "Silver",
+    "cost": 3,
+    "attack": 1,
+    "defense": 2,
+    "traits": [],
+    "keywords": [
+      "Evolve",
+      "Fanfare",
+      "Lightfooted Reindeer"
+    ],
+    "text": "Fanfare: Draw a card. If your leader has taken damage this turn, draw 2 instead.\n\nEvolve: Summon a Lightfooted Reindeer.",
+    "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Draw a card. If your leader has taken damage this turn, draw 2 instead.\n<hr><ev><b><color=Keyword>Evolve</color></b>: Summon a <b><i><color=Keyword>Lightfooted Reindeer</color></i></b>.</ev>",
+    "flavourText": "She remembered that the event wasn't just any party; it's a <i>winter</i> party. A gift exchange is surely necessary.\n\"Santa lady! How can I choose gifts that will make everyone happy?\"\n—<i>Vania's Midwinter Fun Hunt</i>, Part 4",
+    "rotation": true,
+    "token": false,
+    "maxCopies": 3,
+    "relatedCards": [
+      11161120
+    ],
+    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/e55b7c11a98d4521a9de2cf4db52d9de.png",
+    "imageHash": "e55b7c11a98d4521a9de2cf4db52d9de",
+    "bannerImageHash": "b4f71948f21244c7800433204232b7eb",
+    "evolved": {
+      "text": "Fanfare: Draw a card. If your leader has taken damage this turn, draw 2 instead.\n\nEvolve: Summon a Lightfooted Reindeer.",
+      "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Draw a card. If your leader has taken damage this turn, draw 2 instead.\n<hr><ev><b><color=Keyword>Evolve</color></b>: Summon a <b><i><color=Keyword>Lightfooted Reindeer</color></i></b>.</ev>",
+      "flavourText": "\"I'm still a trainee, so I might not have the best answer... But how about giving gifts that would make you happy too?\"\n\"I see! Hmm... What <i>would</i> I want as a gift? Oh! Maybe a bloodkin who's always kind and stays with me forever?\"",
+      "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/75af8d11ee86481792d4645914d668b9.png",
+      "imageHash": "75af8d11ee86481792d4645914d668b9",
+      "bannerImageHash": "0e9d4f262c0a46ba8db188a09f4ef754"
+    },
+    "styles": [],
+    "questions": [],
+    "newlyAdded": true,
     "modifiedInLatestUpdate": false
   },
   {
@@ -2572,6 +2809,38 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
+    "modifiedInLatestUpdate": false
+  },
+  {
+    "id": 11152310,
+    "baseCardId": 11152310,
+    "name": "Monstrous Resurrection",
+    "class": "Abysscraft",
+    "setId": 10011,
+    "set": "Winterfest Wonders",
+    "type": "Spell",
+    "rarity": "Silver",
+    "cost": 3,
+    "attack": 0,
+    "defense": 0,
+    "traits": [],
+    "keywords": [
+      "Reanimate"
+    ],
+    "text": "Reanimate (7). Deal 3 damage to your leader.",
+    "rawSkillText": "<b><color=Keyword>Reanimate</color> (7)</b>. Deal 3 damage to your leader.",
+    "flavourText": "I warned you. \"Don't cut corners when you bury them—make sure they're comfortable,\" I said. Because if you don't, they'll wake up and make it our problem.\n—A gravedigger in the throes of death",
+    "rotation": true,
+    "token": false,
+    "maxCopies": 3,
+    "relatedCards": [],
+    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/41ccb28f133743838191d7e2e76e51fd.png",
+    "imageHash": "41ccb28f133743838191d7e2e76e51fd",
+    "bannerImageHash": "7f1442e221984c61a8e6e3c600dcbb25",
+    "evolved": null,
+    "styles": [],
+    "questions": [],
+    "newlyAdded": true,
     "modifiedInLatestUpdate": false
   },
   {
@@ -2902,7 +3171,7 @@
     "text": "Fanfare: Reanimate (2).\n\nEvolve: Replicate the effects of this card's Fanfare ability.",
     "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: <b><color=Keyword>Reanimate</color> (2)</b>.\n<hr><ev><b><color=Keyword>Evolve</color></b>: Replicate the effects of this card's <b><color=Keyword>Fanfare</color></b> ability.</ev>",
     "flavourText": "Games are sweet strife, discordant harmony, pleasant adversity. How can a thing designed for pleasure also bring such crushing loss? Small wonder, then, that humans abandoned us for simpler pursuits.\n—<i>Games with Nightblossom</i>, No. 2",
-    "rotation": true,
+    "rotation": false,
     "token": false,
     "maxCopies": 3,
     "relatedCards": [],
@@ -2920,7 +3189,7 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 10652120,
@@ -3125,6 +3394,46 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
+    "modifiedInLatestUpdate": false
+  },
+  {
+    "id": 11153110,
+    "baseCardId": 11153110,
+    "name": "Nhilm & Hejve, Wishful Twins",
+    "class": "Abysscraft",
+    "setId": 10011,
+    "set": "Winterfest Wonders",
+    "type": "Follower",
+    "rarity": "Gold",
+    "cost": 4,
+    "attack": 2,
+    "defense": 6,
+    "traits": [],
+    "keywords": [
+      "Storm",
+      "Strike"
+    ],
+    "text": "Storm\nStrike: Deal 1 damage to your leader. If attacking a follower, give this follower \"Can attack 2 times per turn\" until the end of the turn.",
+    "rawSkillText": "<b><color=Keyword>Storm</color></b>\n<b><color=Keyword>Strike</color></b>: Deal 1 damage to your leader. If attacking a follower, give this follower \"Can attack 2 times per turn\" until the end of the turn.",
+    "flavourText": "A lightbulb went off above Vania's head the moment she saw the ice tree the twins had made. She knew just the thing that would encapsulate all the ideas she'd explored on her search so far.\n\"That's it! I've got the perfect fun activity for the event!\"\n—<i>Vania's Midwinter Fun Hunt</i>, Part 5",
+    "rotation": true,
+    "token": false,
+    "maxCopies": 3,
+    "relatedCards": [],
+    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/c21a441a7d35489bb5b56d65b742979b.png",
+    "imageHash": "c21a441a7d35489bb5b56d65b742979b",
+    "bannerImageHash": "d7b0c01d6dac4495a8878c6b581a7dc6",
+    "evolved": {
+      "text": "Storm\nStrike: Deal 1 damage to your leader. If attacking a follower, give this follower \"Can attack 2 times per turn\" until the end of the turn.",
+      "rawSkillText": "<b><color=Keyword>Storm</color></b>\n<b><color=Keyword>Strike</color></b>: Deal 1 damage to your leader. If attacking a follower, give this follower \"Can attack 2 times per turn\" until the end of the turn.",
+      "flavourText": "\"Thanks for your lovely tree! You're great at ice sculpting!\" \n\"Haha! Did you hear that, Hejve?!\" \n\"I did, Nhilm! See, our powers don't have to be scary and bone-chilling.\"\n\"Yeah! We can also use them in fun and comforting ways!\"",
+      "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/d2386de2090b4f5d9de9242564e6b936.png",
+      "imageHash": "d2386de2090b4f5d9de9242564e6b936",
+      "bannerImageHash": "853b15c68e91465a97b724d0653c2b49"
+    },
+    "styles": [],
+    "questions": [],
+    "newlyAdded": true,
     "modifiedInLatestUpdate": false
   },
   {
@@ -3436,7 +3745,7 @@
     "text": "Fanfare: Select an enemy follower on the field and give it \"Can't attack followers or leaders\" until the end of your opponent's turn. Draw a card.\n\nEvolve: Replicate the effects of this card's Fanfare ability.",
     "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Select an enemy follower on the field and give it \"Can't attack followers or leaders\" until the end of your opponent's turn. Draw a card.\n<hr><ev><b><color=Keyword>Evolve</color></b>: Replicate the effects of this card's <b><color=Keyword>Fanfare</color></b> ability.</ev>",
     "flavourText": "The Flower Kami train through play. In the crucible of games, weaknesses are burnt out—and the will is honed. There is no progress without conflict; there is no growth without strife.\n—<i>Games with Nightblossom</i>, No. 4",
-    "rotation": true,
+    "rotation": false,
     "token": false,
     "maxCopies": 3,
     "relatedCards": [],
@@ -3454,7 +3763,7 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 10653110,
@@ -3672,6 +3981,60 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
+    "modifiedInLatestUpdate": false
+  },
+  {
+    "id": 11154110,
+    "baseCardId": 11154110,
+    "name": "Vania, Moonlit Princess",
+    "class": "Abysscraft",
+    "setId": 10011,
+    "set": "Winterfest Wonders",
+    "type": "Follower",
+    "rarity": "Legendary",
+    "cost": 5,
+    "attack": 4,
+    "defense": 4,
+    "traits": [],
+    "keywords": [
+      "Evolve",
+      "Fanfare",
+      "Super-Evolve"
+    ],
+    "text": "Fanfare: Gain Crest: Vania, Moonlit Princess. Deal 1 damage to both leaders.\n\nEvolve: Do this 1 time: \"Deal 1 damage to both leaders.\"\nSuper-Evolve: Do it 2 times instead.",
+    "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Gain <b><i>Crest: Vania, Moonlit Princess</i></b>. Deal 1 damage to both leaders.\n<hr><ev><b><color=Keyword>Evolve</color></b>: Do this 1 time: \"Deal 1 damage to both leaders.\"</ev>\n<sev><b><color=Keyword>Super-Evolve</color></b>: Do it 2 times instead.</sev>",
+    "flavourText": "Ta-da! And that's the gist of my \"Midwinter Fun Hunt\" plan to find just the thing that'll liven up this winter party! So what do you think? It sounds super cool and just perfect, right? Doesn't it make you wanna become my bloodkin and join the fun?",
+    "rotation": true,
+    "token": false,
+    "maxCopies": 3,
+    "relatedCards": [
+      90051120
+    ],
+    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/3989945ebad446e5903087c299572ec4.png",
+    "imageHash": "3989945ebad446e5903087c299572ec4",
+    "bannerImageHash": "85102c573c77434d9f244a9053d86363",
+    "evolved": {
+      "text": "Fanfare: Gain Crest: Vania, Moonlit Princess. Deal 1 damage to both leaders.\n\nEvolve: Do this 1 time: \"Deal 1 damage to both leaders.\"\nSuper-Evolve: Do it 2 times instead.",
+      "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Gain <b><i>Crest: Vania, Moonlit Princess</i></b>. Deal 1 damage to both leaders.\n<hr><ev><b><color=Keyword>Evolve</color></b>: Do this 1 time: \"Deal 1 damage to both leaders.\"</ev>\n<sev><b><color=Keyword>Super-Evolve</color></b>: Do it 2 times instead.</sev>",
+      "flavourText": "So many fun and amazing things are hiding right there in plain sight! But sometimes you need a little help to notice them... That's why I took this chance to be your landmark. I'll be waiting for you in a \"wonderful\" place, so come find me! Hope you'll have as much fun as I did!",
+      "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/603288f4344e448885c3fe4c914227f8.png",
+      "imageHash": "603288f4344e448885c3fe4c914227f8",
+      "bannerImageHash": "93526ca919944969bd2327dcb64036ae"
+    },
+    "styles": [
+      {
+        "name": "Vania, Sparkling Night",
+        "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/5184e80a98e746bfb6c27629987eeeac.png",
+        "evolvedImage": "https://shadowverse-wb.com/uploads/card_image/eng/card/1de0b43bbcb445b497df5245fede11de.png"
+      },
+      {
+        "name": "Vania, Sparkling Night",
+        "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/28a558af3b37481bae857eb148184c83.png",
+        "evolvedImage": "https://shadowverse-wb.com/uploads/card_image/eng/card/9215ad05e3f2456683d609c21a9b3f67.png"
+      }
+    ],
+    "questions": [],
+    "newlyAdded": true,
     "modifiedInLatestUpdate": false
   },
   {
@@ -4146,8 +4509,8 @@
       "Fanfare",
       "Super-Evolve"
     ],
-    "text": "Fanfare: Deal 3 damage to all enemy followers. Deal 3 damage to both leaders.\n\nSuper-Evolve: Draw 2 cards. Deal 1 damage to both leaders.",
-    "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Deal 3 damage to all enemy followers. Deal 3 damage to both leaders.\n<hr><sev><b><color=Keyword>Super-Evolve</color></b>: Draw 2 cards. Deal 1 damage to both leaders.</sev>",
+    "text": "Fanfare: Deal 3 damage to all enemy followers and both leaders.\n\nSuper-Evolve: Draw 2 cards. Deal 1 damage to both leaders.",
+    "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Deal 3 damage to all enemy followers and both leaders.\n<hr><sev><b><color=Keyword>Super-Evolve</color></b>: Draw 2 cards. Deal 1 damage to both leaders.</sev>",
     "flavourText": "The brute strength he wields was taught by me. His mental fortitude was instilled by his companions. But the stubborn defiance he flaunts? That he was born with. Honestly, I thought he'd be smart enough to use all three to forge our future.\n—<i>Serpent's Lair: Memories of an Enforcer</i>, Part 3",
     "rotation": true,
     "token": false,
@@ -4157,8 +4520,8 @@
     "imageHash": "be29cd2f05b148619193157103979ffb",
     "bannerImageHash": "4452877211ab484493ca807cff8aa903",
     "evolved": {
-      "text": "Fanfare: Deal 3 damage to all enemy followers. Deal 3 damage to both leaders.\n\nSuper-Evolve: Draw 2 cards. Deal 1 damage to both leaders.",
-      "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Deal 3 damage to all enemy followers. Deal 3 damage to both leaders.\n<hr><sev><b><color=Keyword>Super-Evolve</color></b>: Draw 2 cards. Deal 1 damage to both leaders.</sev>",
+      "text": "Fanfare: Deal 3 damage to all enemy followers and both leaders.\n\nSuper-Evolve: Draw 2 cards. Deal 1 damage to both leaders.",
+      "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Deal 3 damage to all enemy followers and both leaders.\n<hr><sev><b><color=Keyword>Super-Evolve</color></b>: Draw 2 cards. Deal 1 damage to both leaders.</sev>",
       "flavourText": "That brat failed to see that violence will never bring about our dreams. If anything, it would set us back. I should've made sure that lesson stuck with him. So, as his mentor, I guess it's my job now to steer him back on to the straight and narrow.\n—<i>Serpent's Lair: Memories of an Enforcer</i>, Part 4",
       "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/0758b17f612b4dd8b119c3a033146644.png",
       "imageHash": "0758b17f612b4dd8b119c3a033146644",
@@ -4167,7 +4530,7 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 11054110,
@@ -4222,6 +4585,46 @@
       }
     ],
     "newlyAdded": false,
+    "modifiedInLatestUpdate": false
+  },
+  {
+    "id": 11151120,
+    "baseCardId": 11151120,
+    "name": "Fiend of the Frozen Depths",
+    "class": "Abysscraft",
+    "setId": 10011,
+    "set": "Winterfest Wonders",
+    "type": "Follower",
+    "rarity": "Bronze",
+    "cost": 6,
+    "attack": 2,
+    "defense": 12,
+    "traits": [],
+    "keywords": [
+      "Fanfare",
+      "Ward"
+    ],
+    "text": "Fanfare: Select an enemy follower on the field and destroy it.\n\nWard",
+    "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Select an enemy follower on the field and destroy it.\n<hr><b><color=Keyword>Ward</color></b>",
+    "flavourText": "She noted that a physical activity could be really fun. But it came with one tiiiny issue: One could get hurt if they're not used to it.\n\"I wonder if I can find some super sports-know-y person to make sure no one gets too rowdy...\"\n—<i>Vania's Midwinter Fun Hunt</i>, Part 2",
+    "rotation": true,
+    "token": false,
+    "maxCopies": 3,
+    "relatedCards": [],
+    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/60af6ae0f9fe4d92a2149a7a53f5d1d5.png",
+    "imageHash": "60af6ae0f9fe4d92a2149a7a53f5d1d5",
+    "bannerImageHash": "52bc621f9af74aeaa9a48b34bcc61ca6",
+    "evolved": {
+      "text": "Fanfare: Select an enemy follower on the field and destroy it.\n\nWard",
+      "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Select an enemy follower on the field and destroy it.\n<hr><b><color=Keyword>Ward</color></b>",
+      "flavourText": "In a certain vast cavern sculpted by nature into the perfect ice rink, a fiendish creature has dwelled for millennia, ever watching and ever coaching any visiting athletes.\n\"I should make sure everyone's warmed up first? Okaaay!\"",
+      "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/3f6c5281dd584ce9b7d78f921e2f5e7a.png",
+      "imageHash": "3f6c5281dd584ce9b7d78f921e2f5e7a",
+      "bannerImageHash": "f299a2c116374148bf2afeccf4ee89cc"
+    },
+    "styles": [],
+    "questions": [],
+    "newlyAdded": true,
     "modifiedInLatestUpdate": false
   },
   {
@@ -4440,7 +4843,7 @@
     "text": "Fanfare: Reanimate (4) and Reanimate (2).\n\nWhen this follower evolves, destroy 6 other random followers.\nWhen this follower super-evolves, gain Crest: Milteo & Luzen.",
     "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: <b><color=Keyword>Reanimate</color> (4)</b> and <b><color=Keyword>Reanimate</color> (2)</b>.\n<hr><ev>When this follower evolves, destroy 6 other random followers.</ev>\n<sev>When this follower super-evolves, gain <b><i>Crest: Milteo & Luzen</i></b>.</sev>",
     "flavourText": "We most ardently desire what we do not have.\nTherefore love is the daughter of want.\nShe suffocates in her own excess\nand blooms in a garden for\none.",
-    "rotation": true,
+    "rotation": false,
     "token": false,
     "maxCopies": 3,
     "relatedCards": [],
@@ -4463,7 +4866,7 @@
       }
     ],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 10753110,
@@ -4674,6 +5077,47 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
+    "modifiedInLatestUpdate": false
+  },
+  {
+    "id": 11151110,
+    "baseCardId": 11151110,
+    "name": "Snowball Scamps",
+    "class": "Abysscraft",
+    "setId": 10011,
+    "set": "Winterfest Wonders",
+    "type": "Follower",
+    "rarity": "Bronze",
+    "cost": 7,
+    "attack": 7,
+    "defense": 2,
+    "traits": [],
+    "keywords": [
+      "Fanfare",
+      "Last Words",
+      "Rush"
+    ],
+    "text": "Fanfare: Deal 1 damage to your leader.\n\nRush\nLast Words: Deal 5 damage to the enemy leader.",
+    "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Deal 1 damage to your leader.\n<hr><b><color=Keyword>Rush</color></b>\n<b><color=Keyword>Last Words</color></b>: Deal 5 damage to the enemy leader.",
+    "flavourText": "\"Wanted: Ideas for fun activities to liven up an upcoming event.\"\nSo started the vampire queen's decree. And no one was more excited to help with her search than... her own heir.\n\"Yes! Time to get to work!\"\n—<i>Vania's Midwinter Fun Hunt</i>, Part 1",
+    "rotation": true,
+    "token": false,
+    "maxCopies": 3,
+    "relatedCards": [],
+    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/2374312d4d0b46bebcb9ad2c6c50daa7.png",
+    "imageHash": "2374312d4d0b46bebcb9ad2c6c50daa7",
+    "bannerImageHash": "f88a35db50e149f79968ca63465c899e",
+    "evolved": {
+      "text": "Fanfare: Deal 1 damage to your leader.\n\nRush\nLast Words: Deal 5 damage to the enemy leader.",
+      "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Deal 1 damage to your leader.\n<hr><b><color=Keyword>Rush</color></b>\n<b><color=Keyword>Last Words</color></b>: Deal 5 damage to the enemy leader.",
+      "flavourText": "\"Huh, you need to come up with something big for a party?\"\n\"Well, there ain't nothing more festive than a heartfelt snowball fight!\"\n\"A snowball fight... I wonder how I'd do in one. Can I join?\"\n\"All right, you're goin' down!\"",
+      "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/633fd418b41d42838830bcbbffd13188.png",
+      "imageHash": "633fd418b41d42838830bcbbffd13188",
+      "bannerImageHash": "8d93d8ce7a3043ac8e8b616c7f429304"
+    },
+    "styles": [],
+    "questions": [],
+    "newlyAdded": true,
     "modifiedInLatestUpdate": false
   },
   {
@@ -5042,7 +5486,7 @@
     "text": "Fanfare: Transform all other followers on the field into copies of Skeleton.\n\nWhenever a Skeleton is destroyed, restore 1 defense to your leader.\n\nEvolve: Deal 1 damage to all other followers.",
     "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Transform all other followers on the field into copies of <b><i><color=Keyword>Skeleton</color></i></b>.\n<hr>Whenever a <b><i><color=Keyword>Skeleton</color></i></b> is destroyed, restore 1 defense to your leader.\n<hr><ev><b><color=Keyword>Evolve</color></b>: Deal 1 damage to all other followers.</ev>",
     "flavourText": "Believe in me. Entrust all to me. In darkness, I shall guide thee to strength. For never did I lose faith in mankind.\n—<i>Games with Nightblossom</i>, No. 13",
-    "rotation": true,
+    "rotation": false,
     "token": false,
     "maxCopies": 3,
     "relatedCards": [
@@ -5062,7 +5506,7 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 10554120,
@@ -5084,7 +5528,7 @@
     "text": "Fanfare: Do this 2 times: \"Return your hand to deck. Draw X cards. X is the number of cards you returned. Then, if you have at least 4 cards with the same cost in your hand, deal 4 damage to all enemies.\"\n\nSuper-Evolve: Replicate the effects of this card's Fanfare ability.",
     "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Do this 2 times: \"Return your hand to deck. Draw X cards. X is the number of cards you returned. Then, if you have at least 4 cards with the same cost in your hand, deal 4 damage to all enemies.\"\n<hr><sev><b><color=Keyword>Super-Evolve</color></b>: Replicate the effects of this card's <b><color=Keyword>Fanfare</color></b> ability.</sev>",
     "flavourText": "Hail, player. I am Shakdoh, Nightblossom of the Flower Kami. If thou wouldst hone thy strength, challenge me to a game. Embrace adversity, for mighty is the flower that blooms in the dark.\n—<i>Games with Nightblossom</i>, No. 6",
-    "rotation": true,
+    "rotation": false,
     "token": false,
     "maxCopies": 3,
     "relatedCards": [],
@@ -5102,7 +5546,7 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 10654110,

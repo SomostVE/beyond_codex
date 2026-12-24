@@ -204,6 +204,50 @@
     "modifiedInLatestUpdate": false
   },
   {
+    "id": 11124120,
+    "baseCardId": 11124120,
+    "name": "Lecia & Nano, Twilight Gifts",
+    "class": "Swordcraft",
+    "setId": 10011,
+    "set": "Winterfest Wonders",
+    "type": "Follower",
+    "rarity": "Legendary",
+    "cost": 1,
+    "attack": 1,
+    "defense": 1,
+    "traits": [],
+    "keywords": [
+      "Bane",
+      "Enhance",
+      "Evolve",
+      "Frosty Snowman"
+    ],
+    "text": "Enhance (4): Gain Crest: Lecia & Nano, Twilight Gifts.\n\nBane\n\nEvolve: Summon a Frosty Snowman.",
+    "rawSkillText": "<b><color=Keyword>Enhance</color> (4)</b>: Gain <b><i>Crest: Lecia & Nano, Twilight Gifts</i></b>.\n<hr><b><color=Keyword>Bane</color></b>\n<hr><ev><b><color=Keyword>Evolve</color></b>: Summon a <b><i><color=Keyword>Frosty Snowman</color></i></b>.</ev>",
+    "flavourText": "\"I hope they'll like our cake...\"\n\"There's nothing to worry about. Here, open your mouth.\"\n\"Eh? Mmph... Mmm, this is delicious!\"\n\"Right? With how hard we all worked on this, they can't not like it!\"",
+    "rotation": true,
+    "token": false,
+    "maxCopies": 3,
+    "relatedCards": [
+      90001120
+    ],
+    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/1d19ee13a4404c5c8b7a5577b2cc2627.png",
+    "imageHash": "1d19ee13a4404c5c8b7a5577b2cc2627",
+    "bannerImageHash": "f31e576a050b4bff8a72907c0d6d4c69",
+    "evolved": {
+      "text": "Enhance (4): Gain Crest: Lecia & Nano, Twilight Gifts.\n\nBane\n\nEvolve: Summon a Frosty Snowman.",
+      "rawSkillText": "<b><color=Keyword>Enhance</color> (4)</b>: Gain <b><i>Crest: Lecia & Nano, Twilight Gifts</i></b>.\n<hr><b><color=Keyword>Bane</color></b>\n<hr><ev><b><color=Keyword>Evolve</color></b>: Summon a <b><i><color=Keyword>Frosty Snowman</color></i></b>.</ev>",
+      "flavourText": "\"Do you want to have a little party of our own after we get home?\"\n\"Of course! There's no such thing as too many parties!\"\n\"You're not wrong, but I've actually got a present that I want to give to you, Nano.\"\n\"Really, Lecia? Me too! Hehe, we're so in sync!\"",
+      "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/68f2272364b149e7b082b3069d1802aa.png",
+      "imageHash": "68f2272364b149e7b082b3069d1802aa",
+      "bannerImageHash": "56c403e85a90424baf136456291bc565"
+    },
+    "styles": [],
+    "questions": [],
+    "newlyAdded": true,
+    "modifiedInLatestUpdate": false
+  },
+  {
     "id": 90021120,
     "baseCardId": 90021120,
     "name": "Steelclad Knight",
@@ -424,6 +468,76 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
+    "modifiedInLatestUpdate": false
+  },
+  {
+    "id": 11121310,
+    "baseCardId": 11121310,
+    "name": "Weapon Appraisal",
+    "class": "Swordcraft",
+    "setId": 10011,
+    "set": "Winterfest Wonders",
+    "type": "Spell",
+    "rarity": "Bronze",
+    "cost": 1,
+    "attack": 0,
+    "defense": 0,
+    "traits": [],
+    "keywords": [
+      "Enhance",
+      "Gilded Blade"
+    ],
+    "text": "Draw a card.\nEnhance (2): Add a Gilded Blade to your hand.",
+    "rawSkillText": "Draw a card.\n<b><color=Keyword>Enhance</color> (2)</b>: Add a <b><i><color=Keyword>Gilded Blade</color></i></b> to your hand.",
+    "flavourText": "Which do you care about more? Its value as a conversation piece or a lethal weapon?\n—Weapon appraiser to client",
+    "rotation": true,
+    "token": false,
+    "maxCopies": 3,
+    "relatedCards": [
+      90021310
+    ],
+    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/b1d8156ad01a4ef49be47dd3504c3c09.png",
+    "imageHash": "b1d8156ad01a4ef49be47dd3504c3c09",
+    "bannerImageHash": "66d38849ec9d4f3297f6b1d8e1baeea1",
+    "evolved": null,
+    "styles": [],
+    "questions": [],
+    "newlyAdded": true,
+    "modifiedInLatestUpdate": false
+  },
+  {
+    "id": 11123310,
+    "baseCardId": 11123310,
+    "name": "Monika's Taste Test",
+    "class": "Swordcraft",
+    "setId": 10011,
+    "set": "Winterfest Wonders",
+    "type": "Spell",
+    "rarity": "Gold",
+    "cost": 1,
+    "attack": 0,
+    "defense": 0,
+    "traits": [],
+    "keywords": [
+      "Enhance",
+      "Frosty Snowman"
+    ],
+    "text": "Summon a Frosty Snowman.\nEnhance (3): Evolve it.\nEnhance (5): Summon 2 instead. Give all allied Snowman followers on the field +1/+1.",
+    "rawSkillText": "Summon a <b><i><color=Keyword>Frosty Snowman</color></i></b>.\n<b><color=Keyword>Enhance</color> (3)</b>: Evolve it.\n<b><color=Keyword>Enhance</color> (5)</b>: Summon 2 instead. Give all allied Snowman followers on the field +1/+1.",
+    "flavourText": "\"Hey, Nano! Don't sneak a bite!\"\n\"Mmph. Huh?\"\n\"Well, tasting <i>is</i> essential. So let me try some too.\"\n\"Admiral?!\"\nAnd thus the cake was completed... and delicious.\n—<i>The Struggles of Lecia and Nano</i>, Part 6",
+    "rotation": true,
+    "token": false,
+    "maxCopies": 3,
+    "relatedCards": [
+      90001120
+    ],
+    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/68d8d4b1c62f4b9f92668d95eeea972f.png",
+    "imageHash": "68d8d4b1c62f4b9f92668d95eeea972f",
+    "bannerImageHash": "e1b7515dd80047c98683b78c354f4ffb",
+    "evolved": null,
+    "styles": [],
+    "questions": [],
+    "newlyAdded": true,
     "modifiedInLatestUpdate": false
   },
   {
@@ -946,8 +1060,7 @@
     "token": false,
     "maxCopies": 3,
     "relatedCards": [
-      90023110,
-      10223120
+      90023110
     ],
     "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/d7ffc61d646d4b6d82a6f605f2b4a2cc.png",
     "imageHash": "d7ffc61d646d4b6d82a6f605f2b4a2cc",
@@ -963,7 +1076,7 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 10321110,
@@ -1367,6 +1480,95 @@
     "modifiedInLatestUpdate": false
   },
   {
+    "id": 11121110,
+    "baseCardId": 11121110,
+    "name": "Charitable Thief",
+    "class": "Swordcraft",
+    "setId": 10011,
+    "set": "Winterfest Wonders",
+    "type": "Follower",
+    "rarity": "Bronze",
+    "cost": 2,
+    "attack": 1,
+    "defense": 4,
+    "traits": [],
+    "keywords": [
+      "Fanfare",
+      "Gilded Boots",
+      "Gilded Necklace",
+      "Glittering Gold"
+    ],
+    "text": "Fanfare: Add a Gilded Boots and Gilded Necklace to your hand. Add a Glittering Gold to your opponent's hand.",
+    "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Add a <b><i><color=Keyword>Gilded Boots</color></i></b> and <b><i><color=Keyword>Gilded Necklace</color></i></b> to your hand. Add a <b><i><color=Keyword>Glittering Gold</color></i></b> to your opponent's hand.",
+    "flavourText": "Though Lecia and her crew were safe for now, evil beasts are always looking to snatch the rarest of ingredients and the most delicious of dishes. To fend them off once and for all, the crew decided to cut them off at the source.\n—<i>The Struggles of Lecia and Nano</i>, Part 2",
+    "rotation": true,
+    "token": false,
+    "maxCopies": 3,
+    "relatedCards": [
+      90021330,
+      90021340,
+      90021350
+    ],
+    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/520852d0f70d437dae004d70ebc4b6df.png",
+    "imageHash": "520852d0f70d437dae004d70ebc4b6df",
+    "bannerImageHash": "6dce9afdc7094ba7b75fe56e95a565da",
+    "evolved": {
+      "text": "Fanfare: Add a Gilded Boots and Gilded Necklace to your hand. Add a Glittering Gold to your opponent's hand.",
+      "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Add a <b><i><color=Keyword>Gilded Boots</color></i></b> and <b><i><color=Keyword>Gilded Necklace</color></i></b> to your hand. Add a <b><i><color=Keyword>Glittering Gold</color></i></b> to your opponent's hand.",
+      "flavourText": "\"We might even find other rare ingredients the beasts stole in their den. Let's retrieve them and use them for the party!\"\n\"Yeah. And we should return them to the victims as well.\"\n\"I agree. Hoarding delicious food is a terrible thing to do!\"",
+      "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/fc18e9e2d2034230996366ca308c426c.png",
+      "imageHash": "fc18e9e2d2034230996366ca308c426c",
+      "bannerImageHash": "096386725d0541aa8cf582ec665517be"
+    },
+    "styles": [],
+    "questions": [],
+    "newlyAdded": true,
+    "modifiedInLatestUpdate": false
+  },
+  {
+    "id": 11122110,
+    "baseCardId": 11122110,
+    "name": "Floating Scout",
+    "class": "Swordcraft",
+    "setId": 10011,
+    "set": "Winterfest Wonders",
+    "type": "Follower",
+    "rarity": "Silver",
+    "cost": 2,
+    "attack": 1,
+    "defense": 2,
+    "traits": [],
+    "keywords": [
+      "Enhance",
+      "Fanfare",
+      "Frosty Snowman"
+    ],
+    "text": "Fanfare: Summon a Frosty Snowman.\nEnhance (3): Summon 2 instead.",
+    "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Summon a <b><i><color=Keyword>Frosty Snowman</color></i></b>.\n<b><color=Keyword>Enhance</color> (3)</b>: Summon 2 instead.",
+    "flavourText": "In terms of mobility, the Valerian Airfleet is second to none. As such, it took no time for Lecia and her crew to locate the beasts' den, tucked away in the snowy mountains.\n—<i>The Struggles of Lecia and Nano</i>, Part 3",
+    "rotation": true,
+    "token": false,
+    "maxCopies": 3,
+    "relatedCards": [
+      90001120
+    ],
+    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/9e5b2cc239894d4a92d8b3f3af1d7c35.png",
+    "imageHash": "9e5b2cc239894d4a92d8b3f3af1d7c35",
+    "bannerImageHash": "cf791c0982db473e80cba1527e5f08fa",
+    "evolved": {
+      "text": "Fanfare: Summon a Frosty Snowman.\nEnhance (3): Summon 2 instead.",
+      "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Summon a <b><i><color=Keyword>Frosty Snowman</color></i></b>.\n<b><color=Keyword>Enhance</color> (3)</b>: Summon 2 instead.",
+      "flavourText": "\"The good news is that they've got some pretty rare strawberries in there. The bad news is some mean-looking birds are guarding the stash.\"\n\"We can take them! We have to—for the party!\"\n\"Yeah! I may not be great at cooking, but I'll dice those chickens right up, Lecia!\"",
+      "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/6660904a42bd46cb90e9b7383b693ed2.png",
+      "imageHash": "6660904a42bd46cb90e9b7383b693ed2",
+      "bannerImageHash": "46d95d208b804fdbae5e3f4e3c257361"
+    },
+    "styles": [],
+    "questions": [],
+    "newlyAdded": true,
+    "modifiedInLatestUpdate": false
+  },
+  {
     "id": 90022110,
     "baseCardId": 90022110,
     "name": "Wretch",
@@ -1633,7 +1835,7 @@
     "text": "Select a spell in your hand and discard it. Do this 2 times: \"Deal 3 damage to a random enemy follower.\"",
     "rawSkillText": "Select a spell in your hand and discard it. Do this 2 times: \"Deal 3 damage to a random enemy follower.\"",
     "flavourText": "My turn to draw. But before our little game, let's talk about my past. Let's talk about the ungrateful mortals who cheated me out of everything.\n—<i>Games with Goldbloom</i>, No. 1",
-    "rotation": true,
+    "rotation": false,
     "token": false,
     "maxCopies": 3,
     "relatedCards": [],
@@ -1644,7 +1846,7 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 10522310,
@@ -1666,7 +1868,7 @@
     "text": "Summon 2 copies of Knight.\nEnhance (4): Summon 4 instead.",
     "rawSkillText": "Summon 2 copies of <b><i><color=Keyword>Knight</color></i></b>.\n<b><color=Keyword>Enhance</color> (4)</b>: Summon 4 instead.",
     "flavourText": "What, frighted by false fire? This is but a game, my liege. Look well, and determine which visions are truth and which are lies.\n—<i>Games with Goldbloom</i>, No. 12: Lessons from the Chariot",
-    "rotation": true,
+    "rotation": false,
     "token": false,
     "maxCopies": 3,
     "relatedCards": [
@@ -1679,7 +1881,7 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 10823310,
@@ -2336,7 +2538,7 @@
     "text": "Fanfare: If you have at least 2 spells in your hand, give this follower +1/+1 and Ward.\n\nEvolve: Add a Glittering Gold to your hand.",
     "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: If you have at least 2 spells in your hand, give this follower +1/+1 and <b><color=Keyword>Ward</color></b>.\n<hr><ev><b><color=Keyword>Evolve</color></b>: Add a <b><i><color=Keyword>Glittering Gold</color></i></b> to your hand.</ev>",
     "flavourText": "You know what I used to think the smartest investment was? Gratitude. Invest in gratitude, and the returns will be more precious than gold. Well, I was wrong.\n—<i>Games with Goldbloom</i>, No. 2",
-    "rotation": true,
+    "rotation": false,
     "token": false,
     "maxCopies": 3,
     "relatedCards": [
@@ -2356,7 +2558,7 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 10622110,
@@ -2704,6 +2906,57 @@
     "modifiedInLatestUpdate": false
   },
   {
+    "id": 11123110,
+    "baseCardId": 11123110,
+    "name": "Teena, Hoarfrost Blaze",
+    "class": "Swordcraft",
+    "setId": 10011,
+    "set": "Winterfest Wonders",
+    "type": "Follower",
+    "rarity": "Gold",
+    "cost": 3,
+    "attack": 3,
+    "defense": 3,
+    "traits": [],
+    "keywords": [
+      "Enhance",
+      "Rush",
+      "Snow Knight",
+      "Wild Snowman"
+    ],
+    "text": "Enhance (4): Recover 1 play point. Add a Snow Knight to your hand.\nEnhance (6): Recover 3 play points instead. Add a Wild Snowman to your hand.\n\nRush",
+    "rawSkillText": "<b><color=Keyword>Enhance</color> (4)</b>: Recover 1 play point. Add a <b><i><color=Keyword>Snow Knight</color></i></b> to your hand.\n<b><color=Keyword>Enhance</color> (6)</b>: Recover 3 play points instead. Add a <b><i><color=Keyword>Wild Snowman</color></i></b> to your hand.\n<hr><b><color=Keyword>Rush</color></b>",
+    "flavourText": "For conquering the beasts' den, Lecia and her crew had obtained ultrasweet strawberries, the kind that only grow once in a blue moon. They shared a triumphant smile since they knew a garnish like this was sure to make their cake the star of the party.\n—<i>The Struggles of Lecia and Nano</i>, Part 5",
+    "rotation": true,
+    "token": false,
+    "maxCopies": 3,
+    "relatedCards": [
+      90001130,
+      90001140
+    ],
+    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/ca097a94867c4ef79e20713ccb5912e2.png",
+    "imageHash": "ca097a94867c4ef79e20713ccb5912e2",
+    "bannerImageHash": "a66af1108c364e828402eb18039e24cf",
+    "evolved": {
+      "text": "Enhance (4): Recover 1 play point. Add a Snow Knight to your hand.\nEnhance (6): Recover 3 play points instead. Add a Wild Snowman to your hand.\n\nRush",
+      "rawSkillText": "<b><color=Keyword>Enhance</color> (4)</b>: Recover 1 play point. Add a <b><i><color=Keyword>Snow Knight</color></i></b> to your hand.\n<b><color=Keyword>Enhance</color> (6)</b>: Recover 3 play points instead. Add a <b><i><color=Keyword>Wild Snowman</color></i></b> to your hand.\n<hr><b><color=Keyword>Rush</color></b>",
+      "flavourText": "\"There's nothing quite like something sweet to melt exhaustion away... We must pour all our heart and soul into making this for everyone!\"\n\"Yeah! This is the final spurt! I'll give it my all!\"\n\"I call dibs on decorating it! And I'll bring Monika over when it's done!\"",
+      "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/479f5366cf5a4f5da78e97932996d6c1.png",
+      "imageHash": "479f5366cf5a4f5da78e97932996d6c1",
+      "bannerImageHash": "1f7ae8e345454ea385192193be777cb4"
+    },
+    "styles": [
+      {
+        "name": "",
+        "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/79b83857aef84168b52ae9a41a2b08c4.png",
+        "evolvedImage": "https://shadowverse-wb.com/uploads/card_image/eng/card/1ccd51f4d6bc46ee9e69cd9c54be850a.png"
+      }
+    ],
+    "questions": [],
+    "newlyAdded": true,
+    "modifiedInLatestUpdate": false
+  },
+  {
     "id": 90021130,
     "baseCardId": 90021130,
     "name": "Naht's Henchman",
@@ -2799,7 +3052,7 @@
     "text": "Add 2 copies of Glittering Gold to your hand.\nEnhance (5): Add 4 instead.",
     "rawSkillText": "Add 2 copies of <b><i><color=Keyword>Glittering Gold</color></i></b> to your hand.\n<b><color=Keyword>Enhance</color> (5)</b>: Add 4 instead.",
     "flavourText": "In the distant past, I sold you mortals my time, my trust, and my love. In return, you gave me nothing. But don't worry. I always get what I'm owed.",
-    "rotation": true,
+    "rotation": false,
     "token": false,
     "maxCopies": 3,
     "relatedCards": [
@@ -2818,7 +3071,7 @@
     ],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 10723310,
@@ -3203,7 +3456,7 @@
     "text": "Can't attack followers or leaders.\nAt the end of your turn, summon a Steelclad Knight.\n\nSuper-Evolve: Give all other allied followers on the field +3/+3.",
     "rawSkillText": "Can't attack followers or leaders.\nAt the end of your turn, summon a <b><i><color=Keyword>Steelclad Knight</color></i></b>.\n<hr><sev><b><color=Keyword>Super-Evolve</color></b>: Give all other allied followers on the field +3/+3.</sev>",
     "flavourText": "You know what they say! Time is priceless. So that's what we'll play for. All the time you have left in this world!\n—<i>Games with Goldbloom</i>, No. 13",
-    "rotation": true,
+    "rotation": false,
     "token": false,
     "maxCopies": 3,
     "relatedCards": [
@@ -3223,7 +3476,7 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 10621120,
@@ -3794,7 +4047,7 @@
     "text": "Fanfare: Select an enemy follower on the field and banish it. Add a Glittering Gold to your hand.\n\nSuper-Evolve: Gain Crest: Unkei, Goldbloom.",
     "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Select an enemy follower on the field and banish it. Add a <b><i><color=Keyword>Glittering Gold</color></i></b> to your hand.\n<hr><sev><b><color=Keyword>Super-Evolve</color></b>: Gain <b><i>Crest: Unkei, Goldbloom</i></b>.</sev>",
     "flavourText": "I'm the most exuberant of the Flower Kami, Unkei—the Goldbloom! Before we play, let me warn you: You won't sneak anything past my merchant's eye. Now, what should we put in the betting pot? Ooh, how about your life?!\n—<i>Games with Goldbloom</i>, No. 6",
-    "rotation": true,
+    "rotation": false,
     "token": false,
     "maxCopies": 3,
     "relatedCards": [
@@ -3825,7 +4078,7 @@
     ],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 10722120,
@@ -4094,6 +4347,144 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
+    "modifiedInLatestUpdate": false
+  },
+  {
+    "id": 11121120,
+    "baseCardId": 11121120,
+    "name": "Jolly Pugilist",
+    "class": "Swordcraft",
+    "setId": 10011,
+    "set": "Winterfest Wonders",
+    "type": "Follower",
+    "rarity": "Bronze",
+    "cost": 5,
+    "attack": 6,
+    "defense": 6,
+    "traits": [],
+    "keywords": [
+      "Fanfare"
+    ],
+    "text": "Fanfare: Draw a card. Your opponent draws a card. Restore 2 defense to both leaders.",
+    "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Draw a card. Your opponent draws a card. Restore 2 defense to both leaders.",
+    "flavourText": "What makes a party is the food, so Lecia and her crew were set on making the greatest dishes ever. After gathering only the best ingredients, they got to work. However, the fragrance of their cooking attracted some unwelcome guests.\n—<i>The Struggles of Lecia and Nano</i>, Part 1",
+    "rotation": true,
+    "token": false,
+    "maxCopies": 3,
+    "relatedCards": [],
+    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/9d25679bdc5d4392a68c009ad9ca9c34.png",
+    "imageHash": "9d25679bdc5d4392a68c009ad9ca9c34",
+    "bannerImageHash": "d075997f42ea442fb0af4e72c4bc0d61",
+    "evolved": {
+      "text": "Fanfare: Draw a card. Your opponent draws a card. Restore 2 defense to both leaders.",
+      "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Draw a card. Your opponent draws a card. Restore 2 defense to both leaders.",
+      "flavourText": "\"There seems to be no end to them, lassies. But no fear; I'll give them a Merry Fistmas.\"\n\"Thank you for the help! But uh, what was that move? Merry Fistmas, did you call it?\"\n\"I like this guy, Lecia! Can you teach me that cool move, gramps?\"",
+      "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/21a5e4bdc6ce4108a890ab2651e22ade.png",
+      "imageHash": "21a5e4bdc6ce4108a890ab2651e22ade",
+      "bannerImageHash": "46dbef5b79ef434c840d87153d2cb6ee"
+    },
+    "styles": [],
+    "questions": [],
+    "newlyAdded": true,
+    "modifiedInLatestUpdate": false
+  },
+  {
+    "id": 11122120,
+    "baseCardId": 11122120,
+    "name": "Lucius, Blizzard Blade",
+    "class": "Swordcraft",
+    "setId": 10011,
+    "set": "Winterfest Wonders",
+    "type": "Follower",
+    "rarity": "Silver",
+    "cost": 5,
+    "attack": 1,
+    "defense": 2,
+    "traits": [],
+    "keywords": [
+      "Bane",
+      "Enhance",
+      "Fanfare",
+      "Snow Knight"
+    ],
+    "text": "Fanfare: Summon a Snow Knight and evolve it.\nEnhance (7): Summon 2 instead.\n\nBane\nWhenever an allied Snowman follower enters the field, draw a card.",
+    "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Summon a <b><i><color=Keyword>Snow Knight</color></i></b> and evolve it.\n<b><color=Keyword>Enhance</color> (7)</b>: Summon 2 instead.\n<hr><b><color=Keyword>Bane</color></b>\nWhenever an allied Snowman follower enters the field, draw a card.",
+    "flavourText": "Even with their fighting words, Lecia and her crew were vastly outnumbered. As the word \"retreat\" flashed into Lecia's mind, a man who was just passing by on a job stepped in and carved a path for them.\n—<i>The Struggles of Lecia and Nano</i>, Part 4",
+    "rotation": true,
+    "token": false,
+    "maxCopies": 3,
+    "relatedCards": [
+      90001130
+    ],
+    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/7dcf46131941481280b3484e58c6b514.png",
+    "imageHash": "7dcf46131941481280b3484e58c6b514",
+    "bannerImageHash": "47ed5f221d984ec3ac41c7487ac5ed1b",
+    "evolved": {
+      "text": "Fanfare: Summon a Snow Knight and evolve it.\nEnhance (7): Summon 2 instead.\n\nBane\nWhenever an allied Snowman follower enters the field, draw a card.",
+      "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Summon a <b><i><color=Keyword>Snow Knight</color></i></b> and evolve it.\n<b><color=Keyword>Enhance</color> (7)</b>: Summon 2 instead.\n<hr><b><color=Keyword>Bane</color></b>\nWhenever an allied Snowman follower enters the field, draw a card.",
+      "flavourText": "\"Handing out presents to the kids has left me in a giving mood, so here's a present for the birds too. Swordsweep!\"\n\"You felled even the biggest one with just a single slash... Amazing!\"\n\"All right! Now let's hurry and get these ingredients back to where they belong.\"",
+      "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/eb787616b1d54f6bbdcd24237e6366c7.png",
+      "imageHash": "eb787616b1d54f6bbdcd24237e6366c7",
+      "bannerImageHash": "a9aec4aa3f0f4d9a88f3052cf9314978"
+    },
+    "styles": [],
+    "questions": [],
+    "newlyAdded": true,
+    "modifiedInLatestUpdate": false
+  },
+  {
+    "id": 11124110,
+    "baseCardId": 11124110,
+    "name": "Albert, Frosted Lightning",
+    "class": "Swordcraft",
+    "setId": 10011,
+    "set": "Winterfest Wonders",
+    "type": "Follower",
+    "rarity": "Legendary",
+    "cost": 5,
+    "attack": 3,
+    "defense": 5,
+    "traits": [
+      "Levin"
+    ],
+    "keywords": [
+      "Enhance",
+      "Snow Knight",
+      "Storm",
+      "Strike",
+      "Ward",
+      "Wild Snowman"
+    ],
+    "text": "Enhance (9): Summon a Wild Snowman and Snow Knight. Give this follower \"Strike: Deal X damage to all enemy followers. X is this follower's attack.\"\n\nStorm\nIgnores Ward.",
+    "rawSkillText": "<b><color=Keyword>Enhance</color> (9)</b>: Summon a <b><i><color=Keyword>Wild Snowman</color></i></b> and <b><i><color=Keyword>Snow Knight</color></i></b>. Give this follower \"<b><color=Keyword>Strike</color></b>: Deal X damage to all enemy followers. X is this follower's attack.\"\n<hr><b><color=Keyword>Storm</color></b>\nIgnores <b><color=Keyword>Ward</color></b>.",
+    "flavourText": "While personal development is a daily venture, it is also important to find time to decompress. To that end, why don't you make some memories with your comrades at this winter festival? I too won't hold back; I'll lend whatever aid is needed to make this party a success.",
+    "rotation": true,
+    "token": false,
+    "maxCopies": 3,
+    "relatedCards": [
+      90001140,
+      90001130
+    ],
+    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/967de58317c44a9985d96c213b9d9316.png",
+    "imageHash": "967de58317c44a9985d96c213b9d9316",
+    "bannerImageHash": "305390d473d34cb5a0ed84f230149045",
+    "evolved": {
+      "text": "Enhance (9): Summon a Wild Snowman and Snow Knight. Give this follower \"Strike: Deal X damage to all enemy followers. X is this follower's attack.\"\n\nStorm\nIgnores Ward.",
+      "rawSkillText": "<b><color=Keyword>Enhance</color> (9)</b>: Summon a <b><i><color=Keyword>Wild Snowman</color></i></b> and <b><i><color=Keyword>Snow Knight</color></i></b>. Give this follower \"<b><color=Keyword>Strike</color></b>: Deal X damage to all enemy followers. X is this follower's attack.\"\n<hr><b><color=Keyword>Storm</color></b>\nIgnores <b><color=Keyword>Ward</color></b>.",
+      "flavourText": "The party preparations seem to be going smoothly. Although... it appears several of the guests are working on \"surprises\" for her. While I loathe to call myself the party's supervisor, it falls on me to lead them and make sure they don't turn anyone's smile upside-down.",
+      "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/9d1a9e2a19ed48809611ff6e6e762888.png",
+      "imageHash": "9d1a9e2a19ed48809611ff6e6e762888",
+      "bannerImageHash": "5db50bd655694d0988e2f00d5b3048d2"
+    },
+    "styles": [
+      {
+        "name": "Albert, Cherished Winter",
+        "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/1abfddd49b174376ad3300497e190d9b.png",
+        "evolvedImage": "https://shadowverse-wb.com/uploads/card_image/eng/card/d78f13e2f62c45a7baead572bd2cd4ae.png"
+      }
+    ],
+    "questions": [],
+    "newlyAdded": true,
     "modifiedInLatestUpdate": false
   },
   {
@@ -4509,7 +4900,7 @@
     "text": "Fanfare: Select a card in your hand and discard it. Restore 3 defense to your leader. If you selected a spell, restore 6 defense instead.",
     "rawSkillText": "<b><color=Keyword>Fanfare</color></b>: Select a card in your hand and discard it. Restore 3 defense to your leader. If you selected a spell, restore 6 defense instead.",
     "flavourText": "I'm here with the bargain of a lifetime. You invest some of your time in a game with me. Win, and you get back something more precious than gold: your freedom.\n—<i>Games with Goldbloom</i>, No. 8",
-    "rotation": true,
+    "rotation": false,
     "token": false,
     "maxCopies": 3,
     "relatedCards": [],
@@ -4527,7 +4918,7 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 10522110,
@@ -4549,7 +4940,7 @@
     "text": "When you draw this card, set its cost to 3 until the end of the turn.\n\nFanfare: Draw a card. Restore 3 defense to your leader.\n\nRush",
     "rawSkillText": "When you draw this card, set its cost to 3 until the end of the turn.\n<hr><b><color=Keyword>Fanfare</color></b>: Draw a card. Restore 3 defense to your leader.\n<hr><b><color=Keyword>Rush</color></b>",
     "flavourText": "A smart businessperson knows when to invest—and when to cut their losses. You're never escaping, so why not learn to love it here?\n—<i>Games with Goldbloom</i>, No. 10",
-    "rotation": true,
+    "rotation": false,
     "token": false,
     "maxCopies": 3,
     "relatedCards": [],
@@ -4567,7 +4958,7 @@
     "styles": [],
     "questions": [],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 10624110,
@@ -4733,7 +5124,7 @@
     "text": "At the end of your turn, if you have at least 2 spells in your hand, deal 5 damage to all enemy followers.\n\nEvolve: Add 2 copies of Glittering Gold to your hand.",
     "rawSkillText": "At the end of your turn, if you have at least 2 spells in your hand, deal 5 damage to all enemy followers.\n<hr><ev><b><color=Keyword>Evolve</color></b>: Add 2 copies of <b><i><color=Keyword>Glittering Gold</color></i></b> to your hand.</ev>",
     "flavourText": "To us Flower Kami, games are a form of commerce. We exchange time for excitement. You can't win without losing something first. That's how the game works.\n—<i>Games with Goldbloom</i>, No. 4",
-    "rotation": true,
+    "rotation": false,
     "token": false,
     "maxCopies": 3,
     "relatedCards": [
@@ -4758,7 +5149,7 @@
       }
     ],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 10724120,
@@ -5010,6 +5401,40 @@
     "modifiedInLatestUpdate": false
   },
   {
+    "id": 11122310,
+    "baseCardId": 11122310,
+    "name": "Sneaky, Sneaky",
+    "class": "Swordcraft",
+    "setId": 10011,
+    "set": "Winterfest Wonders",
+    "type": "Spell",
+    "rarity": "Silver",
+    "cost": 7,
+    "attack": 0,
+    "defense": 0,
+    "traits": [],
+    "keywords": [
+      "Nightshadow Ninja Master"
+    ],
+    "text": "Select an enemy follower on the field and destroy it. Summon a Nightshadow Ninja Master.",
+    "rawSkillText": "Select an enemy follower on the field and destroy it. Summon a <b><i><color=Keyword>Nightshadow Ninja Master</color></i></b>.",
+    "flavourText": "You'll never prove that a skilled ninja actually used a key.",
+    "rotation": true,
+    "token": false,
+    "maxCopies": 3,
+    "relatedCards": [
+      10221120
+    ],
+    "image": "https://shadowverse-wb.com/uploads/card_image/eng/card/23e9116b48a445eaa6f08afd20e9c933.png",
+    "imageHash": "23e9116b48a445eaa6f08afd20e9c933",
+    "bannerImageHash": "888181acfeac4a10a9cd4c1d6aa9bda6",
+    "evolved": null,
+    "styles": [],
+    "questions": [],
+    "newlyAdded": true,
+    "modifiedInLatestUpdate": false
+  },
+  {
     "id": 10021130,
     "baseCardId": 10021130,
     "name": "Centaur Centurion",
@@ -5250,7 +5675,7 @@
     "text": "At the end of your turn, if this follower is unevolved, deal 7 damage to all enemy followers. If it's evolved, do this 3 times: \"Deal 7 damage to another random ally or enemy.\"",
     "rawSkillText": "At the end of your turn, if this follower is unevolved, deal 7 damage to all enemy followers. If it's evolved, do this 3 times: \"Deal 7 damage to another random ally or enemy.\"",
     "flavourText": "Ride! Ride for fealty, for justice, for honor! My liege, I am your right arm, my steed your wings! My steel shall hold despair at bay, and my chariot carry you to victory!",
-    "rotation": true,
+    "rotation": false,
     "token": false,
     "maxCopies": 3,
     "relatedCards": [],
@@ -5273,7 +5698,7 @@
       }
     ],
     "newlyAdded": false,
-    "modifiedInLatestUpdate": false
+    "modifiedInLatestUpdate": true
   },
   {
     "id": 11024110,
