@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-12-24T06:23:04.052Z",
+  "generatedAt": "2026-12-28T13:18:08.344Z",
   "source": "https://shadowverse-wb.com/web/CardList/cardList",
   "imageBase": "https://shadowverse-wb.com/uploads/card_image/eng/card/",
   "count": 1070,
@@ -95,8 +95,8 @@
     "12": "Spellboost"
   },
   "update": {
-    "added": 88,
-    "modified": 81,
+    "added": 0,
+    "modified": 0,
     "removed": 0,
     "retainedMissingFromSource": 0
   }
